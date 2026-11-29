@@ -1269,7 +1269,7 @@
 
 - conference: PyTorch Conference Europe
   year: 2026
-  link: https://pytorch.org/event/pytorch-conference-europe/
+  link: https://web.archive.org/web/20260311111831/https://pytorch.org/event/pytorch-conference-europe/
   cfp_link: https://sessionize.com/pytorch-conference-europe-2026
   cfp: '2026-02-08 23:59:00'
   timezone: Europe/Paris
@@ -1557,8 +1557,8 @@
 
 - conference: PyCon Senegambia
   year: 2025
-  link: https://www.pyconsenegambia.org/en
-  cfp_link: https://sessionize.com/pycon-senegambia
+  link: https://web.archive.org/web/20251211110641/https://www.pyconsenegambia.org/en
+  cfp_link: https://web.archive.org/web/20250731051240/https://sessionize.com/pycon-senegambia
   cfp: '2025-09-04 23:59:00'
   cfp_ext: '2025-09-15 23:59:00'
   timezone: UTC
@@ -6480,7 +6480,7 @@
   alt_name: PyCon IE
   year: 2022
   link: http://python.ie/previous-pycons/pycon-2022/
-  cfp_link: https://sessionize.com/pycon-ireland-2022720
+  cfp_link: https://web.archive.org/web/20220826195606/https://sessionize.com/pycon-ireland-2022720
   cfp: '2022-08-29 23:59:00'
   timezone: Europe/Dublin
   place: Dublin, Ireland
