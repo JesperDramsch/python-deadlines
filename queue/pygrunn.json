@@ -1,0 +1,22 @@
+{
+  "handled": [],
+  "items": [
+    {
+      "id": "2453ed39499cfa329e3007ec8b3f9371f47ca1bf",
+      "kind": "redirect",
+      "payload": {
+        "conference": "PyGrunn",
+        "field": "cfp_link",
+        "final_url": "https://www.google.com/sorry/index?continue=https://pygrunn-paylogic.blogspot.com/2011/04/call-for-speakers.html&q=EgQzOZmrGNqgsNgGIi1h2XtWKtXFtptrkALec3Bks3BL6dHcRFszZrr8xe4Da7u1AtEIYnwRxMET_EMyAnJSWgFDYMbH5bzNrOm6JQ",
+        "status": 429,
+        "year": 2011
+      },
+      "received": "2026-11-29T11:47:22Z",
+      "source": "link-check",
+      "title": "PyGrunn",
+      "url": "https://pygrunn-paylogic.blogspot.com/2011/04/call-for-speakers.html",
+      "year": 2011
+    }
+  ],
+  "series": "PyGrunn"
+}
