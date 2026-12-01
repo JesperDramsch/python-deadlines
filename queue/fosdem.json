@@ -5,23 +5,9 @@
     "8a9a128ea7302b6521528796d23ec8d3e610e636",
     "318b11fd38f61e17318b2c22a63a35a35d11d3a0",
     "0f503d4a571d81c43354ade1cf8cff645b697478",
-    "726ac325cdd1b1b0fbb777c02638adce2818db57"
+    "726ac325cdd1b1b0fbb777c02638adce2818db57",
+    "085fdc32a86a33102edba11e3cdc0e95c424395c"
   ],
-  "items": [
-    {
-      "id": "085fdc32a86a33102edba11e3cdc0e95c424395c",
-      "kind": "signal",
-      "payload": {
-        "diff": "FOSDEM '27 FOSDEM ’27",
-        "trigger": "website_change",
-        "watch_uuid": "cdc6d2bc-03cb-4e59-9643-ea4b2498c43e"
-      },
-      "received": "2026-11-28T22:04:04Z",
-      "source": "changedetection",
-      "title": "FOSDEM 2026 - Main",
-      "url": "https://fosdem.org/2027/",
-      "year": 2026
-    }
-  ],
+  "items": [],
   "series": "FOSDEM"
 }
