@@ -7268,11 +7268,15 @@
 - conference: Django Day Copenhagen
   year: 2022
   link: https://2022.djangoday.dk/
+  cfp_link: https://2022.djangoday.dk/cfp/
   cfp: '2022-03-01 23:59:59'
   timezone: Europe/Copenhagen
   place: Copenhagen, Denmark
   start: 2022-04-08
-  end: 2022-04-09
+  end: 2022-04-08
+  coc: https://2022.djangoday.dk/conduct/
+  twitter: djangodenmark
+  youtube: https://www.youtube.com/channel/UCGRsS7kdWNOisZp-4SF3PVA
   sub: WEB,DAY
   location:
   - title: Django Day Copenhagen 2022
