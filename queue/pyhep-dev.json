@@ -6,6 +6,21 @@
     "1cd11434c2526ed4c3aa6f82027b68f2c0a7250b",
     "b24f28e431f43d335f6d4ef749b36a736815255f"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "8b49e89ee52fea4f34f9f3766b85b07f829e0519",
+      "kind": "signal",
+      "payload": {
+        "diff": "October 2026 * Export 27 Oct - 29 Oct CUDA Python Workshop (postponed) * Export 19 Oct - 23 Oct JuliaHEP 2026 Workshop - POSTPONED! Postponed There are 59 events in the past. Show There are 59 events in the past. Hide There are 61 events in the past. Show There are 61 events in the past. Hide",
+        "trigger": "website_change",
+        "watch_uuid": "064a1c0d-65ef-4d3f-b340-f4e98a18bf71"
+      },
+      "received": "2026-12-01T20:39:41Z",
+      "source": "changedetection",
+      "title": "[Conference] PyHEP / Dev",
+      "url": "https://indico.cern.ch/category/7971/",
+      "year": null
+    }
+  ],
   "series": "PyHEP.dev"
 }
