@@ -14,6 +14,23 @@
     latitude: 55.625578
     longitude: 37.6063916
 
+- conference: PyCon Armenia
+  alt_name: PyData PyCon Yerevan
+  year: 2027
+  link: https://pycon.am/
+  cfp_link: https://pretalx.pycon.am/pydata-pycon-yerevan-2027/cfp
+  cfp: '2027-04-05 23:59:00'
+  place: Yerevan, Armenia
+  start: 2027-06-18
+  end: 2027-06-19
+  sponsor: https://pycon.am/#sponsors
+  coc: https://pycon.am/CoC.html
+  sub: PY,DATA
+  location:
+  - title: PyCon Armenia 2027
+    latitude: 40.1777112
+    longitude: 44.5126233
+
 - conference: PyCon Austria
   year: 2027
   link: https://pycon.at/
@@ -901,22 +918,6 @@
   - title: North Bay Python 2027
     latitude: 38.2325829
     longitude: -122.636465
-
-- conference: PyCon Armenia
-  alt_name: PyData PyCon Yerevan
-  year: 2027
-  link: https://pycon.am/
-  cfp: TBA
-  place: Yerevan, Armenia
-  start: 2027-06-18
-  end: 2027-06-19
-  sponsor: https://pycon.am/#sponsors
-  coc: https://pycon.am/CoC.html
-  sub: PY,DATA
-  location:
-  - title: PyCon Armenia 2027
-    latitude: 40.1777112
-    longitude: 44.5126233
 
 - conference: PyCon Italy
   alt_name: PyCon Italia
