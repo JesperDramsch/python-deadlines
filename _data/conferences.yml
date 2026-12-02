@@ -947,7 +947,9 @@
   place: Amsterdam, Netherlands
   start: 2027-04-08
   end: 2027-04-09
+  sponsor: https://events.linuxfoundation.org/pytorch-conference-europe/sponsor/
   coc: https://events.linuxfoundation.org/pytorch-conference-europe/attend/code-of-conduct/
+  youtube: https://www.youtube.com/embed/videoseries?list=PL_lsbAsL_o2DZbCiISSjbucDOW0QOxwBF
   sub: DATA
   location:
   - title: PyTorch Conference Europe 2027
