@@ -20,6 +20,20 @@
       "title": "[Conference] PyHEP / Dev",
       "url": "https://indico.cern.ch/category/7971/",
       "year": null
+    },
+    {
+      "id": "40eee56fa1e4e6dc3b3e927af97fc38689a905d4",
+      "kind": "signal",
+      "payload": {
+        "diff": "PyHEP 2027 - \"Python in HEP\" Users Workshop (WiP) Protected new PyHEP 2027 - \"Python in HEP\" Users Workshop (WiP) Protected",
+        "trigger": "website_change",
+        "watch_uuid": "064a1c0d-65ef-4d3f-b340-f4e98a18bf71"
+      },
+      "received": "2026-12-02T20:17:08Z",
+      "source": "changedetection",
+      "title": "[Conference] PyHEP / Dev",
+      "url": "https://indico.cern.ch/category/7971/",
+      "year": null
     }
   ],
   "series": "PyHEP.dev"
