@@ -34,6 +34,20 @@
       "title": "[Conference] PyHEP / Dev",
       "url": "https://indico.cern.ch/category/7971/",
       "year": null
+    },
+    {
+      "id": "9e321c6a5b6dd75d42cb6e4f656fef2fd072934d",
+      "kind": "signal",
+      "payload": {
+        "diff": "Hint: Click on the Christmas hat to disable the animation :( PS: The category descriptions have a hidden secret",
+        "trigger": "website_change",
+        "watch_uuid": "064a1c0d-65ef-4d3f-b340-f4e98a18bf71"
+      },
+      "received": "2026-12-03T20:42:52Z",
+      "source": "changedetection",
+      "title": "[Conference] PyHEP / Dev",
+      "url": "https://indico.cern.ch/category/7971/",
+      "year": null
     }
   ],
   "series": "PyHEP.dev"
