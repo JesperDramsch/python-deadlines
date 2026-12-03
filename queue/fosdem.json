@@ -8,6 +8,21 @@
     "726ac325cdd1b1b0fbb777c02638adce2818db57",
     "085fdc32a86a33102edba11e3cdc0e95c424395c"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "82f649032000f828efa4429de9b99301f877aed9",
+      "kind": "signal",
+      "payload": {
+        "diff": "Be reasonable with the number of submissions you make: don't submit too many, or the same proposal to multiple tracks. Be reasonable with the number of submissions you make: please submit max 2 talks per track and no more than 5 submissions in total.",
+        "trigger": "website_change",
+        "watch_uuid": "c8657ddf-6d15-4d1d-abd0-665cd870bb58"
+      },
+      "received": "2026-12-03T03:19:40Z",
+      "source": "changedetection",
+      "title": "[Conference] FosDEM",
+      "url": "https://pretalx.fosdem.org/fosdem-2027/cfp",
+      "year": null
+    }
+  ],
   "series": "FOSDEM"
 }
