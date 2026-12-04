@@ -120,6 +120,7 @@
   start: 2026-10-19
   end: 2026-10-19
   sponsor: https://events.linuxfoundation.org/jupyter-day/sponsor/
+  coc: https://events.linuxfoundation.org/jupyter-day/attend/code-of-conduct/
   sub: DATA,DAY
   location:
   - title: Jupyter Day 2026
