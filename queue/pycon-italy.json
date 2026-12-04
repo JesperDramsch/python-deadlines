@@ -2,6 +2,21 @@
   "handled": [
     "7118407155b45a857bd64fa62d1fd169e90fc0aa"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "b2fd8ba46f089e07ed67a2065fa9801aba586960",
+      "kind": "signal",
+      "payload": {
+        "diff": "Python, AI & Humans",
+        "trigger": "website_change",
+        "watch_uuid": "8b1cd498-8a7b-4164-8169-522cc58477e9"
+      },
+      "received": "2026-12-04T02:50:52Z",
+      "source": "changedetection",
+      "title": "[Conference] PyCon Italy",
+      "url": "https://pycon.it/en",
+      "year": null
+    }
+  ],
   "series": "PyCon Italy"
 }
