@@ -10,6 +10,7 @@
     {
       "id": "8b49e89ee52fea4f34f9f3766b85b07f829e0519",
       "kind": "signal",
+      "next_check": "2026-12-11",
       "payload": {
         "diff": "October 2026 * Export 27 Oct - 29 Oct CUDA Python Workshop (postponed) * Export 19 Oct - 23 Oct JuliaHEP 2026 Workshop - POSTPONED! Postponed There are 59 events in the past. Show There are 59 events in the past. Hide There are 61 events in the past. Show There are 61 events in the past. Hide",
         "trigger": "website_change",
@@ -24,6 +25,7 @@
     {
       "id": "40eee56fa1e4e6dc3b3e927af97fc38689a905d4",
       "kind": "signal",
+      "next_check": "2026-12-11",
       "payload": {
         "diff": "PyHEP 2027 - \"Python in HEP\" Users Workshop (WiP) Protected new PyHEP 2027 - \"Python in HEP\" Users Workshop (WiP) Protected",
         "trigger": "website_change",
@@ -38,6 +40,7 @@
     {
       "id": "9e321c6a5b6dd75d42cb6e4f656fef2fd072934d",
       "kind": "signal",
+      "next_check": "2026-12-11",
       "payload": {
         "diff": "Hint: Click on the Christmas hat to disable the animation :( PS: The category descriptions have a hidden secret",
         "trigger": "website_change",

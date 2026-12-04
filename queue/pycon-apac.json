@@ -19,6 +19,7 @@
     {
       "id": "0e65d8d487b219e3521cf57ebba151a34e7c9b41",
       "kind": "signal",
+      "next_check": "2026-12-11",
       "payload": {
         "diff": "12 events listed National, local, and regional events 13 events listed National, local, and regional events",
         "trigger": "website_change",

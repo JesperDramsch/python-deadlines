@@ -2,23 +2,9 @@
   "handled": [
     "b0498ea3a93c383ee92d6b18199949dcdeca0014",
     "24b6fd5ef9acd32139a487994b7ac642e7d02537",
-    "3ad459f15312232354c4e21f8446c707682f99b5"
+    "3ad459f15312232354c4e21f8446c707682f99b5",
+    "fde3d49bd48e492a20f35e8452161ade44e9c2ac"
   ],
-  "items": [
-    {
-      "id": "fde3d49bd48e492a20f35e8452161ade44e9c2ac",
-      "kind": "signal",
-      "payload": {
-        "diff": "* Attend + Travel Grants + Travel Grants FAQ",
-        "trigger": "website_change",
-        "watch_uuid": "8f84a34d-cae3-4b31-80db-0dd82f03683e"
-      },
-      "received": "2026-12-01T22:42:41Z",
-      "source": "changedetection",
-      "title": "[Conference] PyCon US",
-      "url": "https://us.pycon.org/2027/",
-      "year": null
-    }
-  ],
+  "items": [],
   "series": "PyCon US"
 }
