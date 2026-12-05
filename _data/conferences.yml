@@ -1046,20 +1046,3 @@
   - title: PyLadies Asia Conference 2026
     latitude: 37.5666791
     longitude: 126.9782914
-
-- conference: FastAPI Conference
-  year: 2026
-  link: https://fastapiconf.com/
-  cfp: None
-  timezone: Europe/Amsterdam
-  place: Amsterdam, Netherlands
-  start: 2026-10-28
-  end: 2026-10-28
-  sponsor: https://fastapiconf.com/#sponsors
-  coc: https://fastapiconf.com/code-of-conduct
-  sub: WEB
-  note: Inaugural event with invited speakers only; no Call for Proposals.
-  location:
-  - title: FastAPI Conference 2026
-    latitude: 52.386807
-    longitude: 4.8698442
