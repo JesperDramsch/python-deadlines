@@ -1672,7 +1672,7 @@
 - conference: Python Sul
   alt_name: Python Sul (Brazil)
   year: 2025
-  link: https://sul.python.org.br/
+  link: https://web.archive.org/web/20251204201420/https://sul.python.org.br/
   cfp_link: https://talks.python.org.br/pysul2025/cfp
   cfp: '2025-10-05 23:59:00'
   timezone: America/Sao_Paulo
@@ -1712,7 +1712,7 @@
   start: 2025-11-18
   end: 2025-11-18
   sponsor: https://xtremepython.dev/2025/sponsors/
-  coc: http://www.zindell.com/documents/codeofconduct.pdf
+  coc: https://web.archive.org/web/20250810154910/http://www.zindell.com/documents/codeofconduct.pdf
   twitter: xtremepython
   youtube: https://www.youtube.com/@xtremepython
   sub: PY
@@ -1737,7 +1737,7 @@
 
 - conference: PyCon Wroclaw
   year: 2025
-  link: https://www.pyconwroclaw.com/
+  link: https://web.archive.org/web/20251113074108/https://www.pyconwroclaw.com/
   cfp_link: https://www.papercall.io/pyconwroclaw2025
   cfp: '2025-10-05 19:54:00'
   timezone: UTC
@@ -3488,7 +3488,7 @@
 
 - conference: PyCon Wroclaw
   year: 2024
-  link: https://www.pyconwroclaw.com/
+  link: https://web.archive.org/web/20241208072739/https://www.pyconwroclaw.com/
   cfp_link: https://web.archive.org/web/20240914140022/https://docs.google.com/forms/d/e/1FAIpQLScFWuW0r_CaEF34G1X3HMNPpvhAQabJTWd-SN3ZA1q7NtTNCQ/viewform
   cfp: '2024-09-15 23:59:00'
   timezone: Europe/Warsaw
@@ -3573,7 +3573,7 @@
   start: 2024-11-19
   end: 2024-11-19
   sponsor: https://xtremepython.dev/2024/sponsors/
-  coc: http://www.zindell.com/documents/codeofconduct.pdf
+  coc: https://web.archive.org/web/20240130114709/http://www.zindell.com/documents/codeofconduct.pdf
   sub: PY
 
 - conference: PyCon Ireland
@@ -4256,7 +4256,7 @@
 - conference: Python Sul
   alt_name: Python Sul (Brazil)
   year: 2024
-  link: https://sul.python.org.br/
+  link: https://web.archive.org/web/20240915230457/https://sul.python.org.br/
   cfp_link: https://talks.python.org.br/pythonsul-2024/cfp
   cfp: '2024-05-12 23:59:00'
   cfp_ext: '2024-05-31 23:59:00'
@@ -5213,7 +5213,7 @@
   start: 2023-12-05
   end: 2023-12-05
   sponsor: https://xtremepython.dev/2023/sponsors/
-  coc: http://www.zindell.com/documents/codeofconduct.pdf
+  coc: https://web.archive.org/web/20221022084342/http://www.zindell.com/documents/codeofconduct.pdf
   sub: PY
 
 - conference: PyCon China
