@@ -139,6 +139,13 @@ PyCon Panamá:
   source: https://github.com/JesperDramsch/python-deadlines/pull/522#issuecomment-6576849121
   note: Record 2025 (16-17 Oct 2025, Panama City) as historic data.
   year: 2025
+PyCon Tajikistan:
+- kind: answer
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538
+  note: The edition the data holds as 2026 (12 Dec 2026) is the 2027 one; pycon.tj/en/speak says "Proposals close 1 February 2027". Once pycon.tj gives the event date, move the entry to 2027 with that start and end, cfp 2027-02-01 23:59 (AoE) and cfp_link https://pycon.tj/en/speak/. Do not move it before a date is published.
+  year: 2026
+  field: year
 PyCon Tanzania:
 - kind: answer
   date: 2026-10-15
