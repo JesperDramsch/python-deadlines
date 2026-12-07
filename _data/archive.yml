@@ -153,6 +153,7 @@
   start: 2026-10-17
   end: 2026-10-18
   sponsor: https://pycon-davao.durianpy.org/sponsorship-prospectus
+  coc: https://pycon-davao.durianpy.org/code-of-conduct/
   sub: PY
   location:
   - title: PyCon Davao 2026
@@ -4065,6 +4066,7 @@
   start: 2024-09-26
   end: 2024-09-26
   sponsor: https://pyconf-mini-2024.durianpy.org/prospectus
+  coc: https://pyconf-mini-2024.durianpy.org/code-of-conduct
   sub: PY
   location:
   - title: PyConf Mini Davao 2024
