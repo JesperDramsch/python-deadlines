@@ -62,6 +62,7 @@ class TestEndToEndPipeline:
         for message in pipeline_messages:
             assert any(message in call for call in info_calls)
 
+    @patch("sort_yaml.load_decisions")
     @patch("sort_yaml.write_conference_yaml")
     @patch("sort_yaml.add_latlon")
     @patch("sort_yaml.auto_add_sub")
@@ -80,8 +81,10 @@ class TestEndToEndPipeline:
         mock_auto_add_sub,
         mock_add_latlon,
         mock_write_yaml,
+        mock_load_decisions,
     ):
         """Test data flow through the complete sorting pipeline."""
+        mock_load_decisions.return_value = {}
         mock_logger_instance = Mock()
         mock_logger.return_value = mock_logger_instance
 
