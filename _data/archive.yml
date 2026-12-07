@@ -5981,6 +5981,22 @@
     latitude: 55.625578
     longitude: 37.6063916
 
+- conference: PyHEP.dev
+  year: 2023
+  link: https://indico.cern.ch/event/1234156/
+  cfp_link: https://indico.cern.ch/event/1234156/abstracts/
+  cfp: '2023-07-23 00:59:00'
+  timezone: America/New_York
+  place: Princeton, USA
+  start: 2023-07-25
+  end: 2023-07-28
+  coc: https://indico.cern.ch/event/1234156/page/28667-code-of-conduct
+  sub: SCIPY
+  location:
+  - title: PyHEP.dev 2023
+    latitude: 40.3496953
+    longitude: -74.6597376
+
 - conference: AfroPython Conf
   year: 2023
   link: https://web.archive.org/web/20230609213307/http://afropython.org/conf2023/
