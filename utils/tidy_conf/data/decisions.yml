@@ -35,6 +35,12 @@ Django Day India:
   date: 2026-12-07
   source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
   note: djangoday.in is hijacked (redirects to betting sites) and no edition after 2025 was found.
+- kind: answer
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538
+  note: The maintainer opened the Wayback capture of 2025-10-13 and confirmed it shows the 2025 event; it is the 2025 link.
+  year: 2025
+  field: link
 Django on the Med:
 - kind: out-of-scope
   date: 2026-12-07
