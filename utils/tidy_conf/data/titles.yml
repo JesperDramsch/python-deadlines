@@ -171,6 +171,12 @@ alt_name:
     variations:
     - PyLadies Conference
     - PyLadies Con
+  PyTorch Conference:
+    variations:
+    - PyTorch Conference North America
+  PyTorch Conference Europe:
+    variations:
+    - PyTorchCon Europe
   Python Brasil:
     variations:
     - Python Brazil
@@ -184,6 +190,9 @@ alt_name:
     variations:
     - PyNE
     - Python Nordeste (PyNE)
+  Python Norte:
+    variations:
+    - PyNorte
   Python Pizza:
     global: null
     regexes:

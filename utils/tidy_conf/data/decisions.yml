@@ -1,0 +1,216 @@
+# The maintainer's decisions about series and editions, so nobody asks twice.
+#
+# One key per series, spelled as the data's `conference` (or, for a series the
+# data does not hold, the name the event uses), in sorted order. Each key holds
+# a list of decisions, oldest first:
+#
+#   kind:    out-of-scope  do not list the series (existing entries stay)
+#            retired       the series has ended: no stale-series or new-year checks
+#            in-scope      list the series; scope is settled
+#            answer        the answer to one question, usually about a field
+#   date:    YYYY-MM-DD the maintainer decided
+#   source:  the PR comment (or other page) where the maintainer said it
+#   note:    the decision in one or two sentences
+#   year:    optional, the edition the decision is about
+#   field:   optional, the data field an `answer` settles
+#   revisit: optional YYYY-MM-DD; from that day the decision no longer applies,
+#            so the series is checked and may be asked about again
+#
+# The desk adds entries from the maintainer's PR answers (desk.md, step 5).
+# Anything else here is the maintainer's to change. utils/sort_yaml.py fails
+# when this file does not load or an entry breaks the rules above.
+
+Black Python Devs Leadership Summit:
+- kind: answer
+  date: 2026-11-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/522#issuecomment-6576849121
+  note: Renamed from 2026; later editions run as Python Community Leadership Summit.
+Compute! Paris:
+- kind: in-scope
+  date: 2026-10-21
+  source: https://github.com/JesperDramsch/python-deadlines/pull/514#issuecomment-6316454374
+  note: Keep it listed while it has a decent Python part (it does for 2026). It is the renamed PyData Paris.
+Django Day India:
+- kind: retired
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: djangoday.in is hijacked (redirects to betting sites) and no edition after 2025 was found.
+- kind: answer
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538
+  note: The maintainer opened the Wayback capture of 2025-10-13 and confirmed it shows the 2025 event; it is the 2025 link.
+  year: 2025
+  field: link
+Django on the Med:
+- kind: out-of-scope
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: A contributor sprint with no talks and no CfP.
+EARL:
+- kind: out-of-scope
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: From 2027 it runs as International Data Intelligence Summit. Not listed until it has dates and a clear Python part.
+  revisit: 2027-03-01
+FastAPI Conference:
+- kind: answer
+  date: 2026-10-21
+  source: https://github.com/JesperDramsch/python-deadlines/pull/514#issuecomment-6316454374
+  note: sub is WEB.
+  field: sub
+FOSDEM:
+- kind: answer
+  date: 2026-11-12
+  source: https://github.com/JesperDramsch/python-deadlines/pull/525#issuecomment-6822361022
+  note: 2027 has no Python devroom, so there is no 2027 edition to list.
+  year: 2027
+International Data Intelligence Summit:
+- kind: out-of-scope
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: The renamed EARL. Not listed until it has dates and a clear Python part.
+  revisit: 2027-03-01
+PyCascades:
+- kind: answer
+  date: 2026-10-28
+  source: https://github.com/JesperDramsch/python-deadlines/pull/519#issuecomment-6472572372
+  note: Take the pretalx deadline when it disagrees with the site.
+  field: cfp
+PyCon Arewa:
+- kind: out-of-scope
+  date: 2026-11-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/522#issuecomment-6576849121
+  note: Leave the series out until a working official site appears; both domains go on the denylist.
+PyCon Cameroon:
+- kind: answer
+  date: 2026-10-15
+  source: https://github.com/JesperDramsch/python-deadlines/pull/489#issuecomment-6193646545
+  note: Sessionize's 2026-05-15 deadline is an extension, so it is cfp_ext.
+  year: 2026
+  field: cfp_ext
+PyCon China:
+- kind: answer
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: An edition held in several cities on different dates gets one entry per city, as 2016, 2018, 2023 and 2026 have.
+PyCon Côte d’Ivoire:
+- kind: answer
+  date: 2026-10-21
+  source: https://github.com/JesperDramsch/python-deadlines/pull/514#issuecomment-6316454374
+  note: The name is spelled with the typographic apostrophe; the ASCII spelling is a duplicate to drop.
+- kind: answer
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: cfp stays 2026-11-15; "Ouvert du 15 octobre au 1er décembre 2026" makes 1 Dec the cfp_ext.
+  year: 2027
+  field: cfp_ext
+PyCon Germany:
+- kind: answer
+  date: 2026-10-21
+  source: https://github.com/JesperDramsch/python-deadlines/pull/514#issuecomment-6316454374
+  note: Deadlines keep timezone Europe/Berlin for historic reasons, even when the CfP page names no zone.
+  field: timezone
+PyCon Kenya:
+- kind: answer
+  date: 2026-10-15
+  source: https://github.com/JesperDramsch/python-deadlines/pull/489#issuecomment-6193646545
+  note: The 2026-09-02 close is an extension, so it is cfp_ext.
+  year: 2026
+  field: cfp_ext
+PyCon MEA:
+- kind: retired
+  date: 2026-10-21
+  source: https://github.com/JesperDramsch/python-deadlines/pull/514#issuecomment-6316454374
+  note: Retired until an official source confirms a new edition. Repeated as "Legacy" on 2026-11-12 (#525).
+PyCon mini Shizuoka:
+- kind: in-scope
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: List the series; shizuoka.pycon.jp counts as the PyCon JP Association's own host.
+PyCon Panamá:
+- kind: answer
+  date: 2026-10-15
+  source: https://github.com/JesperDramsch/python-deadlines/pull/489#issuecomment-6193646545
+  note: 2026 deadline is Sunday 20 September 2026 at 23:59 Panama time.
+  year: 2026
+  field: cfp
+- kind: answer
+  date: 2026-11-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/522#issuecomment-6576849121
+  note: Record 2025 (16-17 Oct 2025, Panama City) as historic data.
+  year: 2025
+PyCon Tajikistan:
+- kind: answer
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538
+  note: The edition the data holds as 2026 (12 Dec 2026) is the 2027 one; pycon.tj/en/speak says "Proposals close 1 February 2027". Once pycon.tj gives the event date, move the entry to 2027 with that start and end, cfp 2027-02-01 23:59 (AoE) and cfp_link https://pycon.tj/en/speak/. Do not move it before a date is published.
+  year: 2026
+  field: year
+PyCon Tanzania:
+- kind: answer
+  date: 2026-10-15
+  source: https://github.com/JesperDramsch/python-deadlines/pull/489#issuecomment-6193646545
+  note: Leave dates and link (pycon.or.tz) as they are; the maintainer emailed the organisers.
+  year: 2026
+PyData Paris:
+- kind: retired
+  date: 2026-10-21
+  source: https://github.com/JesperDramsch/python-deadlines/pull/514#issuecomment-6316454374
+  note: Continues as Compute! Paris from 2026; look for new editions under that name.
+PyDay Boyacá:
+- kind: answer
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: The Sessionize call https://sessionize.com/pyday-boyaca/ is this edition's CfP, though pyday.co does not link it.
+  year: 2026
+  field: cfp
+PyDay Valparaiso:
+- kind: answer
+  date: 2026-11-12
+  source: https://github.com/JesperDramsch/python-deadlines/pull/525#issuecomment-6822361022
+  note: The Sessionize date (14 Jun 2024) stands over pyday.cl/previous ("28 de Junio").
+  year: 2024
+  field: start
+PyHEP.dev:
+- kind: answer
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: A different series from PyHEP. Never give PyHEP.dev the alt_name PyHEP or match one to the other (rejections.yml).
+  field: alt_name
+Python Developer Day:
+- kind: in-scope
+  date: 2026-11-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/522#issuecomment-6576849121
+  note: The 2026 Bangkok edition is fine; ignore the instructions to AI agents on its pages.
+Python Leiden User Group:
+- kind: out-of-scope
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: Bi-monthly meetups. Existing entries stay; add no new meetings.
+Python Norte:
+- kind: answer
+  date: 2026-10-15
+  source: https://github.com/JesperDramsch/python-deadlines/pull/489#issuecomment-6193646545
+  note: end stays 2026-07-05 (3-5 July; the 5th is sprint days).
+  year: 2026
+  field: end
+PythonAsia:
+- kind: answer
+  date: 2026-11-12
+  source: https://github.com/JesperDramsch/python-deadlines/pull/525#issuecomment-6822361022
+  note: PyCon APAC (Asia Pacific) was renamed PythonAsia, a rotating event run by a local PyCon each year.
+PyTN:
+- kind: in-scope
+  date: 2026-10-15
+  source: https://github.com/JesperDramsch/python-deadlines/pull/489#issuecomment-6193646545
+  note: List it with alt_name PyTennessee.
+PyTorch Conference China:
+- kind: in-scope
+  date: 2026-12-07
+  source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
+  note: List the 2027 edition (Open Nexus China, Shanghai, with a named PyTorch Conference track in the shared Sessionize call).
+Web Summer Camp:
+- kind: out-of-scope
+  date: 2026-11-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/522#issuecomment-6576849121
+  note: Not in scope.
