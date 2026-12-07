@@ -6,7 +6,7 @@ name: Archive Resolve
 # - A yearless link on a superseded edition (it has ended and a later edition
 #   of the series is in the data) gets the last capture on or before its end
 #   plus 14 days. So does a link that is gone on an edition that has ended.
-#   A link with no such capture stays as it is and is listed in the rolling PR.
+#   A link with no such capture stays as it is and is listed in the run log.
 #   Captures are looked up with one CDX request per host where it can, one
 #   request at a time, 1 s apart, with 5 s instead after every 10th. A refused request is
 #   retried after 10, 20 and 40 s (3 minutes of waiting per run at most);
@@ -223,13 +223,12 @@ jobs:
 
       # The rolling PR body has one block per writer (utils/desk_pr_body.py).
       # This job owns COMMITTED:archive, one line per commit naming the
-      # editions it changed, and NEEDS:archive, the links that have no capture
-      # from their edition's time (at most 50 lines, so the body stays under
-      # GitHub's limit; lookups that failed or were left for the next run are
-      # not listed, since the next run tries them again). That list comes back
-      # every week whether or not the run changed data, so NEEDS:archive is
-      # replaced on every run that finds an open PR, and emptied when empty. A run with no change
-      # does not open a PR for it.
+      # editions it changed, and NEEDS:archive, which archive_resolve.py now
+      # leaves empty: a link with no capture from its edition's time cannot be
+      # fixed after the fact, so only the run log lists it, and a lookup that
+      # failed or was deferred is tried again next run. Every run that finds an
+      # open PR sets NEEDS:archive, which clears anything an older run listed.
+      # A run with no change does not open a PR for it.
       # The script comes from the commit this run started on: the accumulator
       # branch checked out here may not have it yet.
       - name: Update the rolling PR
