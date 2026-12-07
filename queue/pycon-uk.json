@@ -1,0 +1,20 @@
+{
+  "handled": [],
+  "items": [
+    {
+      "id": "6c77de9a2d4a2839fea21338d60cdd6a8a069f75",
+      "kind": "signal",
+      "payload": {
+        "diff": "2026.pyconuk.org Sadly we’ve been unable to find a Conference Director, so there won’t be a PyCon UK 2026. We intend to put together a grants program to support alternative / more local events in its place. If you are interested in being part of the organising team (or indeed, Conference Director!) for 2027, please contact kristian.glass@uk.python.org PyCon UK 2025 Contact Theatre, Manchester Friday 19th September to Monday 22nd September * Home * Sponsors * Django Girls * Code of Conduct * Inclusion * Schedule * Sprints * Venue * Local Info * FAQ * Blog * Public Health Policy * Contact Us Thanks everyone for helping make a great PyCon UK 2025. We hope to see you again next year! Media Day 1 pictures | Day 1 videos main stage | Day 1 videos space 2 Day 2 pictures | Day 2 videos main stage | Day 2 videos space 2 Day 3 pictures | Day 3 videos main stage | Day 3 videos space 2 You can follow us on * YouTube * Bluesky (@pyconuk.org) * LinkedIn * Mastodon (@PyConUK@fosstodon.org) * X(Twitter) (@PyConUK) PyCon UK related merchandise is available here. Alternatively, you can knit your own snakes using patterns created by one of our volunteers, Becky Smith. Photo of snakes created by PyCon UK volunteer Becky Smith. Help, I'm new to Python and PyCon UK! What does all this mean?",
+        "trigger": "website_change",
+        "watch_uuid": "61341ce4-0386-4c57-b3dc-ee7e76c4f1f5"
+      },
+      "received": "2026-12-07T21:41:17Z",
+      "source": "changedetection",
+      "title": "[Conference] PyCon UK",
+      "url": "https://2027.pyconuk.org",
+      "year": null
+    }
+  ],
+  "series": "PyCon UK"
+}
