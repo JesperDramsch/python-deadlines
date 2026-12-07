@@ -36,8 +36,10 @@ import yaml
 
 try:
     from logging_config import get_logger
+    from tidy_conf.links import normalize_url_pointer
 except ImportError:
     from .logging_config import get_logger
+    from .tidy_conf.links import normalize_url_pointer
 
 
 # Constants
@@ -417,8 +419,15 @@ def apply_updates(
 
             # Skip if field already has a valid (non-TBA) value
             if old_value and old_value_str not in TBA_WORDS and old_value_str != "":
-                # Add to review if the values differ - might be worth checking
-                if old_value != value:
+                # Add to review if the values differ - might be worth checking. URLs that
+                # differ only by scheme, "www.", host case or a trailing slash are the same
+                # page and never worth a reviewer's look.
+                same = old_value == value or (
+                    field_name in URL_FIELDS
+                    and isinstance(old_value, str)
+                    and normalize_url_pointer(old_value) == normalize_url_pointer(value)
+                )
+                if not same:
                     review_items.append(
                         f"⚠️ {update.conference} {update.year}: {field_name} - "
                         f"existing='{old_value}' vs found='{value}' (kept existing)",
