@@ -149,6 +149,34 @@ class TestSupersededCandidates:
             (2024, "coc", "https://pycon.tz/conduct/", "superseded"),
         ]
 
+    @pytest.mark.parametrize(
+        "url",
+        [
+            "https://forms.gle/jQVrF3sXSQKBCHcM7",
+            "https://docs.google.com/forms/d/e/1FAIpQLSf/viewform",
+            "https://forms.office.com/r/abc123",
+            "https://example.typeform.com/to/abc",
+            "https://tally.so/r/abc",
+        ],
+    )
+    def test_forms_are_left_alone(self, url):
+        entries = [
+            _edition(2024, date(2024, 4, 22), cfp_link=url, finaid="https://pytexas.org/finaid/"),
+            _edition(2025, date(2025, 4, 23)),
+        ]
+
+        candidates = archive_resolve.superseded_candidates(entries, TODAY)
+
+        assert [(c.field, c.url) for c in candidates if c.field != "link"] == [
+            ("finaid", "https://pytexas.org/finaid/"),
+        ]
+
+    def test_other_google_docs_pages_are_still_candidates(self):
+        url = "https://docs.google.com/document/d/abc/edit"
+        entries = [_edition(2024, date(2024, 4, 22), cfp_link=url), _edition(2025, date(2025, 4, 23))]
+
+        assert ("cfp_link", url) in [(c.field, c.url) for c in archive_resolve.superseded_candidates(entries, TODAY)]
+
     def test_year_urls_and_archive_links_are_left_alone(self):
         entries = [
             _edition(
@@ -450,10 +478,9 @@ class TestMain:
             "- PyCon Tanzania 2024: `sponsor` https://pycon.or.tz/sponsor/ → "
             "https://web.archive.org/web/20241004214743/https://pycon.or.tz/sponsor/",
         ]
-        assert (repo / "needs.md").read_text(encoding="utf-8") == (
-            "- [ ] PyCon Tanzania 2024: `coc` https://pycon.tz/conduct/ (superseded) kept: "
-            "no capture on or before 2024-12-04\n"
-        )
+        # The coc has no capture and keeps its link; nothing goes to the PR's Needs block
+        assert old["coc"] == "https://pycon.tz/conduct/"
+        assert (repo / "needs.md").read_text(encoding="utf-8") == ""
 
     def test_nothing_replaced_leaves_the_files_alone(self, repo, monkeypatch):
         before = (repo / "_data" / "archive.yml").read_text(encoding="utf-8")
@@ -657,29 +684,6 @@ class TestBatches:
 
         # 1 s between requests within a batch, 5 s instead after every 10th
         assert slept == [1] * 9 + [5] + [1] * 9 + [5] + [1] * 4
-
-
-class TestNeedsList:
-    """Only URLs with no capture need a person, and the list is capped for the PR body."""
-
-    def _outcome(self, kind, n=0):
-        (candidate,) = _candidates(f"https://example{n}.org/")
-        return archive_resolve.Outcome(candidate, None, "detail", kind)
-
-    def test_lists_only_what_it_is_given(self):
-        text = archive_resolve.needs_list([self._outcome("no-capture")])
-
-        assert text.startswith("- [ ] PyCon Tanzania 2024: `link` https://example0.org/")
-        assert text.count("\n") == 1
-
-    def test_capped(self):
-        text = archive_resolve.needs_list([self._outcome("no-capture", n) for n in range(5)], limit=2)
-
-        assert text.splitlines()[-1] == "- 3 more without a capture: see the Archive Resolve run log"
-        assert len(text.splitlines()) == 3
-
-    def test_empty(self):
-        assert archive_resolve.needs_list([]) == ""
 
 
 class TestRequestAll:

@@ -9,7 +9,8 @@ capture from the edition's own time, and does the weekly link check:
 1. **Superseded links.** An edition is superseded once it has ended and a later
    edition of the same ``conference`` is in the data. Each of its URL fields
    (``link``, ``cfp_link``, ``sponsor``, ``finaid``, ``coc``) that holds no
-   four-digit year and is not an archive link already is a candidate.
+   four-digit year and is not an archive link already is a candidate, except a
+   form on a form service (``is_form``), which belongs to one edition.
 2. **Link check** (skipped with ``--no-probe``). Every live URL in the data is
    requested once, ``WORKERS`` at a time in threads of this one process and at
    most ``PER_HOST`` at a time per site. A URL that redirects to another site is queued for the desk
@@ -21,7 +22,8 @@ capture from the edition's own time, and does the weekly link check:
    on hosts that carry many sites (``SHARED_HOSTS``). The last capture on or
    before the edition's ``end`` plus 14 days (``wayback.pick_capture``)
    replaces the URL, with its full timestamp. When there is none, the URL stays
-   and is listed for the maintainer. Requests go out one at a time,
+   and the run log lists it: a capture cannot be made after the fact, so there
+   is nothing for the maintainer to decide and the rolling PR does not list it. Requests go out one at a time,
    ``SPACING`` seconds apart, in batches of ``BATCH_SIZE`` with a longer pause
    between batches. When the archive refuses one,
    the run waits 10, 20 and 40 seconds (``BACKOFF``), retrying the same request
@@ -126,8 +128,10 @@ SHARED_HOSTS = frozenset(
         "luma.com",
     },
 )
-# Most "no capture" lines the rolling PR lists; the rest are counted
-NEEDS_LIMIT = 50
+# Form services: each form belongs to one edition and never comes to show a later
+# one, so a superseded edition's form link is left as it is (a deleted form is
+# still caught by the link check)
+FORM_HOSTS = frozenset({"forms.gle", "forms.office.com", "forms.microsoft.com", "tally.so"})
 
 
 @dataclass(frozen=True)
@@ -234,6 +238,27 @@ def has_year(url: str) -> bool:
     return bool(YEAR.search(url))
 
 
+def is_form(url: str) -> bool:
+    """Check whether a URL is a form on a form service, which belongs to one edition.
+
+    Parameters
+    ----------
+    url : str
+        A link
+
+    Returns
+    -------
+    bool
+        True for Google Forms (``forms.gle``, ``docs.google.com/forms/``), Microsoft
+        Forms, Typeform and Tally links
+    """
+    parsed = urlparse(url)
+    host = (parsed.hostname or "").lower().removeprefix("www.")
+    if host in FORM_HOSTS or host == "typeform.com" or host.endswith(".typeform.com"):
+        return True
+    return host == "docs.google.com" and parsed.path.startswith("/forms/")
+
+
 def superseded(entries: list[dict], today: date) -> list[dict]:
     """Return the editions that have ended and have a later edition in the data.
 
@@ -264,7 +289,7 @@ def superseded(entries: list[dict], today: date) -> list[dict]:
 
 
 def superseded_candidates(entries: list[dict], today: date) -> list[Candidate]:
-    """Return the yearless live URLs of superseded editions.
+    """Return the yearless live URLs of superseded editions, forms left out (``is_form``).
 
     Parameters
     ----------
@@ -282,7 +307,7 @@ def superseded_candidates(entries: list[dict], today: date) -> list[Candidate]:
     for entry in superseded(entries, today):
         for field in URL_FIELDS:
             url = live_url(entry.get(field))
-            if url and not has_year(url):
+            if url and not has_year(url) and not is_form(url):
                 candidates.append(Candidate(entry, field, url, "superseded"))
     return candidates
 
@@ -615,7 +640,11 @@ def build_parser() -> argparse.ArgumentParser:
         help=f"Seconds to wait after every {BATCH_SIZE} CDX requests",
     )
     parser.add_argument("--changes", type=Path, help="File to write the replaced URLs to, as Markdown")
-    parser.add_argument("--needs", type=Path, help="File to write the URLs with no capture to, as a checklist")
+    parser.add_argument(
+        "--needs",
+        type=Path,
+        help="File the rolling PR's NEEDS:archive block is set from; written empty, which clears it",
+    )
     parser.add_argument("--summary", type=Path, help="File to append the run's counts to, as Markdown")
     return parser
 
@@ -660,36 +689,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.changes:
         args.changes.write_text("".join(f"{describe(o)}\n" for o in by_kind["replaced"]), encoding="utf-8")
     if args.needs:
-        args.needs.write_text(needs_list(by_kind["no-capture"]), encoding="utf-8")
+        # Nothing the run finds needs a person: a URL with no capture keeps its link
+        # (the run log lists it) and a failed or deferred lookup is tried again next run
+        args.needs.write_text("", encoding="utf-8")
     if args.summary:
         with args.summary.open("a", encoding="utf-8") as f:
             f.write(report)
     return 0
-
-
-def needs_list(outcomes: list[Outcome], limit: int = NEEDS_LIMIT) -> str:
-    """Render the URLs that have no capture from their edition's time, for the rolling PR.
-
-    Only these need a person: a failed or deferred lookup is tried again on the
-    next run. The list is cut at ``limit`` lines to keep the PR body under
-    GitHub's size limit; the run log has every line.
-
-    Parameters
-    ----------
-    outcomes : list[Outcome]
-        The "no-capture" outcomes
-    limit : int
-        The most lines to list
-
-    Returns
-    -------
-    str
-        A Markdown checklist, empty when there is nothing to list
-    """
-    lines = [f"{describe(outcome)}\n" for outcome in outcomes[:limit]]
-    if len(outcomes) > limit:
-        lines.append(f"- {len(outcomes) - limit} more without a capture: see the Archive Resolve run log\n")
-    return "".join(lines)
 
 
 def summary(by_kind: dict[str, list[Outcome]], moved: int) -> str:
