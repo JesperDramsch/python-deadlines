@@ -1144,3 +1144,77 @@ class TestCli:
         )
 
         assert len(worklist["items"]) == 3
+
+
+def decision(kind, **fields):
+    """Build one decision the way load_decisions returns it."""
+    return {
+        "kind": kind,
+        "date": date(2026, 10, 1),
+        "source": "https://github.com/JesperDramsch/python-deadlines/pull/1#issuecomment-1",
+        "note": "Decided.",
+        **fields,
+    }
+
+
+class TestDecisions:
+    """The maintainer's decisions register settles questions so the desk does not ask them again."""
+
+    def stale(self, name):
+        return dataset(archive=[conf(name, 2024), conf(name, 2025)])
+
+    @pytest.mark.parametrize("kind", ["retired", "out-of-scope"])
+    def test_settled_series_gets_no_stale_series_item(self, kind):
+        name = name_in_slot("PyCon Stale", TODAY.weekday())
+
+        assert items(build(self.stale(name))) != []
+        assert items(build(self.stale(name), decisions={name: [decision(kind)]})) == []
+
+    def test_decision_for_one_edition_does_not_settle_the_series(self):
+        name = name_in_slot("PyCon Stale", TODAY.weekday())
+
+        worklist = build(self.stale(name), decisions={name: [decision("out-of-scope", year=2026)]})
+
+        assert [item["reasons"] for item in items(worklist)] == [["stale-series"]]
+
+    @pytest.mark.parametrize(("revisit", "settled"), [(TODAY + timedelta(days=1), True), (TODAY, False)])
+    def test_decision_lapses_on_its_revisit_date(self, revisit, settled):
+        name = name_in_slot("PyCon Stale", TODAY.weekday())
+
+        worklist = build(self.stale(name), decisions={name: [decision("retired", revisit=revisit)]})
+
+        assert (items(worklist) == []) is settled
+
+    def test_items_carry_the_series_decisions(self):
+        data = dataset([conf("PyCon Example", 2026)])
+        answer = decision("answer", year=2026, field="end")
+
+        item = only(build(data, [queue_item(title="PyCon Example")], decisions={"PyCon Example": [answer]}))
+
+        assert item["context"]["decisions"] == [
+            {"series": "PyCon Example", **answer, "date": "2026-10-01"},
+        ]
+
+    def test_items_without_decisions_have_no_decisions_key(self):
+        data = dataset([conf("PyCon Example", 2026)])
+
+        item = only(build(data, [queue_item(title="PyCon Example")], decisions={"PyCon Other": [decision("answer")]}))
+
+        assert "decisions" not in item["context"]
+
+    def test_untracked_in_scope_series_gets_a_scouter_item_on_its_weekday(self):
+        name = name_in_slot("PyCon New", TODAY.weekday())
+        register = {name: [decision("in-scope")]}
+
+        item = only(build(dataset(), decisions=register))
+        other_day = build(dataset(), today=TODAY + timedelta(days=1), decisions=register)
+
+        assert (item["skill"], item["reasons"], item["conference"]) == ("scouter", ["decision"], name)
+        assert item["context"]["decisions"][0]["kind"] == "in-scope"
+        assert items(other_day) == []
+
+    def test_tracked_in_scope_series_gets_no_scouter_item(self):
+        name = name_in_slot("PyCon New", TODAY.weekday())
+        data = dataset([conf(name, 2026)])
+
+        assert items(build(data, decisions={name: [decision("in-scope")]})) == []

@@ -17,6 +17,7 @@ try:
     from tidy_conf import write_conference_yaml
     from tidy_conf.countries import normalize_place
     from tidy_conf.date import clean_dates
+    from tidy_conf.decisions import load_decisions
     from tidy_conf.latlon import add_latlon
     from tidy_conf.links import drop_redundant_link_fields
     from tidy_conf.schema import Conference
@@ -29,6 +30,7 @@ except ImportError:
     from .tidy_conf import write_conference_yaml
     from .tidy_conf.countries import normalize_place
     from .tidy_conf.date import clean_dates
+    from .tidy_conf.decisions import load_decisions
     from .tidy_conf.latlon import add_latlon
     from .tidy_conf.links import drop_redundant_link_fields
     from .tidy_conf.schema import Conference
@@ -258,6 +260,10 @@ def sort_data(base="", prefix=""):
     out_archive = Path(base, "_data", f"{prefix}archive.yml")
     legacy = Path(base, "_data", "legacy.yml")
     out_legacy = Path(base, "_data", f"{prefix}legacy.yml")
+
+    # The decisions register is not sorted here, only checked, so a bad edit fails
+    # before anything is written (raises ValueError naming every problem).
+    load_decisions(Path(base, "utils", "tidy_conf", "data", "decisions.yml"))
 
     logger.info("📊 Loading conference data files")
     data = []

@@ -53,6 +53,8 @@ Done when: every signal above has a noted outcome.
 
 A change set flagged `denylist-review` gets `needs-maintainer`, whatever its checks show.
 
+Before returning `needs-maintainer`, look the series up in `utils/tidy_conf/data/decisions.yml` (AGENTS.md "Maintainer decisions"). An active decision that answers the question settles it: an `in-scope` decision settles scope, so accept when the other checks pass; an `out-of-scope` or `retired` decision makes it a reject. Name the decision in `reason`.
+
 - `accept`: the changes pass and, for a new series, no signal against was found and at least one signal for was. A failing change or variation goes in `drop` with its reason and the rest stand, as long as a new entry keeps every field `utils/tidy_conf/schema.py` requires.
 - `reject`: the domain is on the denylist's `reject` list; the find shows pay-to-present fees, paid publication or no Python content; or nothing usable passes. Give the reason.
 - `needs-maintainer`: everything in between, such as a page that did not render, the denylist's `review` list, mixed signals, or sources that disagree beyond the precedence rule in AGENTS.md. A deadline conflict an anchored platform settles (AGENTS.md "Deadline conflicts") is not one of these: when its checks pass, accept it and keep the `sources-disagree` flag for the PR.

@@ -32,6 +32,15 @@ in the output:
    each picked on one weekday in seven by a hash of its name.
 4. One open-ended scouting item, unless --no-scout is given.
 
+The maintainer's decisions register (utils/tidy_conf/data/decisions.yml) shapes
+the list. A series with an active ``retired`` or ``out-of-scope`` decision gets
+no stale-series item. A series with an active ``in-scope`` decision that no data
+file holds gets a scouter item with reason ``decision`` on its rotation weekday,
+placed with the queue items. Every item about a series the register names carries that series' active
+decisions in context["decisions"], so the researcher, the critic and the desk
+apply an answer instead of asking for it again. A decision is active until its
+``revisit`` date.
+
 Items for the same skill, conference and year are merged. The same data,
 queue and date always give the same output. Nothing here touches the network.
 
@@ -68,6 +77,8 @@ try:
     from desk_queue import record_names
     from sort_yaml import DATEFORMAT
     from sort_yaml import DEFAULT_CFP_TIME
+    from tidy_conf.decisions import active
+    from tidy_conf.decisions import load_decisions
     from tidy_conf.titles import normalize_conference_name
     from tidy_conf.yaml import load_title_mappings
 except ImportError:
@@ -79,6 +90,8 @@ except ImportError:
     from .desk_queue import record_names
     from .sort_yaml import DATEFORMAT
     from .sort_yaml import DEFAULT_CFP_TIME
+    from .tidy_conf.decisions import active
+    from .tidy_conf.decisions import load_decisions
     from .tidy_conf.titles import normalize_conference_name
     from .tidy_conf.yaml import load_title_mappings
 
@@ -95,6 +108,7 @@ REASONS = (
     "drift",
     "candidate",
     "registry",
+    "decision",
     "tba-rotation",
     "stale-series",
     "scout",
@@ -362,7 +376,12 @@ def tba_rotation(conferences: Iterable[dict], today: date) -> list[dict]:
     return sorted(items, key=_by_name)
 
 
-def stale_series(data: dict[str, list[dict]], today: date, known_mappings: dict) -> list[dict]:
+def stale_series(
+    data: dict[str, list[dict]],
+    today: date,
+    known_mappings: dict,
+    settled: frozenset[str] = frozenset(),
+) -> list[dict]:
     """Return a new-year-checker item for each stale series whose rotation slot is today.
 
     Parameters
@@ -373,6 +392,8 @@ def stale_series(data: dict[str, list[dict]], today: date, known_mappings: dict)
         The UTC date the worklist is for; its year is the lookback reference.
     known_mappings : dict
         Reverse titles.yml mapping from load_title_mappings(reverse=True).
+    settled : frozenset[str]
+        Series keys with an active retired or out-of-scope decision; they get no item.
 
     Returns
     -------
@@ -399,6 +420,7 @@ def stale_series(data: dict[str, list[dict]], today: date, known_mappings: dict)
         )
         for candidate in candidates
         if rotation_slot(candidate["conference"]) == today.weekday()
+        and series_key(candidate["conference"], known_mappings) not in settled
     ]
     return sorted(items, key=_by_name)
 
@@ -593,6 +615,44 @@ def _route_queue_item(item: dict, editions: dict, lookup: dict, known_mappings: 
     return _new_item(skill, reason, conference, year, queue_refs=refs)
 
 
+def _decision_index(decisions: dict[str, list[dict]], today: date, known_mappings: dict) -> dict[str, list[dict]]:
+    """Map each series key to its active decisions, as JSON-ready dicts naming the register's series."""
+    index: dict[str, list[dict]] = {}
+    for name, entries in decisions.items():
+        for decision in entries:
+            if active(decision, today):
+                record = {"series": name, **_jsonable(decision)}
+                index.setdefault(series_key(name, known_mappings), []).append(record)
+    return index
+
+
+def _settled(index: dict[str, list[dict]]) -> frozenset[str]:
+    """Return the series keys whose active decisions retire them or keep them out."""
+    return frozenset(
+        key
+        for key, entries in index.items()
+        if any(d["kind"] in ("retired", "out-of-scope") and "year" not in d for d in entries)
+    )
+
+
+def decision_items(index: dict[str, list[dict]], editions: dict, today: date) -> list[dict]:
+    """Return a scouter item for each in-scope series that no data file holds yet.
+
+    Like a stale series, each is picked on one weekday in seven by a hash of its name, so a
+    series the desk cannot add yet (a source missing, no edition announced) is not
+    researched again every day.
+    """
+    items = []
+    for key, entries in index.items():
+        if key in editions or rotation_slot(entries[0]["series"]) != today.weekday():
+            continue
+        for decision in entries:
+            if decision["kind"] == "in-scope":
+                items.append(_new_item("scouter", "decision", decision["series"]))
+                break
+    return sorted(items, key=_by_name)
+
+
 def _merge(items: list[dict]) -> list[dict]:
     """Merge items for the same (skill, conference, year), keeping first-seen order."""
     merged: dict[tuple, dict] = {}
@@ -623,6 +683,7 @@ def build_worklist(
     scout: bool = True,
     generated: str | None = None,
     known_mappings: dict | None = None,
+    decisions: dict[str, list[dict]] | None = None,
 ) -> dict:
     """Build the worklist document.
 
@@ -642,6 +703,8 @@ def build_worklist(
         Timestamp for the "generated" field. Defaults to the current UTC time.
     known_mappings : dict, optional
         Reverse titles.yml mapping from load_title_mappings(reverse=True). Loaded when omitted.
+    decisions : dict[str, list[dict]], optional
+        The decisions register as load_decisions returns it. None means an empty register.
 
     Returns
     -------
@@ -653,13 +716,21 @@ def build_worklist(
     conferences = data.get("conferences") or []
     editions, lookup = _index(data, known_mappings)
 
-    items = deadline_checks(conferences, today)
     due = [queue_item for queue_item in queue_items if not _snoozed(queue_item, today)]
     queue_order = sorted(due, key=lambda q: (str(q.get("file")), str(q.get("received")), str(q.get("id"))))
+    decided = _decision_index(decisions or {}, today, known_mappings)
+
+    items = deadline_checks(conferences, today)
     items.extend(_route_queue_item(queue_item, editions, lookup, known_mappings, today) for queue_item in queue_order)
+    items.extend(decision_items(decided, editions, today))
     items.extend(tba_rotation(conferences, today))
-    items.extend(stale_series(data, today, known_mappings))
+    items.extend(stale_series(data, today, known_mappings, _settled(decided)))
     items = _merge(items)
+    for item in items:
+        if item["conference"]:
+            found = decided.get(series_key(item["conference"], known_mappings))
+            if found:
+                item["context"]["decisions"] = found
     if scout:
         items.append(_new_item("scouter", "scout"))
     for item in items:
@@ -720,7 +791,8 @@ def main(argv: list[str] | None = None) -> None:
         parser.error(f"--queue-dir {args.queue_dir} is not a directory")
     today = args.today or datetime.now(tz=timezone.utc).date()
     queue_items = load_queue(args.queue_dir) if args.queue_dir is not None else []
-    worklist = build_worklist(load_data(args.base), queue_items, today, scout=not args.no_scout)
+    decisions = load_decisions(args.base / "utils" / "tidy_conf" / "data" / "decisions.yml")
+    worklist = build_worklist(load_data(args.base), queue_items, today, scout=not args.no_scout, decisions=decisions)
     print(json.dumps(worklist, indent=2))
 
 

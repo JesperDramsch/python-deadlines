@@ -8,6 +8,7 @@ pythondeadlin.es lists Python conferences with their Call for Proposals (CfP) de
 - `_data/types.yml`: the `sub` codes.
 - `utils/tidy_conf/data/titles.yml`: canonical series names and the spellings folded into them. Agents only add variations to it ("Data mechanics"). `rejections.yml` beside it: names that look alike but belong to different series, kept by the maintainer.
 - `utils/tidy_conf/data/denylist.yml`: domains the critic rejects or sends to the maintainer.
+- `utils/tidy_conf/data/decisions.yml`: the maintainer's decisions about series and editions ("Maintainer decisions"). The desk adds the maintainer's answers to it; nobody else edits it.
 - `.claude/routines/desk.md`: the scheduled desk run, for the agent running as the desk.
 - `.claude/skills/`: `enricher`, `new-year-checker`, `scouter` and `critic`, each run by a subagent the desk hands one item.
 - `.claude/agents/desk-research.md`: the subagent type the desk starts for every researcher and critic, with only the Read, Grep, Glob, WebFetch and WebSearch tools.
@@ -68,6 +69,15 @@ A CfP closes when the platform that takes the submissions closes it, whatever th
 3. **Zone.** The platform's stated zone becomes `timezone`. pretalx names an IANA zone. Sessionize states an offset such as "(UTC-04:00)": take the IANA zone of the event's location that has that offset on the deadline date.
 4. **Conversion.** `timezone` applies to both `cfp` and `cfp_ext`. When the new zone differs from the zone the existing `cfp` was stated in (no `timezone` means AoE), the change set also re-expresses `cfp` in the new zone at the same instant: `old` is the current value, `url` and `quote` are the page that states the original deadline (or `carried from` its earlier change), and `reason` names both zones. This keeps the deadline as stated, so it is not a replacement under "Complete data". The desk computes the converted value with `utils/convert_deadline.py`, never by hand.
 5. **Record.** Flag `sources-disagree`, naming both sources, so the conflict shows in the PR. It is information, not a question for the maintainer.
+
+## Maintainer decisions
+
+`utils/tidy_conf/data/decisions.yml` keeps the maintainer's answers so they are not asked twice: series kept out (`out-of-scope`), series that have ended (`retired`), series whose scope is settled (`in-scope`) and answers to single questions (`answer`). Its header explains the fields. A worklist item about a series the register names carries that series' decisions in `context.decisions`; for anything else, look the series up there, matching names as for a tracked find ("Names").
+
+- A decision is active until its `revisit` date, and for ever without one.
+- An active decision settles its question. Follow it instead of returning a `needs-maintainer`, `legacy-suspect` or `lead` result about it, and name it in `reason` as `decided <date>, <source>`. `out-of-scope` and `retired` keep the series out: a find of it is dismissed and gives no lead. `in-scope` settles only "What gets listed"; every other check on a new series still applies. An `answer` settles the question its `note` states, for its `year` and `field` when it gives them.
+- A decision never stands in for evidence: a value it calls for still needs its URL and quote.
+- Raise a settled question again only when a primary source dated after the decision contradicts it, such as a retired series announcing a new edition. Say so in `reason` and name both the decision and the new source.
 
 ## Change sets
 

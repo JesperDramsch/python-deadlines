@@ -22,7 +22,7 @@ The desk hands you the daily `scout` item, or an item about a series no data fil
      - pretalx and Sessionize event pages, found by web search (`site:pretalx.com python <year>`, `site:sessionize.com pycon`).
      - Regional community event sites: national Python associations, PyLadies chapters, PyData chapter pages.
    Done when: every source type was searched and each find is listed with the URL it came from.
-2. **Scope.** Check each find against AGENTS.md "What gets listed".
+2. **Scope.** Check each find against AGENTS.md "What gets listed" and "Maintainer decisions": an active `out-of-scope` or `retired` decision dismisses the find, and an active `in-scope` decision settles its scope.
    Done when: each find is in scope, or dismissed with the reason.
 3. **Untracked check.** Apply AGENTS.md "Names": search the find's name, ignoring case and accents, in `conference` and `alt_name` across all three data files and in the keys and variations of `utils/tidy_conf/data/titles.yml`; grep the data files for its link's domain and compare each entry found by name and path. A domain match alone never makes a find tracked.
    A find tracked by link under a name that gives a variation (AGENTS.md "Names") is a `change` set for the series it matched, with that variation in `titles` and no `changes`.
