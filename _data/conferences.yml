@@ -287,6 +287,7 @@
   link: https://pycon.ci/
   cfp_link: https://pycon.ci/participer/cfp
   cfp: '2026-11-15 23:59:59'
+  cfp_ext: '2026-12-01 23:59:00'
   timezone: Africa/Abidjan
   place: Abidjan, Côte d'Ivoire
   start: 2027-01-22

@@ -455,10 +455,30 @@
     latitude: 3.8689867
     longitude: 11.5213344
 
+- conference: PyCon China
+  year: 2026
+  link: https://cn.pycon.org/2026/
+  cfp: TBA
+  place: Shenzhen, China
+  start: 2026-09-13
+  end: 2026-09-13
+  sponsor: https://cn.pycon.org/2026/en/supporter/
+  coc: https://cn.pycon.org/2026/en/coc/
+  twitter: PyConChina
+  youtube: https://www.youtube.com/channel/UC6wdANyncX4Bc59wTVKrUlw
+  sub: PY
+  location:
+  - title: PyCon China 2026
+    latitude: 22.5445741
+    longitude: 114.0545429
+
 - conference: PyDay Boyacá
   year: 2026
   link: https://www.pyday.co/
-  cfp: None
+  cfp_link: https://sessionize.com/pyday-boyaca/
+  cfp: '2026-08-08 23:59:00'
+  cfp_ext: '2026-08-14 23:59:00'
+  timezone: America/Bogota
   place: Sogamoso, Colombia
   start: 2026-09-12
   end: 2026-09-12
@@ -487,7 +507,6 @@
     longitude: 4.8901
 
 - conference: PyHEP.dev
-  alt_name: PyHEP
   year: 2026
   link: https://indico.nikhef.nl/event/7873/
   cfp_link: https://indico.nikhef.nl/event/7873/abstracts/
@@ -524,8 +543,6 @@
   link: https://cn.pycon.org/2026/
   cfp: TBA
   place: Shanghai, China
-  extra_places:
-  - Shenzhen, China
   start: 2026-09-05
   end: 2026-09-05
   sponsor: https://cn.pycon.org/2026/en/supporter/
@@ -537,9 +554,6 @@
   - title: PyCon China 2026
     latitude: 31.2323437
     longitude: 121.4691024
-  - title: PyCon China 2026
-    latitude: 22.5445741
-    longitude: 114.0545429
 
 - conference: PyCon Portugal
   alt_name: PyCon PT
@@ -1122,6 +1136,8 @@
   place: Leiden, The Netherlands
   start: 2026-05-28
   end: 2026-05-28
+  coc: https://pythonleiden.nl/code-of-conduct.html
+  mastodon: https://fosstodon.org/@pythonleiden
   sub: PY
   location:
   - title: Python Leiden User Group 2026
@@ -2174,6 +2190,7 @@
   link: https://wagtail.org/wagtail-space-2025/
   cfp_link: https://pretalx.com/wagtail-space-2025/cfp
   cfp: '2025-08-15 23:59:00'
+  cfp_ext: '2025-08-22 23:59:00'
   timezone: UTC
   place: Online
   start: 2025-10-08
@@ -2757,11 +2774,12 @@
     longitude: 14.4212535
 
 - conference: PyHEP.dev
-  alt_name: PyHEP
   year: 2025
   link: https://indico.cern.ch/event/1515852/
   cfp_link: https://indico.cern.ch/event/1515852/abstracts/
-  cfp: '2025-07-08 23:59:00'
+  cfp: '2025-07-04 23:59:00'
+  cfp_ext: '2025-07-09 04:59:00'
+  timezone: America/Los_Angeles
   place: Seattle, USA
   start: 2025-07-14
   end: 2025-07-17
@@ -4364,7 +4382,6 @@
     longitude: 14.592912670292268
 
 - conference: PyHEP.dev
-  alt_name: PyHEP
   year: 2024
   link: https://indico.cern.ch/event/1375573/
   cfp_link: https://indico.cern.ch/event/1375573/abstracts/

@@ -37,6 +37,12 @@ alt_name:
   PyCon South Africa:
     variations:
     - PyCon Africa
+  PyHEP:
+    variations:
+    - PyHEP.dev
+  PyHEP.dev:
+    variations:
+    - PyHEP
   Python Austria:
     variations:
     - PyCon Australia
