@@ -9,6 +9,21 @@
     "085fdc32a86a33102edba11e3cdc0e95c424395c",
     "82f649032000f828efa4429de9b99301f877aed9"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "6af403d63e016a344179a82f07d5b01a3a1ebc68",
+      "kind": "signal",
+      "payload": {
+        "diff": "* About * Schedule 76 devrooms, 515 talks and 589 speakers",
+        "trigger": "website_change",
+        "watch_uuid": "cdc6d2bc-03cb-4e59-9643-ea4b2498c43e"
+      },
+      "received": "2026-12-09T23:17:31Z",
+      "source": "changedetection",
+      "title": "FOSDEM 2026 - Main",
+      "url": "https://fosdem.org/2027/",
+      "year": 2026
+    }
+  ],
   "series": "FOSDEM"
 }
