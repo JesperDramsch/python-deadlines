@@ -3,6 +3,21 @@
     "fe6d8d7395c32288187abd7c02c1c5b34fca102a",
     "22eb51c50a996b550803c89179a4ba48b6276ffa"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "b9fa0aa171fbdeba838016abea6bfaae97e99375",
+      "kind": "signal",
+      "payload": {
+        "diff": "PyOhio 2027 July 24–25, 2027 Cleveland State University Student Center Cleveland, OH 📅 Add to Calendar ICS Google Calendar Sponsor PyOhio Interested in sponsoring PyOhio 2027? Check out our sponsorship prospectus for opportunities and benefits. View sponsorship prospectus Stay up-to-date Subscribe to our newsletter for updates on upcoming PyOhio events. Subscribe to newsletter Volunteer Want to help? Subscribe here to receive email updates about helping organize future PyOhio events. Subscribe to volunteer list Skip to content",
+        "trigger": "website_change",
+        "watch_uuid": "5a014ce3-7741-4cf9-8e19-9de18c6ee217"
+      },
+      "received": "2026-12-09T22:45:53Z",
+      "source": "changedetection",
+      "title": "[Conference] PyOhio",
+      "url": "https://www.pyohio.org/2027/",
+      "year": null
+    }
+  ],
   "series": "PyOhio"
 }
