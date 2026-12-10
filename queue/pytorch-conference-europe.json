@@ -2,6 +2,21 @@
   "handled": [
     "b31317b9b18e76a20ae5f75f0b93dfda7a277e6b"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ea74049afdcc3bb4153fe2a0b16e9599d6b4b260",
+      "kind": "signal",
+      "payload": {
+        "diff": "+ Scholarships & Travel Funding + Visa Letter Request * Scholarships & Travel Funding * Visa Letter Request",
+        "trigger": "website_change",
+        "watch_uuid": "d2a54efe-73fe-4cb0-bc30-5a8e43bd575a"
+      },
+      "received": "2026-12-10T13:43:18Z",
+      "source": "changedetection",
+      "title": "PyTorch Conference Europe 2027 - Main",
+      "url": "https://events.linuxfoundation.org/pytorch-conference-europe/",
+      "year": 2027
+    }
+  ],
   "series": "PyTorch Conference Europe"
 }
