@@ -124,6 +124,25 @@
     latitude: 53.5672881
     longitude: 9.941726150411604
 
+- conference: PyTorch Conference Europe
+  year: 2027
+  link: https://events.linuxfoundation.org/pytorch-conference-europe/
+  cfp_link: https://sessionize.com/pytorch-conference-europe-2027
+  cfp: '2027-01-10 23:59:00'
+  timezone: Europe/Amsterdam
+  place: Amsterdam, Netherlands
+  start: 2027-04-08
+  end: 2027-04-09
+  sponsor: https://events.linuxfoundation.org/pytorch-conference-europe/sponsor/
+  finaid: https://events.linuxfoundation.org/pytorch-conference-europe/attend/scholarships-travel-funding/
+  coc: https://events.linuxfoundation.org/pytorch-conference-europe/attend/code-of-conduct/
+  youtube: https://www.youtube.com/embed/videoseries?list=PL_lsbAsL_o2DZbCiISSjbucDOW0QOxwBF
+  sub: DATA
+  location:
+  - title: PyTorch Conference Europe 2027
+    latitude: 52.4111289
+    longitude: 4.877231604293446
+
 - conference: PyCon Portugal
   alt_name: PyCon PT
   year: 2027
@@ -144,6 +163,22 @@
   - title: PyCon Portugal 2027
     latitude: 39.7437902
     longitude: -8.8071119
+
+- conference: PyCon mini Shizuoka
+  year: 2027
+  link: https://shizuoka.pycon.jp/2027
+  cfp_link: https://shizuoka.pycon.jp/2027/applications/program
+  cfp: '2026-12-27 23:59:00'
+  place: Shizuoka, Japan
+  start: 2027-02-27
+  end: 2027-02-27
+  sponsor: https://shizuoka.pycon.jp/2027/applications/sponsorship
+  twitter: PyconShizu
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2027
+    latitude: 34.9751974
+    longitude: 138.3831697
 
 - conference: PyData Venice Day
   year: 2027
@@ -660,25 +695,6 @@
     latitude: 53.3498006
     longitude: -6.2602964
 
-- conference: PyCon France
-  year: 2026
-  link: https://www.pycon.fr/2026/en/
-  cfp_link: https://cfp.pycon.fr/pyconfr-2026/cfp
-  cfp: '2026-07-31 23:59:00'
-  timezone: Europe/Paris
-  place: Biarritz, France
-  start: 2026-10-29
-  end: 2026-11-01
-  sponsor: https://www.pycon.fr/2026/en/support.html
-  finaid: https://www.pycon.fr/2026/en/financial.html
-  coc: https://www.pycon.fr/2026/en/conduct.html
-  mastodon: https://mamot.fr/@AFPy
-  sub: PY
-  location:
-  - title: PyCon France 2026
-    latitude: 43.4711437
-    longitude: -1.5527266
-
 - conference: Xtreme Python
   alt_name: XtremePython
   year: 2026
@@ -864,6 +880,7 @@
   place: Parnaíba, Brazil
   start: 2027-08-13
   end: 2027-08-15
+  sponsor: https://2027.pythonnordeste.org/index.html#sponsorship
   coc: https://2027.pythonnordeste.org/cdc.html
   youtube: https://www.youtube.com/@pythonnordeste
   sub: PY
@@ -879,7 +896,8 @@
   place: Cleveland, USA
   start: 2027-07-24
   end: 2027-07-25
-  sponsor: https://www.pyohio.org/2026/sponsors/
+  sponsor: https://www.pyohio.org/2027/sponsors/
+  coc: https://www.pyohio.org/2027/about/code-of-conduct/
   mastodon: https://fosstodon.org/@pyohio
   sub: PY
   location:
@@ -941,22 +959,6 @@
   - title: PyCon Italy 2027
     latitude: 44.4938203
     longitude: 11.3426327
-
-- conference: PyTorch Conference Europe
-  year: 2027
-  link: https://events.linuxfoundation.org/pytorch-conference-europe/
-  cfp: TBA
-  place: Amsterdam, Netherlands
-  start: 2027-04-08
-  end: 2027-04-09
-  sponsor: https://events.linuxfoundation.org/pytorch-conference-europe/sponsor/
-  coc: https://events.linuxfoundation.org/pytorch-conference-europe/attend/code-of-conduct/
-  youtube: https://www.youtube.com/embed/videoseries?list=PL_lsbAsL_o2DZbCiISSjbucDOW0QOxwBF
-  sub: DATA
-  location:
-  - title: PyTorch Conference Europe 2027
-    latitude: 52.4111289
-    longitude: 4.877231604293446
 
 - conference: Python BarCamp Karlsruhe
   year: 2027
