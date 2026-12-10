@@ -1,23 +1,9 @@
 {
   "handled": [
     "400953dfa23272274e1f06227bae295209ab72da",
-    "4566fe46b5d56fa17e015bb179d6cee590f80521"
+    "4566fe46b5d56fa17e015bb179d6cee590f80521",
+    "7df097ae1b44516ced3ae4b95cf600e73c8f25d1"
   ],
-  "items": [
-    {
-      "id": "7df097ae1b44516ced3ae4b95cf600e73c8f25d1",
-      "kind": "signal",
-      "payload": {
-        "diff": "+ Share your badge + Share your badge",
-        "trigger": "website_change",
-        "watch_uuid": "d5698a64-b677-4342-8d4a-d8d013a42364"
-      },
-      "received": "2026-12-08T20:31:54Z",
-      "source": "changedetection",
-      "title": "[Conference] DjangoCon Europe",
-      "url": "https://djangocon.eu",
-      "year": null
-    }
-  ],
+  "items": [],
   "series": "DjangoCon Europe"
 }

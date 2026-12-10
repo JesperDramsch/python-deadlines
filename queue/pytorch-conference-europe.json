@@ -1,20 +1,7 @@
 {
-  "handled": [],
-  "items": [
-    {
-      "id": "b31317b9b18e76a20ae5f75f0b93dfda7a277e6b",
-      "kind": "signal",
-      "payload": {
-        "diff": "register",
-        "trigger": "website_change",
-        "watch_uuid": "d2a54efe-73fe-4cb0-bc30-5a8e43bd575a"
-      },
-      "received": "2026-12-08T13:36:47Z",
-      "source": "changedetection",
-      "title": "PyTorch Conference Europe 2027 - Main",
-      "url": "https://events.linuxfoundation.org/pytorch-conference-europe/",
-      "year": 2027
-    }
+  "handled": [
+    "b31317b9b18e76a20ae5f75f0b93dfda7a277e6b"
   ],
+  "items": [],
   "series": "PyTorch Conference Europe"
 }
