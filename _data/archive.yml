@@ -1501,6 +1501,21 @@
   youtube: https://www.youtube.com/@PyCharmIDE
   sub: PY
 
+- conference: PyCon mini Shizuoka
+  year: 2026
+  link: https://shizuoka.pycon.jp/2026
+  cfp_link: https://shizuoka.pycon.jp/2026/cfp
+  cfp: TBA
+  place: Shizuoka, Japan
+  start: 2026-02-21
+  end: 2026-02-21
+  twitter: PyconShizu
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2026
+    latitude: 34.9751974
+    longitude: 138.3831697
+
 - conference: Python BarCamp Karlsruhe
   year: 2026
   link: https://barcamps.eu/pythonbarcamp-2026/
@@ -3416,6 +3431,20 @@
     latitude: 49.0068705
     longitude: 8.4034195
 
+- conference: PyCon mini Shizuoka
+  year: 2025
+  link: https://shizuoka.pycon.jp/2024-continue
+  cfp: TBA
+  place: Shizuoka, Japan
+  start: 2025-02-08
+  end: 2025-02-08
+  twitter: PyconShizu
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2025
+    latitude: 34.9751974
+    longitude: 138.3831697
+
 - conference: PyCascades
   year: 2025
   link: https://2025.pycascades.com/
@@ -4345,6 +4374,19 @@
   - title: EARL 2024
     latitude: 50.8214626
     longitude: -0.1400561
+
+- conference: PyCon mini Shizuoka
+  year: 2024
+  link: https://shizuoka.pycon.jp/2024
+  cfp: Cancelled
+  place: Shizuoka, Japan
+  start: 2024-08-31
+  end: 2024-08-31
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2024
+    latitude: 34.9751974
+    longitude: 138.3831697
 
 - conference: PyCon Poland
   alt_name: PyCon PL
@@ -7577,6 +7619,21 @@
   sub: PY
   note: No formal CfP, but you can submit a talk proposal via the website
 
+- conference: PyCon mini Shizuoka
+  year: 2021
+  link: https://shizuoka.pycon.jp/2021
+  cfp: TBA
+  place: Fujieda, Japan
+  extra_places:
+  - Online
+  start: 2021-11-20
+  end: 2021-11-20
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2021
+    latitude: 34.8674167
+    longitude: 138.2577222
+
 - conference: PyCamp Argentina
   year: 2021
   link: https://wiki.python.org.ar/PyCamp/2021/
@@ -8868,6 +8925,16 @@
   - title: PyTennessee 2020
     latitude: 36.1622767
     longitude: -86.7742984
+
+- conference: PyCon mini Shizuoka
+  year: 2020
+  link: https://shizuoka.pycon.jp/2020
+  cfp: '2019-11-24 23:59:00'
+  cfp_ext: '2019-12-08 23:59:00'
+  place: Online
+  start: 2020-02-29
+  end: 2020-02-29
+  sub: PY
 
 - conference: PyBeach
   year: 2020

@@ -164,6 +164,22 @@
     latitude: 39.7437902
     longitude: -8.8071119
 
+- conference: PyCon mini Shizuoka
+  year: 2027
+  link: https://shizuoka.pycon.jp/2027
+  cfp_link: https://shizuoka.pycon.jp/2027/applications/program
+  cfp: '2026-12-27 23:59:00'
+  place: Shizuoka, Japan
+  start: 2027-02-27
+  end: 2027-02-27
+  sponsor: https://shizuoka.pycon.jp/2027/applications/sponsorship
+  twitter: PyconShizu
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2027
+    latitude: 34.9751974
+    longitude: 138.3831697
+
 - conference: PyData Venice Day
   year: 2027
   link: https://venice.pydata.org/pydata-venice-day-27/
