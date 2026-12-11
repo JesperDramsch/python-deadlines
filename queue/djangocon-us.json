@@ -2,6 +2,21 @@
   "handled": [
     "a9fb72d1f7b20a2cd1aaa15fcf155a66bc677b2d"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "0145c559e76c22570a0b48b6f8ccac70ec5f36dc",
+      "kind": "signal",
+      "payload": {
+        "diff": "DjangoCon US is a welcoming environment for everyone. Read our Code of Conduct.",
+        "trigger": "website_change",
+        "watch_uuid": "0cea703d-dbb2-4758-a63d-9945a1dfd779"
+      },
+      "received": "2026-12-11T20:29:57Z",
+      "source": "changedetection",
+      "title": "[conference] Djangocon US",
+      "url": "https://2027.djangocon.us",
+      "year": null
+    }
+  ],
   "series": "DjangoCon US"
 }
