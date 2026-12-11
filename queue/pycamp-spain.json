@@ -1,0 +1,20 @@
+{
+  "handled": [],
+  "items": [
+    {
+      "id": "a3ebde6d3228f197d85e2a42446723290429e15e",
+      "kind": "signal",
+      "payload": {
+        "diff": "* Ediciones anteriores * Preguntas frecuentes * Código de conducta * * * * Edición España Un evento en un entorno inspirador para disfrutar de unos días llenos de programación y diversión, aprender mucho y conectar con buena gente del 30 de Abril al 3 de Mayo de 2026 Sevilla, España ¡Compra ya tu entrada! Proyectos reales Trabaja en proyectos de código abierto con impacto real en la comunidad Python Entorno único Alojamiento en un espacio diseñado para fomentar la creatividad y colaboración Comunidad Conecta con gente experta y apasionada de España, Europa y el mundo Tópicos diversos Participa en debates sobre temas de ética, sociedad y el futuro de la industria * Próximo PyCamp * Ediciones anteriores * Preguntas frecuentes * Código de conducta * Reservar plaza PyCamp España Código, naturaleza y buena gente Sin charlas ni ponentes: traemos ideas, formamos equipos y programamos juntos. Y cuando no programamos, comidas largas, juegos de mesa, paseos y sobremesas hasta tarde. * 4 días y 3 noches * ~30 personas * Todo incluido * Todos los niveles Descubre el próximo PyCamp¿Cómo funciona? ¿Qué es el PyCamp ? No es una conferencia ni un hackathon. Es un fin de semana largo en una casa rural donde cada quien propone un proyecto y el resto se suma al que le apetece. 1. Paso 1 Llegamos en el PyBus Salimos juntos desde la ciudad. Las presentaciones empiezan en el autobús. 2. Paso 2 Armamos el tablero Quien quiere propone su idea y cada persona vota en qué proyectos quiere estar. 3. Paso 3 Programamos en grupo Mañana y tarde, en equipos pequeños. Puedes cambiar de proyecto cuando quieras. 4. Paso 4 Comemos (mucho) juntos Desayuno, comida, merienda y cena en la misma mesa. Ahí se hacen los amigos. 5. Paso 5 Y no todo es código Ping pong, paseos por el bosque, juegos de mesa y charlas hasta tarde. 6. Paso 6 Demo final El último día cada equipo enseña lo que hizo, y votamos el mejor proyecto. ¿Vienes sin conocer a nadie? Como casi todos. Compartir casa con 30 personas que no conoces suena raro. A las pocas horas deja de serlo: el formato está pensado para eso. * Habitaciones compartidas, repartidas por la organización. Si roncas o duermes con el sueño ligero, nos avisas y lo tenemos en cuenta. * No hace falta ser experto. Con lo básico de Python aprovechas el PyCamp; nadie viene a dar clase ni a examinarte. * Vas a tu ritmo. Ningún slot es obligatorio: si te apetece salir a caminar o echarte una siesta, adelante. * Hay código de conducta. Lo repasamos al empezar, y puedes hablar con la organización en cualquier momento. Léelo aquí. Únete a nuestra comunidad Suscríbete a nuestra newsletter para recibir noticias sobre el próximo PyCamp, ¡te avisaremos cuando salgan las próximas entradas! Al suscribirte aceptas recibir emails informativos sobre el PyCamp. Utilizamos Sender como plataforma de email marketing y puedes darte de baja en cualquier momento desde el pie de nuestros emails. ¿Te apuntas al próximo PyCamp? Descubre las fechas, el lugar y todo lo que incluye la próxima edición. Si tienes dudas, las respondemos en las preguntas frecuentes. Ver próximo PyCampPreguntas frecuentes",
+        "trigger": "website_change",
+        "watch_uuid": "20170038-4ee3-4180-97c9-2d6605fb9dc5"
+      },
+      "received": "2026-12-11T21:18:24Z",
+      "source": "changedetection",
+      "title": "[Conference] PyCamp Spain",
+      "url": "https://pycamp.es/",
+      "year": null
+    }
+  ],
+  "series": "PyCamp Spain"
+}
