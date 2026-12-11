@@ -24,6 +24,20 @@
       "title": "FOSDEM 2026 - Main",
       "url": "https://fosdem.org/2027/",
       "year": 2026
+    },
+    {
+      "id": "362f666d9401cdc839cb0ce3ff15b4cff59b8dc2",
+      "kind": "signal",
+      "payload": {
+        "diff": "76 devrooms, 609 talks and 685 speakers 76 devrooms, 673 talks and 748 speakers",
+        "trigger": "website_change",
+        "watch_uuid": "cdc6d2bc-03cb-4e59-9643-ea4b2498c43e"
+      },
+      "received": "2026-12-11T22:57:48Z",
+      "source": "changedetection",
+      "title": "FOSDEM 2026 - Main",
+      "url": "https://fosdem.org/2027/",
+      "year": 2026
     }
   ],
   "series": "FOSDEM"
