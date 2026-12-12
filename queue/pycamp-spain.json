@@ -14,6 +14,20 @@
       "title": "[Conference] PyCamp Spain",
       "url": "https://pycamp.es/",
       "year": null
+    },
+    {
+      "id": "783a0f33e713a7e1f1228687aec5ebe01954fde0",
+      "kind": "signal",
+      "payload": {
+        "diff": "* Próximo PyCamp * Ediciones anteriores * Preguntas frecuentes * Código de conducta * Reservar plaza * Próxima edición * Ediciones anteriores * Preguntas frecuentes * Código de conducta * Reservar plaza ¿Qué es el PyCamp ? No es una conferencia ni un hackathon. Es un fin de semana largo en una casa rural donde cada quien propone un proyecto y el resto se suma al que le apetece. Próxima edición 25 - 28 Marzo 2027 Masia Can Masriera, Barcelona ¿Qué es el PyCamp? Programar juntos en la naturaleza Un fin de semana largo en una casa rural donde cada quien propone un proyecto y el resto se suma al que le apetece. * ✕ Conferencia No hay charlas ni ponentes. * ✕ Hackathon No hay jurado ni prisas: se programa por gusto. * ✕ Curso Se aprende programando al lado de otras personas, no en un aula. Quien quiere propone su idea y cada persona vota en qué proyectos quiere estar. Quien quiere propone su idea antes de llegar, y el primer día votamos en qué proyectos estar. Únete a nuestra comunidad Suscríbete a nuestra newsletter para recibir noticias sobre el próximo PyCamp, ¡te avisaremos cuando salgan las próximas entradas! Al suscribirte aceptas recibir emails informativos sobre el PyCamp. Utilizamos Sender como plataforma de email marketing y puedes darte de baja en cualquier momento desde el pie de nuestros emails. Desde 2022 5 ediciones, y contando personas cada año~30 proyectos en GitHub24+ ponentes0 * 2026 Castilblanco de los Arroyos, Sevilla * 2025 Castilblanco de los Arroyos, Sevilla * 2024 Guixers, Lleida * 2023 Vilablareix, Girona * 2022 Vilablareix, Girona Ver todas las ediciones",
+        "trigger": "website_change",
+        "watch_uuid": "20170038-4ee3-4180-97c9-2d6605fb9dc5"
+      },
+      "received": "2026-12-12T20:47:30Z",
+      "source": "changedetection",
+      "title": "[Conference] PyCamp Spain",
+      "url": "https://pycamp.es/",
+      "year": null
     }
   ],
   "series": "PyCamp Spain"
