@@ -4,54 +4,11 @@
     "689bc70d8ecd662ae7a01e40a018f011772eb726",
     "93c4a7a68387e16f660668284fbf4004b4f1bfff",
     "1cd11434c2526ed4c3aa6f82027b68f2c0a7250b",
-    "b24f28e431f43d335f6d4ef749b36a736815255f"
+    "b24f28e431f43d335f6d4ef749b36a736815255f",
+    "8b49e89ee52fea4f34f9f3766b85b07f829e0519",
+    "40eee56fa1e4e6dc3b3e927af97fc38689a905d4",
+    "9e321c6a5b6dd75d42cb6e4f656fef2fd072934d"
   ],
-  "items": [
-    {
-      "id": "8b49e89ee52fea4f34f9f3766b85b07f829e0519",
-      "kind": "signal",
-      "next_check": "2026-12-11",
-      "payload": {
-        "diff": "October 2026 * Export 27 Oct - 29 Oct CUDA Python Workshop (postponed) * Export 19 Oct - 23 Oct JuliaHEP 2026 Workshop - POSTPONED! Postponed There are 59 events in the past. Show There are 59 events in the past. Hide There are 61 events in the past. Show There are 61 events in the past. Hide",
-        "trigger": "website_change",
-        "watch_uuid": "064a1c0d-65ef-4d3f-b340-f4e98a18bf71"
-      },
-      "received": "2026-12-01T20:39:41Z",
-      "source": "changedetection",
-      "title": "[Conference] PyHEP / Dev",
-      "url": "https://indico.cern.ch/category/7971/",
-      "year": null
-    },
-    {
-      "id": "40eee56fa1e4e6dc3b3e927af97fc38689a905d4",
-      "kind": "signal",
-      "next_check": "2026-12-11",
-      "payload": {
-        "diff": "PyHEP 2027 - \"Python in HEP\" Users Workshop (WiP) Protected new PyHEP 2027 - \"Python in HEP\" Users Workshop (WiP) Protected",
-        "trigger": "website_change",
-        "watch_uuid": "064a1c0d-65ef-4d3f-b340-f4e98a18bf71"
-      },
-      "received": "2026-12-02T20:17:08Z",
-      "source": "changedetection",
-      "title": "[Conference] PyHEP / Dev",
-      "url": "https://indico.cern.ch/category/7971/",
-      "year": null
-    },
-    {
-      "id": "9e321c6a5b6dd75d42cb6e4f656fef2fd072934d",
-      "kind": "signal",
-      "next_check": "2026-12-11",
-      "payload": {
-        "diff": "Hint: Click on the Christmas hat to disable the animation :( PS: The category descriptions have a hidden secret",
-        "trigger": "website_change",
-        "watch_uuid": "064a1c0d-65ef-4d3f-b340-f4e98a18bf71"
-      },
-      "received": "2026-12-03T20:42:52Z",
-      "source": "changedetection",
-      "title": "[Conference] PyHEP / Dev",
-      "url": "https://indico.cern.ch/category/7971/",
-      "year": null
-    }
-  ],
+  "items": [],
   "series": "PyHEP.dev"
 }
