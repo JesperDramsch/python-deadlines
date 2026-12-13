@@ -1925,7 +1925,7 @@
 - conference: PyCon Sweden
   alt_name: PyCon SE
   year: 2025
-  link: https://pycon.se/
+  link: https://www.pycon.se/2025/
   cfp_link: https://pretalx.com/pycon-sweden-2025/
   cfp: '2025-08-31 23:59:00'
   timezone: Europe/Stockholm
@@ -1933,7 +1933,10 @@
   start: 2025-10-30
   end: 2025-10-31
   sponsor: https://pycon.se/#sponsorship
+  coc: https://pycon.se/assets/docs/code_of_conduct.pdf
+  twitter: pyconse
   mastodon: https://fosstodon.org/@pyconsweden
+  youtube: https://www.youtube.com/c/PyConSweden
   sub: PY
   location:
   - title: PyCon Sweden 2025

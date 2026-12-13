@@ -638,7 +638,7 @@
 - conference: PyCon Sweden
   alt_name: PyCon SE
   year: 2026
-  link: https://pycon.se/
+  link: https://www.pycon.se/2026/
   cfp_link: https://pretalx.com/pycon-sweden-2026/
   cfp: '2026-08-23 23:59:00'
   cfp_ext: '2026-09-06 23:59:00'
@@ -646,7 +646,7 @@
   place: Stockholm, Sweden
   start: 2026-11-19
   end: 2026-11-20
-  sponsor: https://pycon.se/#sponsorship
+  sponsor: https://www.pycon.se/2026/#sponsorship
   coc: https://pycon.se/assets/docs/code_of_conduct.pdf
   twitter: pyconse
   mastodon: https://fosstodon.org/@pyconsweden
