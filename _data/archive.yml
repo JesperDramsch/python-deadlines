@@ -47,6 +47,7 @@
   start: 2026-10-24
   end: 2026-10-24
   sponsor: https://2026.pybeach.org/prospectus
+  coc: https://2026.pybeach.org/conduct
   mastodon: https://fosstodon.org/@pybeach
   bluesky: https://bsky.app/profile/pybeach.bsky.social
   sub: PY
@@ -2319,6 +2320,9 @@
   start: 2025-09-27
   end: 2025-09-27
   sponsor: https://2025.pybeach.org/prospectus.html
+  coc: https://2025.pybeach.org/conduct
+  mastodon: https://fosstodon.org/@pybeach
+  bluesky: https://bsky.app/profile/pybeach.bsky.social
   sub: PY
   location:
   - title: PyBeach 2025
