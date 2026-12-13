@@ -960,6 +960,22 @@
     latitude: 44.4938203
     longitude: 11.3426327
 
+- conference: PyCamp España
+  year: 2027
+  link: https://pycamp.es/2027/event
+  cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSdiORdcs4if1-1-c5kTEyw8sloiYGX9fRkOeg8WoRvQ9OTgHg/viewform
+  cfp: TBA
+  place: Sant Andreu de Llavaneres, Spain
+  start: 2027-03-25
+  end: 2027-03-28
+  coc: https://pycamp.es/2027/diversity
+  twitter: pycampes
+  sub: CAMP
+  location:
+  - title: PyCamp España 2027
+    latitude: 41.5739524
+    longitude: 2.4828158
+
 - conference: Python BarCamp Karlsruhe
   year: 2027
   link: https://barcamps.eu/pythonbarcamp-karlsruhe-2027/
