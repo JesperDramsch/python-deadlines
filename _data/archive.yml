@@ -4190,7 +4190,9 @@
   place: Durham, USA
   start: 2024-09-22
   end: 2024-09-27
+  sponsor: https://2024.djangocon.us/sponsors/
   finaid: https://2024.djangocon.us/opportunity-grants/
+  coc: https://2024.djangocon.us/conduct/
   twitter: DjangoCon
   mastodon: https://fosstodon.org/@djangocon
   sub: WEB
