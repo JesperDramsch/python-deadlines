@@ -3,6 +3,26 @@
     "d507b0df3b241f67799e178b7fd161ec6e5ade6d",
     "0fc38d8c1c8c33f8cb8bbf4de2506a1583bcbe2e"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "d59c0cf850fab3bd2eb49f17d9d0a746de948af1",
+      "kind": "drift",
+      "payload": {
+        "conference": "Python Community Leadership Summit",
+        "diffs": {
+          "cfp": {
+            "data": "2026-12-11 17:00:00 America/Chicago",
+            "source": "2026-12-11 23:59 (America/Chicago)"
+          }
+        },
+        "year": 2027
+      },
+      "received": "2026-12-14T21:09:43Z",
+      "source": "pretalx",
+      "title": "Python Community Leadership Summit",
+      "url": "https://pretalx.com/pytexas-2027/cfp",
+      "year": 2027
+    }
+  ],
   "series": "Python Community Leadership Summit"
 }
