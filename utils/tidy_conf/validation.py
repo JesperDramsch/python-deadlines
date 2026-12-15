@@ -309,17 +309,25 @@ def ensure_conference_strings(df: pd.DataFrame, source_name: str = "DataFrame") 
         return df
 
     df = df.copy()
+    df["conference"] = df["conference"].astype(object)
 
-    for idx in df.index:
-        val = df.at[idx, "conference"]
+    # Positional access: the index can repeat a label (it is the conference
+    # name in the YAML frames), and label access then returns a Series.
+    col = df.columns.get_loc("conference")
+    for pos, idx in enumerate(df.index):
+        val = df.iat[pos, col]
         if not isinstance(val, str):
             if pd.notna(val):
-                df.at[idx, "conference"] = str(val).strip()
+                df.iat[pos, col] = str(val).strip()
                 logger.debug(
-                    f"{source_name}: Converted conference[{idx}] to string: {val} -> {df.at[idx, 'conference']}",
+                    "%s: Converted conference[%s] to string: %s -> %s",
+                    source_name,
+                    idx,
+                    val,
+                    df.iat[pos, col],
                 )
             else:
-                df.at[idx, "conference"] = f"Unknown_Conference_{idx}"
+                df.iat[pos, col] = f"Unknown_Conference_{idx}"
                 logger.warning(f"{source_name}: Replaced null conference[{idx}] with placeholder")
 
     return df

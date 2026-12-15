@@ -20,6 +20,7 @@ try:
     from tidy_conf.deduplicate import deduplicate
     from tidy_conf.denylist import drop_denied
     from tidy_conf.interactive_merge import carry_over_earlier_editions
+    from tidy_conf.interactive_merge import hold_out_repeated_editions
     from tidy_conf.titles import tidy_df_names
     from tidy_conf.utils import fill_missing_required
     from tidy_conf.yaml import load_title_mappings
@@ -33,6 +34,7 @@ except ImportError:
     from .tidy_conf.deduplicate import deduplicate
     from .tidy_conf.denylist import drop_denied
     from .tidy_conf.interactive_merge import carry_over_earlier_editions
+    from .tidy_conf.interactive_merge import hold_out_repeated_editions
     from .tidy_conf.titles import tidy_df_names
     from .tidy_conf.utils import fill_missing_required
     from .tidy_conf.yaml import load_title_mappings
@@ -387,9 +389,18 @@ def main(year=None, base="") -> bool:
                 )
                 continue
 
-            df_merged, df_remote, merge_report = fuzzy_match(
+            df_yml_year, df_ics_year, df_held = hold_out_repeated_editions(
                 df_yml[df_yml["year"] == y],
                 df_ics.loc[df_ics["year"] == y],
+            )
+            df_new = pd.concat([df_new, df_held], ignore_index=True)
+            if df_yml_year.empty or df_ics_year.empty:
+                df_new = pd.concat([df_new, df_yml_year, df_ics_year], ignore_index=True)
+                continue
+
+            df_merged, df_remote, merge_report = fuzzy_match(
+                df_yml_year,
+                df_ics_year,
                 source_name=SOURCE_NAME,
                 known_names=df_yml["conference"],
             )

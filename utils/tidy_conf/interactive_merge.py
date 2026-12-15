@@ -247,6 +247,67 @@ def carry_over_earlier_editions(df_new: pd.DataFrame, path: Path | str, year: in
     return pd.concat([df_new, earlier], ignore_index=True)
 
 
+def hold_out_repeated_editions(
+    df_yml: pd.DataFrame,
+    df_remote: pd.DataFrame,
+) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+    """Keep series with several editions in one year out of the merge.
+
+    A series can run more than one edition in a year under one name, such
+    as PyCon China in Shanghai and in Shenzhen. ``fuzzy_match`` and
+    ``merge_conferences`` key the editions of a year by name, so two YAML
+    rows with one name break them, and a remote row with that name cannot
+    be assigned to one of the editions. The YAML editions are returned
+    apart, for the caller to write back unchanged, and remote rows with the
+    same name are dropped, so they do not come back as one more edition.
+    Names are compared ignoring case and surrounding whitespace.
+
+    Parameters
+    ----------
+    df_yml : pd.DataFrame
+        YAML editions of one year
+    df_remote : pd.DataFrame
+        Remote editions of the same year
+
+    Returns
+    -------
+    tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]
+        (YAML editions to merge, remote editions to merge, YAML editions
+        held out)
+    """
+    logger = logging.getLogger(__name__)
+    if "conference" not in df_yml.columns or df_yml.empty:
+        return df_yml, df_remote, df_yml.iloc[0:0]
+
+    def name_key(series: pd.Series) -> pd.Series:
+        return series.astype(str).str.strip().str.casefold()
+
+    yml_keys = name_key(df_yml["conference"])
+    repeated = yml_keys.duplicated(keep=False).to_numpy()
+    if not repeated.any():
+        return df_yml, df_remote, df_yml.iloc[0:0]
+
+    held = df_yml[repeated]
+    held_keys = set(yml_keys[repeated])
+    if "conference" in df_remote.columns and not df_remote.empty:
+        remote_held = name_key(df_remote["conference"]).isin(held_keys).to_numpy()
+        dropped = df_remote[remote_held]
+        df_remote = df_remote[~remote_held]
+    else:
+        dropped = df_remote.iloc[0:0]
+
+    names = sorted(set(held["conference"].astype(str)))
+    logger.warning(
+        "Not merging %d YAML editions of %s: the series has several editions this "
+        "year under one name. Dropped %d remote rows with that name, since they "
+        "cannot be assigned to one edition.",
+        len(held),
+        names,
+        len(dropped),
+    )
+    return df_yml[~repeated], df_remote, held
+
+
 def apply_alt_names(
     df_yml: pd.DataFrame,
     df_remote: pd.DataFrame,
