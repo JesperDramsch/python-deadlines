@@ -5,6 +5,21 @@
     "3ad459f15312232354c4e21f8446c707682f99b5",
     "fde3d49bd48e492a20f35e8452161ade44e9c2ac"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "40d62a535050665a87e76ba51182623d1aed4391",
+      "kind": "signal",
+      "payload": {
+        "diff": "+ Registration Information + International Travel + Community Booths + Startup Row * Venue + Hotels Registration & Hotels - Now Open! Early bird tickets are now available until February 15, 2027. More information can be found on the Registration Information page. Register for PyCon US 2027!",
+        "trigger": "website_change",
+        "watch_uuid": "8f84a34d-cae3-4b31-80db-0dd82f03683e"
+      },
+      "received": "2026-12-15T19:31:24Z",
+      "source": "changedetection",
+      "title": "[Conference] PyCon US",
+      "url": "https://us.pycon.org/2027/",
+      "year": null
+    }
+  ],
   "series": "PyCon US"
 }
