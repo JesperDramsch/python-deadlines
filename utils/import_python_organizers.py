@@ -16,6 +16,7 @@ try:
     from tidy_conf.deduplicate import deduplicate
     from tidy_conf.denylist import drop_denied
     from tidy_conf.interactive_merge import carry_over_earlier_editions
+    from tidy_conf.interactive_merge import hold_out_repeated_editions
     from tidy_conf.queue_out import append_queue_record
     from tidy_conf.queue_out import utc_now
     from tidy_conf.schema import get_schema
@@ -31,6 +32,7 @@ except ImportError:
     from .tidy_conf.deduplicate import deduplicate
     from .tidy_conf.denylist import drop_denied
     from .tidy_conf.interactive_merge import carry_over_earlier_editions
+    from .tidy_conf.interactive_merge import hold_out_repeated_editions
     from .tidy_conf.queue_out import append_queue_record
     from .tidy_conf.queue_out import utc_now
     from .tidy_conf.schema import get_schema
@@ -373,8 +375,14 @@ def main(year: int | None = None, base: str = "") -> None:
             continue
 
         logger.info(f"Processing year {y} merge operations")
-        df_yml_year = df_yml[df_yml["year"] == y]
-        df_csv_year = df_csv_for_merge.loc[df_csv_for_merge["year"] == y]
+        df_yml_year, df_csv_year, df_held = hold_out_repeated_editions(
+            df_yml[df_yml["year"] == y],
+            df_csv_for_merge.loc[df_csv_for_merge["year"] == y],
+        )
+        df_new = pd.concat([df_new, df_held], ignore_index=True)
+        if df_yml_year.empty or df_csv_year.empty:
+            df_new = pd.concat([df_new, df_yml_year, df_csv_year], ignore_index=True)
+            continue
         logger.debug(
             f"Year {y}: df_yml_year shape: {df_yml_year.shape}, df_csv_year shape: {df_csv_year.shape}",
         )
