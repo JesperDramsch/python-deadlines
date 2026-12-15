@@ -472,20 +472,6 @@
     latitude: -34.5933423
     longitude: -58.6378405
 
-- conference: PyDay La Plata
-  year: 2026
-  link: https://eventos.python.org.ar/events/pyday-laplata-2026/
-  cfp_link: https://eventos.python.org.ar/events/pyday-laplata-2026/activity/proposal/
-  cfp: '2026-10-18 23:59:00'
-  place: La Plata, Argentina
-  start: 2026-11-07
-  end: 2026-11-07
-  sub: DAY
-  location:
-  - title: PyDay La Plata 2026
-    latitude: -34.9206797
-    longitude: -57.9537638
-
 - conference: PyCon Chile
   year: 2026
   link: https://pycon.cl/

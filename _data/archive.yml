@@ -1,5 +1,19 @@
 ---
 
+- conference: PyDay La Plata
+  year: 2026
+  link: https://eventos.python.org.ar/events/pyday-laplata-2026/
+  cfp_link: https://eventos.python.org.ar/events/pyday-laplata-2026/activity/proposal/
+  cfp: '2026-10-18 23:59:00'
+  place: La Plata, Argentina
+  start: 2026-11-07
+  end: 2026-11-07
+  sub: DAY
+  location:
+  - title: PyDay La Plata 2026
+    latitude: -34.9206797
+    longitude: -57.9537638
+
 - conference: PyCon France
   year: 2026
   link: https://www.pycon.fr/2026/en/
@@ -527,6 +541,19 @@
   - title: PyData Amsterdam 2026
     latitude: 52.4036
     longitude: 4.8901
+
+- conference: PyHEP
+  year: 2026
+  link: https://indico.cern.ch/category/7971
+  cfp: TBA
+  place: Geneva, Switzerland
+  start: 2026-09-07
+  end: 2026-09-09
+  sub: SCIPY
+  location:
+  - title: PyHEP 2026
+    latitude: 46.2047169
+    longitude: 6.1423106290939335
 
 - conference: PyHEP.dev
   year: 2026
