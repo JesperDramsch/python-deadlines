@@ -4,6 +4,21 @@
     "fd6c31fa9ffb643c5caafcb2c12979a244c6e3dc",
     "4865e421c5bbe030699abfcc34b083bf045afc03"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "3ff4b902d9078f7b17403985641eb802598ea4e5",
+      "kind": "signal",
+      "payload": {
+        "diff": "Submit to our CFP! Last day to submit is 12/11/2026 at 11:59pm CST Our Call for Proposals has closed. Early bird tickets are on sale NOW! Submit to our CFP Purchase Early Bird Tickets + Virtual Attendance PyTexas wouldn't be possible without our sponsors. Prospectus coming soon! PyTexas wouldn't be possible without our sponsors. Check out our Prospectus and sponsor PyTexas today. Early bird tickets will go on sale in Fall 2026! Check back later for more information. Subscribe to our mailing list to get notified Early bird tickets are on sale now! Purchase your ticket Our Call for Proposals (CFP) is open for talks, 3-hour tutorials, and the Python Community Leadership Summit! Submissions close December 11, 2026 at 11:59pm CST. Submit to the CFP Our Call for Proposals has closed. We're reviewing submissions now, and speakers will be announced once that's done. Tutorials will be announced in 2027! Subscribe for speaker announcements",
+        "trigger": "website_change",
+        "watch_uuid": "fd0305e4-f405-40d8-aab5-1b6ac9f2666b"
+      },
+      "received": "2026-12-16T23:46:18Z",
+      "source": "changedetection",
+      "title": "[Conference] PyTexas",
+      "url": "https://www.pytexas.org/2027",
+      "year": null
+    }
+  ],
   "series": "PyTexas"
 }
