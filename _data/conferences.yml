@@ -959,6 +959,21 @@
     latitude: 49.0068705
     longitude: 8.4034195
 
+- conference: SciPyData Japan
+  year: 2027
+  link: https://scipydata.connpass.com/event/409627/
+  cfp: None
+  timezone: Asia/Tokyo
+  place: Tokyo, Japan
+  start: 2027-01-30
+  end: 2027-01-30
+  coc: https://github.com/sf-jp-engineers/code-of-conduct/blob/195590fac4909eefb0589fa230f4ce503668163d/code_of_conduct.md
+  sub: SCIPY,DATA
+  location:
+  - title: SciPyData Japan 2027
+    latitude: 35.718741949999995
+    longitude: 139.73118058112317
+
 - conference: PyCon Tajikistan
   year: 2026
   link: https://pycon.tj/
