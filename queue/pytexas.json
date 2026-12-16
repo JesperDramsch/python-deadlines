@@ -1,28 +1,9 @@
 {
   "handled": [
     "40a6e8d8675563faf0c846b8363fec9c6d0f2b39",
-    "fd6c31fa9ffb643c5caafcb2c12979a244c6e3dc"
+    "fd6c31fa9ffb643c5caafcb2c12979a244c6e3dc",
+    "4865e421c5bbe030699abfcc34b083bf045afc03"
   ],
-  "items": [
-    {
-      "id": "4865e421c5bbe030699abfcc34b083bf045afc03",
-      "kind": "drift",
-      "payload": {
-        "conference": "PyTexas",
-        "diffs": {
-          "cfp": {
-            "data": "2026-12-11 17:00:00 America/Chicago",
-            "source": "2026-12-11 23:59 (America/Chicago)"
-          }
-        },
-        "year": 2027
-      },
-      "received": "2026-12-14T21:09:43Z",
-      "source": "pretalx",
-      "title": "PyTexas",
-      "url": "https://pretalx.com/pytexas-2027/cfp",
-      "year": 2027
-    }
-  ],
+  "items": [],
   "series": "PyTexas"
 }

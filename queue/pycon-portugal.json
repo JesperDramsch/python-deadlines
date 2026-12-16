@@ -4,23 +4,9 @@
     "52abb31958eb48e402a8c2be16a21e5f6af0f4be",
     "892bd35c40e25891fc58885b473b22d88282db22",
     "971d085d811c264ef339a1f57682f084ab2f3986",
-    "1e950542a15a8dcd1ba99787ee86980f251b2d75"
+    "1e950542a15a8dcd1ba99787ee86980f251b2d75",
+    "0a1b9a0e80977d6b4cc472486495d6963e8228bd"
   ],
-  "items": [
-    {
-      "id": "0a1b9a0e80977d6b4cc472486495d6963e8228bd",
-      "kind": "signal",
-      "payload": {
-        "diff": "+ Visa",
-        "trigger": "website_change",
-        "watch_uuid": "f3795938-9f0d-4696-ad30-939da55f4425"
-      },
-      "received": "2026-12-15T04:01:49Z",
-      "source": "changedetection",
-      "title": "[Conference] PyCon Portugal",
-      "url": "https://pycon.pt",
-      "year": null
-    }
-  ],
+  "items": [],
   "series": "PyCon Portugal"
 }

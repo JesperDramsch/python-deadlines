@@ -2,28 +2,9 @@
   "handled": [
     "3e68f42680df021671d452d8dfb9130b9ecafada",
     "029592813236389c574e238c92ad6d20f5188edd",
-    "b9254af6e9eddb11975fb75ac715e2795fd28247"
+    "b9254af6e9eddb11975fb75ac715e2795fd28247",
+    "43a2b21d96cedd573dc83fd017533810187bb25a"
   ],
-  "items": [
-    {
-      "id": "43a2b21d96cedd573dc83fd017533810187bb25a",
-      "kind": "question",
-      "payload": {
-        "conference": "PyCon Sweden",
-        "default_answer": false,
-        "field": "link",
-        "question": "For PyCon Sweden in column 'link' would you prefer 'https://pycon.se' or keep 'https://www.pycon.se/2026/'?",
-        "remote_value": "https://pycon.se",
-        "source_name": "python-organizers",
-        "yaml_value": "https://www.pycon.se/2026/",
-        "year": 2026
-      },
-      "received": "2026-12-15T09:49:38Z",
-      "source": "canonical-import",
-      "title": "PyCon Sweden",
-      "url": "https://www.pycon.se/2026/",
-      "year": 2026
-    }
-  ],
+  "items": [],
   "series": "PyCon Sweden"
 }

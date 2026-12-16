@@ -2,25 +2,9 @@
   "handled": [
     "658275f9ca9a9b2748eeb95fe8b5f4a58a51eb58",
     "3edcd3051541da4f2c8195fcdec1ef48c144a1a8",
-    "86253054bceb7c7968dcd199dd784962adc3de84"
+    "86253054bceb7c7968dcd199dd784962adc3de84",
+    "d6c739bfeb62b611a6dd7ed67a1a27f3560418d8"
   ],
-  "items": [
-    {
-      "id": "d6c739bfeb62b611a6dd7ed67a1a27f3560418d8",
-      "kind": "redirect",
-      "payload": {
-        "conference": "Python Norte",
-        "field": "sponsor",
-        "final_url": "https://www.canva.com/design/DAHD9rLGgec/UpRzOJYihX5t4-LJBF0mBg/view",
-        "status": 200,
-        "year": 2026
-      },
-      "received": "2026-12-13T17:22:39Z",
-      "source": "link-check",
-      "title": "Python Norte",
-      "url": "https://2026.pythonnorte.org/patrocine",
-      "year": 2026
-    }
-  ],
+  "items": [],
   "series": "Python Norte"
 }

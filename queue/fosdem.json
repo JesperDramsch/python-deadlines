@@ -11,51 +11,11 @@
     "6af403d63e016a344179a82f07d5b01a3a1ebc68",
     "8465357556041f4e792cd2416d5de6f648ad1a0b",
     "362f666d9401cdc839cb0ce3ff15b4cff59b8dc2",
-    "48b017ef9b2d3090c2ef9ac286d49aca7f0d67e3"
+    "48b017ef9b2d3090c2ef9ac286d49aca7f0d67e3",
+    "85f7382ff1e51685f808df2fc7479f7a52036755",
+    "3f6ce069090844ea2bd127b7e8a6d2c4d45a8ed8",
+    "8c51a393e78fa6631b51701b2302ed0e1d504745"
   ],
-  "items": [
-    {
-      "id": "85f7382ff1e51685f808df2fc7479f7a52036755",
-      "kind": "signal",
-      "payload": {
-        "diff": "76 devrooms, 712 talks and 788 speakers 76 devrooms, 763 talks and 836 speakers",
-        "trigger": "website_change",
-        "watch_uuid": "cdc6d2bc-03cb-4e59-9643-ea4b2498c43e"
-      },
-      "received": "2026-12-13T23:24:13Z",
-      "source": "changedetection",
-      "title": "FOSDEM 2026 - Main",
-      "url": "https://fosdem.org/2027/",
-      "year": 2026
-    },
-    {
-      "id": "3f6ce069090844ea2bd127b7e8a6d2c4d45a8ed8",
-      "kind": "signal",
-      "payload": {
-        "diff": "76 devrooms, 763 talks and 836 speakers 76 devrooms, 895 talks and 964 speakers",
-        "trigger": "website_change",
-        "watch_uuid": "cdc6d2bc-03cb-4e59-9643-ea4b2498c43e"
-      },
-      "received": "2026-12-14T23:33:58Z",
-      "source": "changedetection",
-      "title": "FOSDEM 2026 - Main",
-      "url": "https://fosdem.org/2027/",
-      "year": 2026
-    },
-    {
-      "id": "8c51a393e78fa6631b51701b2302ed0e1d504745",
-      "kind": "signal",
-      "payload": {
-        "diff": "76 devrooms, 895 talks and 964 speakers 76 devrooms, 929 talks and 1000 speakers",
-        "trigger": "website_change",
-        "watch_uuid": "cdc6d2bc-03cb-4e59-9643-ea4b2498c43e"
-      },
-      "received": "2026-12-15T23:34:01Z",
-      "source": "changedetection",
-      "title": "FOSDEM 2026 - Main",
-      "url": "https://fosdem.org/2027/",
-      "year": 2026
-    }
-  ],
+  "items": [],
   "series": "FOSDEM"
 }

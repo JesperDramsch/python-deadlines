@@ -1,23 +1,9 @@
 {
   "handled": [
     "a3ebde6d3228f197d85e2a42446723290429e15e",
-    "783a0f33e713a7e1f1228687aec5ebe01954fde0"
+    "783a0f33e713a7e1f1228687aec5ebe01954fde0",
+    "a8d4e51760f599adda23ff20d513ba69f3ae9ca4"
   ],
-  "items": [
-    {
-      "id": "a8d4e51760f599adda23ff20d513ba69f3ae9ca4",
-      "kind": "signal",
-      "payload": {
-        "diff": "* Habitaciones compartidas, repartidas por la organización. Si roncas o duermes con el sueño ligero, nos avisas y lo tenemos en cuenta. * Habitaciones compartidas, repartidas por la organización. Puedes pedir una habitación de solo mujeres y, si roncas o duermes con el sueño ligero, nos avisas y lo tenemos en cuenta.",
-        "trigger": "website_change",
-        "watch_uuid": "20170038-4ee3-4180-97c9-2d6605fb9dc5"
-      },
-      "received": "2026-12-13T19:57:51Z",
-      "source": "changedetection",
-      "title": "[Conference] PyCamp Spain",
-      "url": "https://pycamp.es/",
-      "year": null
-    }
-  ],
+  "items": [],
   "series": "PyCamp Spain"
 }

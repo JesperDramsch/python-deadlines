@@ -2,28 +2,9 @@
   "handled": [
     "e0b111ef635e739069f77b24a9866d7e7d3bf794",
     "a3b2a0f5dd457efb14d9aa419511aae207afa6aa",
-    "fc7dc1b6c4b9d370fb6907dfd0e3833ff6fd52d9"
+    "fc7dc1b6c4b9d370fb6907dfd0e3833ff6fd52d9",
+    "37c3f3f614a7f6d37312d5c457ea2789da23c28b"
   ],
-  "items": [
-    {
-      "id": "37c3f3f614a7f6d37312d5c457ea2789da23c28b",
-      "kind": "question",
-      "payload": {
-        "conference": "Swiss Python Summit",
-        "default_answer": false,
-        "field": "cfp_link",
-        "question": "For Swiss Python Summit in column 'cfp_link' would you prefer 'https://python-summit.ch/cfp' or keep 'https://web.archive.org/web/20260507204435/https://www.python-summit.ch/cfp/'?",
-        "remote_value": "https://python-summit.ch/cfp",
-        "source_name": "python-organizers",
-        "yaml_value": "https://web.archive.org/web/20260507204435/https://www.python-summit.ch/cfp/",
-        "year": 2026
-      },
-      "received": "2026-12-15T09:49:38Z",
-      "source": "canonical-import",
-      "title": "Swiss Python Summit",
-      "url": "https://python-summit.ch/",
-      "year": 2026
-    }
-  ],
+  "items": [],
   "series": "Swiss Python Summit"
 }
