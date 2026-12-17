@@ -804,6 +804,19 @@
     latitude: 33.9824949
     longitude: -117.374238
 
+- conference: PyCon Cameroon
+  year: 2027
+  link: https://pycon.pythoncameroon.org/2027/en
+  cfp: TBA
+  place: Douala, Cameroon
+  start: 2027-08-26
+  end: 2027-08-28
+  sub: PY
+  location:
+  - title: PyCon Cameroon 2027
+    latitude: 4.0429389
+    longitude: 9.7062018
+
 - conference: PyCon Poland
   alt_name: PyCon PL
   year: 2027
