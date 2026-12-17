@@ -811,6 +811,9 @@
   place: Douala, Cameroon
   start: 2027-08-26
   end: 2027-08-28
+  sponsor: https://pycon.pythoncameroon.org/2027/en/sponsors
+  finaid: https://pycon.pythoncameroon.org/2027/en/financial-aid
+  youtube: https://www.youtube.com/@PythonCameroon
   sub: PY
   location:
   - title: PyCon Cameroon 2027
