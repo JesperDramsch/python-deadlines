@@ -14,6 +14,20 @@
       "title": "PyData Yerevan 2026 - Main",
       "url": "https://pycon.am/",
       "year": 2026
+    },
+    {
+      "id": "e9088a34856fa5cdaea07c36c4aad65a74f9894b",
+      "kind": "signal",
+      "payload": {
+        "diff": "* Blog * Conference news Read the blog View 2026 Edition Speakers & recordings ↗ View 2026 Edition Speakers & recordings",
+        "trigger": "website_change",
+        "watch_uuid": "ec36211c-73f7-4fa4-8ccd-00a92de7f7c7"
+      },
+      "received": "2026-12-17T12:34:12Z",
+      "source": "changedetection",
+      "title": "PyData Yerevan 2026 - Main",
+      "url": "https://pycon.am/",
+      "year": 2026
     }
   ],
   "series": "PyData Yerevan"
