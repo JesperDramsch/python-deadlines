@@ -1,0 +1,20 @@
+{
+  "handled": [],
+  "items": [
+    {
+      "id": "d1ee48bb0d9878e0ba39550ad13119e9baaa87bb",
+      "kind": "signal",
+      "payload": {
+        "diff": "Join Our Community Learn Python, network, and grow together! Get Started Meet Members Home Upcoming events Our chapter Stage 1. Discover Stage 2. Spotlight Stage 3. Connect Stage 4. Grow together Stage 5. Give back 2026 conference Videos Discord PyLadies Seoul 전 세계 여성들의 파이썬 커뮤니티 A global Python community for women Join our Discord Press Start Upcoming Event No events are scheduled yet. Browse past events * PyLadiesCon 2026 panel and Seoul chapter introduction * 2026 PyLadies Seoul Year-End Party Presenting PyLadies Seoul at PyCon Taiwan 2026. Meet women who grow together PyLadies is a global community that helps women take part and grow in the Python community. We started rebuilding the Seoul chapter in late 2023 and held our first meetup in March 2024. More about our chapter 1. Our first networking meetup in 2024 Networking dinner in August 2025 Code & Lunch in September 2025 Stage 1 / 5 1 / 3 Discover Meet women working in tech. 2. Reboot PyLadies Seoul at PyCon US 2024 Sooyoung Moon’s career seminar in 2026 Stage 2 / 5 1 / 2 Spotlight Share our experiences through talks and interviews. 3. Three chapters together at PyCon JP 2026 Meeting fellow Asian chapters at PyCon Taiwan 2026 Asian PyLadies panel at PyCon Hong Kong 2026 Stage 3 / 5 1 / 3 Connect Connect newcomers with experienced peers through mentoring. 4. Working with Excel data in Python in 2024 Git tutorial workshop in March 2026 Django contribution workshop in April 2026 Stage 4 / 5 1 / 3 Grow together Learn and code together in study groups and workshops. 5. Our first booth at PyCon Korea 2024 Our booth at PyCon Korea 2025 Our booth at PyCon Korea 2026 Stage 5 / 5 1 / 3 Give back Pass the opportunities we’ve had on to the next person. PyLadies Con Asia 2026 Pythonistas from across Asia met in Seoul on November 29. Explore the 2026 conference archive PyLadies Seoul Videos Watch our chapter introduction Browse all 14 videos Meet our members See you on Discord Say hello, or suggest an event, talk, workshop or study group you’d like to run with us. Join our Discord",
+        "trigger": "website_change",
+        "watch_uuid": "96c99904-caa3-4b41-8bc2-fd570641a43d"
+      },
+      "received": "2026-12-18T11:20:31Z",
+      "source": "changedetection",
+      "title": "PyLadies Asia Conference 2026 - Main",
+      "url": "https://pyladies.kr/en/",
+      "year": 2026
+    }
+  ],
+  "series": "PyLadies Asia Conference"
+}
