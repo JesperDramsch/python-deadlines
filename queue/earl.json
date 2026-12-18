@@ -2,6 +2,21 @@
   "handled": [
     "336d470c36d2770d0062048c6cb0b343e8a63cf6"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "4293333d5b983dd5872e974a99c9a599f4e8fff4",
+      "kind": "signal",
+      "payload": {
+        "diff": "International Data Intelligence Summit 000Days 00Hrs 00Mins * Home * Apply to Speak * Gallery + 2026 + 2025 + 2024 * FAQs + FAQs + Offers * Contact * Book Tickets Skip to content International Data Intelligence Summit Formerly EARL Conference 5–7 October 2027 Leonardo Royal Hotel Brighton Waterfront Book Tickets Apply to Speak About the International Data Intelligence Summit Where data becomes better decisions. The International Data Intelligence Summit is a cross-sector gathering showing how organisations are transforming decisions, products and services through advanced data capabilities. Born in the R and Python communities, the International Data Intelligence Summit now spans the wider data landscape, from SQL and Rust to the latest AI and machine learning tools, always with a focus on real-world commercial impact. Hosted in Brighton by Datacove and Silicon Brighton, it is the place to meet fellow practitioners, learn from the people doing the work and see what is next in data intelligence. Our community Organisations that have attended From industry, government and academia, as attendees and speakers. * Amazon Web Services * GSK * NatWest * On The Beach * Sky UK * Sun Finance * Vodafone * Dogs Trust * National Audit Office * University of Sussex * UK Health Security Agency * City & Guilds * Appsilon * National Biodiversity Network Trust * Panlogic * Inkie * Connect Fibre * Fractional on Demand * Goodfit.io * Branding Science Group * Bores Group * Amazon Web Services * GSK * NatWest * On The Beach * Sky UK * Sun Finance * Vodafone * Dogs Trust * National Audit Office * University of Sussex * UK Health Security Agency * City & Guilds * Appsilon * National Biodiversity Network Trust * Panlogic * Inkie * Connect Fibre * Fractional on Demand * Goodfit.io * Branding Science Group * Bores Group * Government Internal Audit Agency * MMR Research Worldwide Ltd * NEST * Posit * NHS * University of North Dakota * Auto Trader UK * Natural History Museum * University of Edinburgh * HDI Global SE * DaVita * Jumping Rivers * Fresh Egg * Tillo * Civic Engineers * DabApps * Azura Earth * Rodan Analytics * Active Scene * HiAi * Lauren Stoney Mental Strength Training * Government Internal Audit Agency * MMR Research Worldwide Ltd * NEST * Posit * NHS * University of North Dakota * Auto Trader UK * Natural History Museum * University of Edinburgh * HDI Global SE * DaVita * Jumping Rivers * Fresh Egg * Tillo * Civic Engineers * DabApps * Azura Earth * Rodan Analytics * Active Scene * HiAi * Lauren Stoney Mental Strength Training EARL since 2024 0 Attendees 0 Organisations 0 Industries 0 Countries Who is in the room 1. Technology & IT 22% 2. Government & Public Sector 18% 3. Consulting 13% 4. Education & Research 11% 5. Healthcare & Life Sciences 10% 6. Charity & Non-profit 8% 7. Finance & Banking 6% 8. Media & Marketing 6% Share of attendees across 2024 to 2026 who told us their industry. Also represented: transport and construction, consumer goods, law, and manufacturing. Where they come from United Kingdom United States Netherlands Germany France Belgium Sweden Switzerland Estonia Latvia India Thailand China See you in Brighton. 5–7 October 2027 at the Leonardo Royal Hotel Brighton Waterfront. Secure your place at the summit. Book Tickets",
+        "trigger": "website_change",
+        "watch_uuid": "9cf5e0d5-4919-4bfa-8688-477a06bca4d1"
+      },
+      "received": "2026-12-18T06:18:13Z",
+      "source": "changedetection",
+      "title": "EARL 2026 - Main",
+      "url": "https://earl-conference.com/",
+      "year": 2026
+    }
+  ],
   "series": "EARL"
 }
