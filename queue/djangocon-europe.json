@@ -18,6 +18,20 @@
       "title": "[Conference] DjangoCon Europe",
       "url": "https://djangocon.eu",
       "year": null
+    },
+    {
+      "id": "31e927ce86c63ebfe9828ffb11ede3144c6f925b",
+      "kind": "signal",
+      "payload": {
+        "diff": "Skip to content Five days of talks, sprints, and tutorials in Innsbruck February 17–21, 2027 Grab your ticket now See the schedule Run by the community for the community DjangoCon Europe is organized by a team made up of Django practitioners from all levels. We welcome people from all over the world. Our conference seeks to educate and develop new skills, best practices, and ideas for the benefit of attendees, developers, speakers, and everyone in our global Django Community, not least those watching the talks online. In 2027 it will take place in the beautiful city of Innsbruck. Don't miss the chance to join us for five days of talks, workshops, and sprints. On the programme Install the app Tap Share , then Add to Home Screen . All 32 sessions → Workshop – · Workshops On now Making a plan for Django's documentation * Daniele Procida Talk – · Main Hall On now Preventing Sensitive Data Leaks in Django Logs Through Automated Testing * Sneha Mavuri Talk – · Main Hall On now Don't be afraid of the ORM: An invitation to new Django contributors * Annabelle Wiegart Talk – · Main Hall On now 1001 Django Apps: The Myth of a Well-Structured Django Project * Ronny Vedrilla Workshop – · Workshops On now Build It Once: Reusable Django Apps, Supercharged with django CMS * Dr. Fabian Braun Workshop – · Workshops On now The beginners guide to reviewing Django pull-requests * Johannes Maron GRAB YOUR TICKET Virtual from 79€ If you wish to attend DjangoCon Europe from the comfort of your place. Get your ticket now Student from 129€ If you are currently enrolled as a full-time student or if you are currently without regular income. Get your ticket now Individual from 349€ If you are paying your ticket from your personal money and are not being reimbursed by your employer. Get your ticket now Business from 449€ If your employer is paying for the ticket or reimbursing you for your conference expenses. Get your ticket now Important dates November 2026 15th Call for Participation deadline ✓ (done) 30th Grants applications opening ✓ (done) 30th Early bird ticket sales close ✓ (done) December 2026 1st First featured talks announced ✓ (done) 17th First schedule release ✓ (done) January 2027 4th Childcare applications open 6th Grants applications close 17th T-shirt sales close (for delivery at the conference) February 2027 17th–19th Main conference 20th–21st Sprints Rewind This was DjangoCon Europe 2026 Athens, April 2026: three days of talks and workshops, two days of sprints, and a lot of hallway conversations in between. Next stop: Innsbruck. Watch the trailer Play ▶ Apr 2026 · Athens Play Take a look at past editions 2023 · Edinburgh 2024 · Vigo 2025 · Dublin 2026 · Athens",
+        "trigger": "website_change",
+        "watch_uuid": "d5698a64-b677-4342-8d4a-d8d013a42364"
+      },
+      "received": "2026-12-18T19:25:54Z",
+      "source": "changedetection",
+      "title": "[Conference] DjangoCon Europe",
+      "url": "https://djangocon.eu",
+      "year": null
     }
   ],
   "series": "DjangoCon Europe"
