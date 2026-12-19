@@ -2,6 +2,21 @@
   "handled": [
     "d1ee48bb0d9878e0ba39550ad13119e9baaa87bb"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "2f3feb2d77a86c94558e6a8789153c9e4f937f3d",
+      "kind": "signal",
+      "payload": {
+        "diff": "Home Upcoming events Our chapter Stage 1. Discover Stage 2. Spotlight Stage 3. Connect Stage 4. Grow together Stage 5. Give back 2026 conference Videos Discord Home Upcoming events Our chapter Stage 1. Discover Stage 2. Spotlight Stage 3. Connect Stage 4. Grow together Stage 5. Give back Stories 2026 conference Discord Join our Discord Join Stories Posts PyCon Hong Kong 2026 PyCon Hong Kong 2026 Recap: Why Fundamentals Still Matter in the Age of AI Sunyoung Park Videos PyLadies Seoul 01:38 Gallery Join our Discord Join",
+        "trigger": "website_change",
+        "watch_uuid": "96c99904-caa3-4b41-8bc2-fd570641a43d"
+      },
+      "received": "2026-12-19T12:05:06Z",
+      "source": "changedetection",
+      "title": "PyLadies Asia Conference 2026 - Main",
+      "url": "https://pyladies.kr/en/",
+      "year": 2026
+    }
+  ],
   "series": "PyLadies Asia Conference"
 }
