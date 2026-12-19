@@ -1,23 +1,9 @@
 {
   "handled": [
     "b31317b9b18e76a20ae5f75f0b93dfda7a277e6b",
-    "ea74049afdcc3bb4153fe2a0b16e9599d6b4b260"
+    "ea74049afdcc3bb4153fe2a0b16e9599d6b4b260",
+    "3df4e4f0d20688eb6dc4e02fd865e256b3ed9b07"
   ],
-  "items": [
-    {
-      "id": "3df4e4f0d20688eb6dc4e02fd865e256b3ed9b07",
-      "kind": "signal",
-      "payload": {
-        "diff": "+ Call For Program Committee Members * Call For Program Committee Members",
-        "trigger": "website_change",
-        "watch_uuid": "d2a54efe-73fe-4cb0-bc30-5a8e43bd575a"
-      },
-      "received": "2026-12-16T14:05:53Z",
-      "source": "changedetection",
-      "title": "PyTorch Conference Europe 2027 - Main",
-      "url": "https://events.linuxfoundation.org/pytorch-conference-europe/",
-      "year": 2027
-    }
-  ],
+  "items": [],
   "series": "PyTorch Conference Europe"
 }
