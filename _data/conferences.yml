@@ -805,6 +805,24 @@
     latitude: 35.0957963
     longitude: 138.8633946
 
+- conference: PyCon UK
+  year: 2027
+  link: https://2027.pyconuk.org/
+  cfp: TBA
+  place: Manchester, UK
+  start: 2027-09-24
+  end: 2027-09-27
+  coc: https://2027.pyconuk.org/code-of-conduct/
+  twitter: pyconuk
+  mastodon: https://fosstodon.org/@PyConUK
+  bluesky: https://bsky.app/profile/pyconuk.org
+  youtube: https://www.youtube.com/@PyconUKSoc
+  sub: PY
+  location:
+  - title: PyCon UK 2027
+    latitude: 53.4794892
+    longitude: -2.2451148
+
 - conference: PyCon Cameroon
   year: 2027
   link: https://pycon.pythoncameroon.org/2027/en
