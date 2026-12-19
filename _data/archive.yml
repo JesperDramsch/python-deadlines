@@ -101,6 +101,9 @@
   start: 2026-10-23
   end: 2026-10-24
   sponsor: https://2026.pythonho.com/pages/sponsors.html
+  coc: https://2026.pythonho.com/pages/about#coc
+  twitter: PythonHo
+  youtube: https://www.youtube.com/@PythonHo
   sub: PY
   location:
   - title: Python Ho 2026
@@ -2042,6 +2045,23 @@
   - title: PyCon Davao 2025
     latitude: 7.0648306
     longitude: 125.6080623
+
+- conference: Python Ho
+  year: 2025
+  link: https://2025.pythonho.com/
+  cfp: TBA
+  place: Ho, Ghana
+  start: 2025-10-24
+  end: 2025-10-25
+  sponsor: https://2025.pythonho.com/sponsors/
+  finaid: https://2025.pythonho.com/about/grants/
+  coc: https://2025.pythonho.com/about/coc/
+  twitter: PythonHo
+  sub: PY
+  location:
+  - title: Python Ho 2025
+    latitude: 6.6126598
+    longitude: 0.4688932
 
 - conference: PyTorch Conference
   year: 2025
