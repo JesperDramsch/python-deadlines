@@ -14,6 +14,27 @@
     latitude: 55.625578
     longitude: 37.6063916
 
+- conference: DjangoCon US
+  year: 2027
+  link: https://2027.djangocon.us/
+  cfp_link: https://2027.djangocon.us/speaking/
+  cfp: '2027-04-26 12:00:00'
+  timezone: America/Los_Angeles
+  place: Riverside, USA
+  start: 2027-09-13
+  end: 2027-09-17
+  sponsor: https://2027.djangocon.us/sponsors/information/
+  finaid: https://2027.djangocon.us/opportunity-grants/
+  coc: https://2027.djangocon.us/conduct/
+  twitter: djangocon
+  mastodon: https://fosstodon.org/@djangocon
+  bluesky: https://bsky.app/profile/djangocon.us
+  sub: WEB
+  location:
+  - title: DjangoCon US 2027
+    latitude: 33.9824949
+    longitude: -117.374238
+
 - conference: PyCon Armenia
   alt_name: PyData PyCon Yerevan
   year: 2027
@@ -783,26 +804,6 @@
   - title: PyCon Japan 2027
     latitude: 35.0957963
     longitude: 138.8633946
-
-- conference: DjangoCon US
-  year: 2027
-  link: https://2027.djangocon.us/
-  cfp: TBA
-  timezone: America/Los_Angeles
-  place: Riverside, USA
-  start: 2027-09-13
-  end: 2027-09-17
-  sponsor: https://2027.djangocon.us/sponsors/information/
-  finaid: https://2027.djangocon.us/opportunity-grants/
-  coc: https://2027.djangocon.us/conduct/
-  twitter: djangocon
-  mastodon: https://fosstodon.org/@djangocon
-  bluesky: https://bsky.app/profile/djangocon.us
-  sub: WEB
-  location:
-  - title: DjangoCon US 2027
-    latitude: 33.9824949
-    longitude: -117.374238
 
 - conference: PyCon Cameroon
   year: 2027
