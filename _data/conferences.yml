@@ -1070,12 +1070,14 @@
 
 - conference: PyLadies Asia Conference
   year: 2026
-  link: https://pyladies.kr/en/
+  link: https://pyladies.kr/en/events/2026/pyladies-con-asia/
   cfp: TBA
   place: Seoul, South Korea
   start: 2026-11-29
   end: 2026-11-29
-  sponsor: https://pyladies.kr/en/#sponsors
+  sponsor: https://pyladies.kr/en/events/2026/pyladies-con-asia/#sponsors
+  coc: https://pyladies.kr/en/about/
+  twitter: PyladiesSeoul
   youtube: https://www.youtube.com/@todaycode
   sub: PY
   location:
