@@ -499,7 +499,7 @@
 
 - conference: PyCon Cameroon
   year: 2026
-  link: https://pycon.pythoncameroon.org/
+  link: https://web.archive.org/web/20260818012137/https://pycon.pythoncameroon.org/
   cfp_link: https://sessionize.com/pycon-camerooon-2026/
   cfp: '2026-04-20 23:59:00'
   cfp_ext: '2026-05-15 23:59:00'
@@ -1657,13 +1657,13 @@
 
 - conference: SciPyData Japan
   year: 2026
-  link: https://scipydata.connpass.com/event/364718/
+  link: https://web.archive.org/web/20250802175207/https://scipydata.connpass.com/event/364718/
   cfp: None
   timezone: Asia/Tokyo
   place: Tokyo, Japan
   start: 2026-01-24
   end: 2026-01-24
-  coc: https://github.com/sf-jp-engineers/code-of-conduct/blob/195590fac4909eefb0589fa230f4ce503668163d/code_of_conduct.md
+  coc: https://web.archive.org/web/20230225150504/https://github.com/sf-jp-engineers/code-of-conduct/blob/195590fac4909eefb0589fa230f4ce503668163d/code_of_conduct.md
   sub: SCIPY,DATA
   location:
   - title: SciPyData Japan 2026
@@ -2015,7 +2015,7 @@
 
 - conference: PyHEP
   year: 2025
-  link: https://indico.cern.ch/event/1566263/
+  link: https://web.archive.org/web/20251106130806/https://indico.cern.ch/event/1566263/
   cfp_link: https://indico.cern.ch/event/1566263/abstracts/
   cfp: '2025-10-13 23:59:00'
   timezone: Europe/Zurich
@@ -2024,7 +2024,7 @@
   - Online
   start: 2025-10-27
   end: 2025-10-30
-  coc: https://indico.cern.ch/event/1566263/page/40057-code-of-conduct
+  coc: https://web.archive.org/web/20251106130810/https://indico.cern.ch/event/1566263/page/40057-code-of-conduct
   sub: SCIPY
   note: Hybrid event
   location:
@@ -2887,7 +2887,7 @@
 
 - conference: PyHEP.dev
   year: 2025
-  link: https://indico.cern.ch/event/1515852/
+  link: https://web.archive.org/web/20250708200116/https://indico.cern.ch/event/1515852/
   cfp_link: https://indico.cern.ch/event/1515852/abstracts/
   cfp: '2025-07-04 23:59:00'
   cfp_ext: '2025-07-09 04:59:00'
@@ -3111,7 +3111,7 @@
   place: Belo Horizonte, Brazil
   start: 2025-05-30
   end: 2025-06-02
-  coc: https://github.com/pythonsudeste/codigo-de-conduta
+  coc: https://web.archive.org/web/20221229220323/https://github.com/pythonsudeste/codigo-de-conduta
   sub: PY
   location:
   - title: Python Sudeste 2025
@@ -4524,14 +4524,14 @@
 
 - conference: PyHEP.dev
   year: 2024
-  link: https://indico.cern.ch/event/1375573/
-  cfp_link: https://indico.cern.ch/event/1375573/abstracts/
+  link: https://web.archive.org/web/20240903110330/https://indico.cern.ch/event/1375573/
+  cfp_link: https://web.archive.org/web/20240529154707/https://indico.cern.ch/event/1375573/abstracts/
   cfp: '2024-06-25 05:59:00'
   timezone: Europe/Brussels
   place: Aachen, Germany
   start: 2024-08-26
   end: 2024-08-30
-  coc: https://indico.cern.ch/event/1375573/page/32447-code-of-conduct
+  coc: https://web.archive.org/web/20240529123557/https://indico.cern.ch/event/1375573/page/32447-code-of-conduct
   sub: SCIPY
   location:
   - title: PyHEP.dev 2024
@@ -4706,7 +4706,7 @@
 
 - conference: PyHEP
   year: 2024
-  link: https://indico.cern.ch/event/1384010/
+  link: https://web.archive.org/web/20240708051555/https://indico.cern.ch/event/1384010/
   cfp_link: https://indico.cern.ch/event/1384010/abstracts/
   cfp: '2024-06-05 21:29:00'
   place: Online
@@ -5683,7 +5683,7 @@
 
 - conference: PyHEP
   year: 2023
-  link: https://indico.cern.ch/event/1252095/
+  link: https://web.archive.org/web/20230904153030/https://indico.cern.ch/event/1252095/
   cfp_link: https://indico.cern.ch/event/1252095/abstracts/
   cfp: '2023-09-06 23:59:00'
   timezone: Europe/Zurich
