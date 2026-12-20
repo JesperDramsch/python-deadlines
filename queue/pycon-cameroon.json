@@ -4,6 +4,64 @@
     "f8cd4affb80677ffce349c14737c08387e7ce227",
     "d94c7a12946ffa2d6baa0348eb2b51bdacee4d79"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "12cf4cc6b0a95ca8502e44d13fcad32a94e70bd1",
+      "kind": "question",
+      "payload": {
+        "conference": "PyCon Cameroon",
+        "default_answer": false,
+        "field": "link",
+        "question": "For PyCon Cameroon in column 'link' would you prefer 'https://cm.pycon.org' or keep 'https://web.archive.org/web/20260818012137/https://pycon.pythoncameroon.org/'?",
+        "remote_value": "https://cm.pycon.org",
+        "source_name": "python-organizers",
+        "yaml_value": "https://web.archive.org/web/20260818012137/https://pycon.pythoncameroon.org/",
+        "year": 2026
+      },
+      "received": "2026-12-20T11:05:31Z",
+      "source": "canonical-import",
+      "title": "PyCon Cameroon",
+      "url": "https://web.archive.org/web/20260818012137/https://pycon.pythoncameroon.org/",
+      "year": 2026
+    },
+    {
+      "id": "9ba55439c446f0ddaaf1961e9e867e5dab53b744",
+      "kind": "question",
+      "payload": {
+        "conference": "PyCon Cameroon",
+        "default_answer": false,
+        "field": "cfp",
+        "question": "For PyCon Cameroon in column 'cfp' would you prefer '2026-08-26 23:59:00' or keep '2026-04-20 23:59:00'?",
+        "remote_value": "2026-08-26 23:59:00",
+        "source_name": "python-organizers",
+        "yaml_value": "2026-04-20 23:59:00",
+        "year": 2026
+      },
+      "received": "2026-12-20T11:05:31Z",
+      "source": "canonical-import",
+      "title": "PyCon Cameroon",
+      "url": "https://web.archive.org/web/20260818012137/https://pycon.pythoncameroon.org/",
+      "year": 2026
+    },
+    {
+      "id": "2f80e41c8a1c99c168f8b815bd3a1d99f469c590",
+      "kind": "question",
+      "payload": {
+        "conference": "PyCon Cameroon",
+        "default_answer": false,
+        "field": "place",
+        "question": "For PyCon Cameroon in column 'place' would you prefer 'Yaounde, Cameroon' or keep 'Yaoundé, Cameroon'?",
+        "remote_value": "Yaounde, Cameroon",
+        "source_name": "python-organizers",
+        "yaml_value": "Yaoundé, Cameroon",
+        "year": 2026
+      },
+      "received": "2026-12-20T11:05:31Z",
+      "source": "canonical-import",
+      "title": "PyCon Cameroon",
+      "url": "https://web.archive.org/web/20260818012137/https://pycon.pythoncameroon.org/",
+      "year": 2026
+    }
+  ],
   "series": "PyCon Cameroon"
 }
