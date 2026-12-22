@@ -3092,7 +3092,8 @@
 - conference: PyDay Santiago
   alt_name: PyDay Chile Santiago
   year: 2025
-  link: https://sessionize.com/pyday-santiago-2025/
+  link: https://pyday.cl/2025/santiago/
+  cfp_link: https://sessionize.com/pyday-santiago-2025/
   cfp: '2025-05-25 23:59:00'
   timezone: America/Santiago
   place: Santiago, Chile
