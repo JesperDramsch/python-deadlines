@@ -477,22 +477,6 @@
     latitude: 12.9917014
     longitude: 80.2295271
 
-- conference: PyDay Hurlingham
-  year: 2026
-  link: https://eventos.python.org.ar/events/pyday-hurlingham-2026/
-  cfp_link: https://eventos.python.org.ar/events/pyday-hurlingham-2026/activity/proposal/
-  cfp: '2026-10-18 23:59:00'
-  place: Hurlingham, Argentina
-  start: 2026-11-14
-  end: 2026-11-14
-  twitter: pydayhurlingham
-  mastodon: https://rebel.ar/@PydayHurlingham
-  sub: DAY
-  location:
-  - title: PyDay Hurlingham 2026
-    latitude: -34.5933423
-    longitude: -58.6378405
-
 - conference: PyCon Chile
   year: 2026
   link: https://pycon.cl/
@@ -622,25 +606,6 @@
   - title: PyConf 2026
     latitude: 37.7681571
     longitude: -122.392929
-
-- conference: Python Pizza Istanbul
-  alt_name: Istanbul Python Pizza
-  year: 2026
-  link: https://istanbul.python.pizza/
-  cfp_link: https://istanbul.python.pizza/cfp/
-  cfp: '2026-08-25 23:59:00'
-  cfp_ext: '2026-09-07 23:59:00'
-  place: Istanbul, Turkey
-  start: 2026-11-14
-  end: 2026-11-14
-  sponsor: https://istanbul.python.pizza/sponsors/
-  coc: https://istanbul.python.pizza/#coc
-  twitter: pythonpizzaist
-  sub: PY
-  location:
-  - title: Python Pizza Istanbul 2026
-    latitude: 41.1088
-    longitude: 29.0176
 
 - conference: PyCon Sweden
   alt_name: PyCon SE
@@ -832,6 +797,7 @@
   end: 2027-08-28
   sponsor: https://pycon.pythoncameroon.org/2027/en/sponsors
   finaid: https://pycon.pythoncameroon.org/2027/en/financial-aid
+  coc: https://pycon.pythoncameroon.org/2027/en/code-of-conduct
   youtube: https://www.youtube.com/@PythonCameroon
   sub: PY
   location:
