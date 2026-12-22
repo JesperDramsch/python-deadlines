@@ -4,23 +4,9 @@
     "4566fe46b5d56fa17e015bb179d6cee590f80521",
     "7df097ae1b44516ced3ae4b95cf600e73c8f25d1",
     "e1318ade6ff2e1efe6dcc4f076127a16eb8e80d7",
-    "31e927ce86c63ebfe9828ffb11ede3144c6f925b"
+    "31e927ce86c63ebfe9828ffb11ede3144c6f925b",
+    "f0209637691a8a144ed06be87036b1c23a7923ec"
   ],
-  "items": [
-    {
-      "id": "f0209637691a8a144ed06be87036b1c23a7923ec",
-      "kind": "signal",
-      "payload": {
-        "diff": "Talk – · Main Hall On now Beyond Redis: Practical Caching Patterns for Faster, More Scalable Django Applications * Theresa Seyram Agbenyegah Talk – · Main Hall On now 1001 Django Apps: The Myth of a Well-Structured Django Project * Ronny Vedrilla Talk – · Main Hall On now Beyond Django on the Med * Paolo Melchiorre Talk – · Main Hall On now Django's Data Integrity Gaps: Validation, Bulk Updates, and Constraints * Sanika Kotgire Workshop – · Workshops On now The beginners guide to reviewing Django pull-requests * Johannes Maron Keynote – · Main Hall On now The Foundation Behind Django * PAOLA FERRARIO",
-        "trigger": "website_change",
-        "watch_uuid": "d5698a64-b677-4342-8d4a-d8d013a42364"
-      },
-      "received": "2026-12-19T18:36:01Z",
-      "source": "changedetection",
-      "title": "[Conference] DjangoCon Europe",
-      "url": "https://djangocon.eu",
-      "year": null
-    }
-  ],
+  "items": [],
   "series": "DjangoCon Europe"
 }
