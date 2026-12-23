@@ -1,5 +1,44 @@
 ---
 
+- conference: PyCon Chile
+  year: 2026
+  link: https://pycon.cl/
+  cfp_link: https://sessionize.com/pycon-chile-2026/
+  cfp: '2026-10-02 23:59:00'
+  timezone: America/Santiago
+  place: Santiago, Chile
+  extra_places:
+  - Online
+  start: 2026-11-14
+  end: 2026-11-15
+  sponsor: https://pycon.cl/#sponsors
+  sub: PY
+  note: In person on 14 Nov, online on 15 Nov
+  location:
+  - title: PyCon Chile 2026
+    latitude: -33.4377756
+    longitude: -70.6504502
+
+- conference: PyCon Hong Kong
+  year: 2026
+  link: https://www.pycon.hk/
+  cfp_link: https://cfp.pycon.hk/pyconhk2026/cfp
+  cfp: '2026-06-20 23:59:59'
+  timezone: Asia/Hong_Kong
+  place: Hong Kong, China
+  start: 2026-11-14
+  end: 2026-11-15
+  sponsor: https://pycon.hk/2026/en/sponsorships/opportunities/
+  coc: https://pycon.hk/2026/en/code-of-conduct/
+  twitter: pyconhk
+  youtube: https://www.youtube.com/c/pyconhk
+  sub: PY
+  note: Conference dates are tentative pending official confirmation.
+  location:
+  - title: PyCon Hong Kong 2026
+    latitude: 22.2793278
+    longitude: 114.1628131
+
 - conference: PyDay Hurlingham
   year: 2026
   link: https://eventos.python.org.ar/events/pyday-hurlingham-2026/
