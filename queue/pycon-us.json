@@ -6,6 +6,26 @@
     "fde3d49bd48e492a20f35e8452161ade44e9c2ac",
     "40d62a535050665a87e76ba51182623d1aed4391"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "3adc5f48744bfccdbfab8cd37d7eff89e04207a4",
+      "kind": "question",
+      "payload": {
+        "conference": "PyCon US",
+        "default_answer": false,
+        "field": "conference",
+        "question": "Do 'PyCon US' and 'PyCon Senegambia' match? (y/n): ",
+        "remote_value": "PyCon Senegambia",
+        "source_name": "python.org",
+        "yaml_value": "PyCon US",
+        "year": 2027
+      },
+      "received": "2026-12-24T12:45:14Z",
+      "source": "canonical-import",
+      "title": "PyCon US",
+      "url": "https://us.pycon.org/2027/",
+      "year": 2027
+    }
+  ],
   "series": "PyCon US"
 }
