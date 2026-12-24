@@ -71,6 +71,21 @@
     latitude: 47.8454821
     longitude: 16.5249288
 
+- conference: PyCon Senegambia
+  year: 2027
+  link: https://pyconsenegambia.org/
+  cfp_link: https://sessionize.com/pycon-senegambia-2027/
+  cfp: '2027-02-14 23:59:00'
+  place: Banjul, The Gambia
+  start: 2027-08-28
+  end: 2027-08-29
+  sponsor: https://pyconsenegambia.org/en/sponsorship
+  sub: PY
+  location:
+  - title: PyCon Senegambia 2027
+    latitude: 13.45535
+    longitude: -16.575646
+
 - conference: PyCon Czechia
   alt_name: PyCon CZ
   year: 2027
