@@ -494,14 +494,14 @@
 
 - conference: PyCon Senegambia
   year: 2026
-  link: https://www.pyconsenegambia.org/
-  cfp_link: https://www.pyconsenegambia.org/en/proposal
+  link: https://2026.pyconsenegambia.org/
+  cfp_link: https://2026.pyconsenegambia.org/en/proposal
   cfp: '2026-09-30 23:59:00'
   timezone: Africa/Dakar
   place: Dakar, Senegal
   start: 2026-11-27
   end: 2026-11-28
-  sponsor: https://www.pyconsenegambia.org/en/sponsorship
+  sponsor: https://2026.pyconsenegambia.org/en/sponsorship
   finaid: https://www.pyconsenegambia.org/en/#diversity
   coc: https://www.pyconsenegambia.org/en/conduct
   twitter: PyconSenegambia
