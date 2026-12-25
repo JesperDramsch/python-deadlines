@@ -179,6 +179,23 @@
     latitude: 52.4111289
     longitude: 4.877231604293446
 
+- conference: PyTorch Conference China
+  year: 2027
+  link: https://www.lfopensource.cn/open-nexus-china/
+  cfp_link: https://sessionize.com/open-nexus-china-2027/
+  cfp: '2027-01-10 23:59:00'
+  timezone: Asia/Shanghai
+  place: Shanghai, China
+  start: 2027-05-12
+  end: 2027-05-13
+  sponsor: https://www.lfopensource.cn/open-nexus-china/sponsor/sponsor-opportunities/
+  coc: https://www.lfopensource.cn/open-nexus-china/open-nexus-china-attend/code-of-conduct/
+  sub: DATA
+  location:
+  - title: PyTorch Conference China 2027
+    latitude: 31.2323437
+    longitude: 121.4691024
+
 - conference: PyCon Portugal
   alt_name: PyCon PT
   year: 2027
