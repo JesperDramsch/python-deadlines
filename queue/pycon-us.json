@@ -4,28 +4,9 @@
     "24b6fd5ef9acd32139a487994b7ac642e7d02537",
     "3ad459f15312232354c4e21f8446c707682f99b5",
     "fde3d49bd48e492a20f35e8452161ade44e9c2ac",
-    "40d62a535050665a87e76ba51182623d1aed4391"
+    "40d62a535050665a87e76ba51182623d1aed4391",
+    "3adc5f48744bfccdbfab8cd37d7eff89e04207a4"
   ],
-  "items": [
-    {
-      "id": "3adc5f48744bfccdbfab8cd37d7eff89e04207a4",
-      "kind": "question",
-      "payload": {
-        "conference": "PyCon US",
-        "default_answer": false,
-        "field": "conference",
-        "question": "Do 'PyCon US' and 'PyCon Senegambia' match? (y/n): ",
-        "remote_value": "PyCon Senegambia",
-        "source_name": "python.org",
-        "yaml_value": "PyCon US",
-        "year": 2027
-      },
-      "received": "2026-12-24T12:45:14Z",
-      "source": "canonical-import",
-      "title": "PyCon US",
-      "url": "https://us.pycon.org/2027/",
-      "year": 2027
-    }
-  ],
+  "items": [],
   "series": "PyCon US"
 }

@@ -2,28 +2,9 @@
   "handled": [
     "711b3d2e77b57e8b08429ec53aee48ca843ac078",
     "71c11812205dfa5494ad43394acf49cb44d6eeb8",
-    "ac74161abc46790c422ce516681fb4897dde4a30"
+    "ac74161abc46790c422ce516681fb4897dde4a30",
+    "bd41f2fb8a13cf33d508b47f6008f3a492b32e7e"
   ],
-  "items": [
-    {
-      "id": "bd41f2fb8a13cf33d508b47f6008f3a492b32e7e",
-      "kind": "question",
-      "payload": {
-        "conference": "PyCon Senegambia",
-        "default_answer": false,
-        "field": "link",
-        "question": "For PyCon Senegambia in column 'link' would you prefer 'https://2026.pyconsenegambia.org' or keep 'https://www.pyconsenegambia.org/'?",
-        "remote_value": "https://2026.pyconsenegambia.org",
-        "source_name": "python-organizers",
-        "yaml_value": "https://www.pyconsenegambia.org/",
-        "year": 2026
-      },
-      "received": "2026-12-24T12:45:26Z",
-      "source": "canonical-import",
-      "title": "PyCon Senegambia",
-      "url": "https://www.pyconsenegambia.org/",
-      "year": 2026
-    }
-  ],
+  "items": [],
   "series": "PyCon Senegambia"
 }
