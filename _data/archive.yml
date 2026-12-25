@@ -1,5 +1,20 @@
 ---
 
+- conference: Xtreme Python
+  alt_name: XtremePython
+  year: 2026
+  link: https://xtremepython.dev/2026/
+  cfp_link: https://forms.gle/YeeyufwaDYPRMVzv5
+  cfp: '2026-07-10 23:59:00'
+  place: Online
+  start: 2026-11-17
+  end: 2026-11-17
+  sponsor: https://xtremepython.dev/2026/sponsors/
+  coc: http://www.zindell.com/documents/codeofconduct.pdf
+  twitter: xtremepython
+  youtube: https://www.youtube.com/@xtremepython
+  sub: PY
+
 - conference: PyCon Chile
   year: 2026
   link: https://pycon.cl/

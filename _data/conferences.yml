@@ -663,21 +663,6 @@
     latitude: 53.3498006
     longitude: -6.2602964
 
-- conference: Xtreme Python
-  alt_name: XtremePython
-  year: 2026
-  link: https://xtremepython.dev/2026/
-  cfp_link: https://forms.gle/YeeyufwaDYPRMVzv5
-  cfp: '2026-07-10 23:59:00'
-  place: Online
-  start: 2026-11-17
-  end: 2026-11-17
-  sponsor: https://xtremepython.dev/2026/sponsors/
-  coc: http://www.zindell.com/documents/codeofconduct.pdf
-  twitter: xtremepython
-  youtube: https://www.youtube.com/@xtremepython
-  sub: PY
-
 - conference: Compute! Paris
   year: 2026
   link: https://compute.events/paris2026/
@@ -774,6 +759,7 @@
   sponsor: https://pycon.pythoncameroon.org/2027/en/sponsors
   finaid: https://pycon.pythoncameroon.org/2027/en/financial-aid
   coc: https://pycon.pythoncameroon.org/2027/en/code-of-conduct
+  twitter: PythonCameroon
   youtube: https://www.youtube.com/@PythonCameroon
   sub: PY
   location:
