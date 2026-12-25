@@ -2496,6 +2496,10 @@
   place: Hiroshima, Japan
   start: 2025-09-26
   end: 2025-09-27
+  sponsor: https://2025.pycon.jp/ja/sponsors
+  coc: https://2025.pycon.jp/ja/coc
+  twitter: pyconjapan
+  youtube: https://www.youtube.com/user/PyConJP
   sub: PY
   location:
   - title: PyCon Japan 2025
