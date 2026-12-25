@@ -1,5 +1,147 @@
 ---
 
+- conference: Xtreme Python
+  alt_name: XtremePython
+  year: 2026
+  link: https://xtremepython.dev/2026/
+  cfp_link: https://forms.gle/YeeyufwaDYPRMVzv5
+  cfp: '2026-07-10 23:59:00'
+  place: Online
+  start: 2026-11-17
+  end: 2026-11-17
+  sponsor: https://xtremepython.dev/2026/sponsors/
+  coc: http://www.zindell.com/documents/codeofconduct.pdf
+  twitter: xtremepython
+  youtube: https://www.youtube.com/@xtremepython
+  sub: PY
+
+- conference: PyCon Chile
+  year: 2026
+  link: https://pycon.cl/
+  cfp_link: https://sessionize.com/pycon-chile-2026/
+  cfp: '2026-10-02 23:59:00'
+  timezone: America/Santiago
+  place: Santiago, Chile
+  extra_places:
+  - Online
+  start: 2026-11-14
+  end: 2026-11-15
+  sponsor: https://pycon.cl/#sponsors
+  sub: PY
+  note: In person on 14 Nov, online on 15 Nov
+  location:
+  - title: PyCon Chile 2026
+    latitude: -33.4377756
+    longitude: -70.6504502
+
+- conference: PyCon Hong Kong
+  year: 2026
+  link: https://www.pycon.hk/
+  cfp_link: https://cfp.pycon.hk/pyconhk2026/cfp
+  cfp: '2026-06-20 23:59:59'
+  timezone: Asia/Hong_Kong
+  place: Hong Kong, China
+  start: 2026-11-14
+  end: 2026-11-15
+  sponsor: https://pycon.hk/2026/en/sponsorships/opportunities/
+  coc: https://pycon.hk/2026/en/code-of-conduct/
+  twitter: pyconhk
+  youtube: https://www.youtube.com/c/pyconhk
+  sub: PY
+  note: Conference dates are tentative pending official confirmation.
+  location:
+  - title: PyCon Hong Kong 2026
+    latitude: 22.2793278
+    longitude: 114.1628131
+
+- conference: PyDay Hurlingham
+  year: 2026
+  link: https://eventos.python.org.ar/events/pyday-hurlingham-2026/
+  cfp_link: https://eventos.python.org.ar/events/pyday-hurlingham-2026/activity/proposal/
+  cfp: '2026-10-18 23:59:00'
+  place: Hurlingham, Argentina
+  start: 2026-11-14
+  end: 2026-11-14
+  twitter: pydayhurlingham
+  mastodon: https://rebel.ar/@PydayHurlingham
+  sub: DAY
+  location:
+  - title: PyDay Hurlingham 2026
+    latitude: -34.5933423
+    longitude: -58.6378405
+
+- conference: Python Pizza Istanbul
+  alt_name: Istanbul Python Pizza
+  year: 2026
+  link: https://istanbul.python.pizza/
+  cfp_link: https://istanbul.python.pizza/cfp/
+  cfp: '2026-08-25 23:59:00'
+  cfp_ext: '2026-09-07 23:59:00'
+  place: Istanbul, Turkey
+  start: 2026-11-14
+  end: 2026-11-14
+  sponsor: https://istanbul.python.pizza/sponsors/
+  coc: https://istanbul.python.pizza/#coc
+  twitter: pythonpizzaist
+  sub: PY
+  location:
+  - title: Python Pizza Istanbul 2026
+    latitude: 41.1088
+    longitude: 29.0176
+
+- conference: PyDay La Plata
+  year: 2026
+  link: https://eventos.python.org.ar/events/pyday-laplata-2026/
+  cfp_link: https://eventos.python.org.ar/events/pyday-laplata-2026/activity/proposal/
+  cfp: '2026-10-18 23:59:00'
+  place: La Plata, Argentina
+  start: 2026-11-07
+  end: 2026-11-07
+  sub: DAY
+  location:
+  - title: PyDay La Plata 2026
+    latitude: -34.9206797
+    longitude: -57.9537638
+
+- conference: PyCon Spain
+  year: 2026
+  link: https://2026.es.pycon.org/en/
+  cfp_link: https://pretalx.com/pycones-2026/
+  cfp: '2026-05-17 23:59:00'
+  timezone: Europe/Madrid
+  place: Barcelona, Spain
+  start: 2026-11-06
+  end: 2026-11-08
+  sponsor: https://2026.es.pycon.org/en/sponsors/#about
+  finaid: https://2026.es.pycon.org/en/becas
+  coc: https://2026.es.pycon.org/en/code-of-conduct/
+  twitter: PyConES
+  bluesky: https://bsky.app/profile/es.pycon.org
+  sub: PY
+  location:
+  - title: PyCon Spain 2026
+    latitude: 41.3866666
+    longitude: 2.1636166
+
+- conference: PyCon France
+  year: 2026
+  link: https://www.pycon.fr/2026/en/
+  cfp_link: https://cfp.pycon.fr/pyconfr-2026/cfp
+  cfp: '2026-07-31 23:59:00'
+  timezone: Europe/Paris
+  place: Biarritz, France
+  start: 2026-10-29
+  end: 2026-11-01
+  sponsor: https://www.pycon.fr/2026/en/support.html
+  finaid: https://www.pycon.fr/2026/en/financial.html
+  coc: https://www.pycon.fr/2026/en/conduct.html
+  mastodon: https://mamot.fr/@AFPy
+  sub: PY
+  location:
+  - title: PyCon France 2026
+    latitude: 43.4711437
+    longitude: -1.5527266
+
 - conference: FastAPI Conference
   year: 2026
   link: https://fastapiconf.com/
@@ -28,6 +170,7 @@
   start: 2026-10-24
   end: 2026-10-24
   sponsor: https://2026.pybeach.org/prospectus
+  coc: https://2026.pybeach.org/conduct
   mastodon: https://fosstodon.org/@pybeach
   bluesky: https://bsky.app/profile/pybeach.bsky.social
   sub: PY
@@ -47,6 +190,9 @@
   start: 2026-10-23
   end: 2026-10-24
   sponsor: https://2026.pythonho.com/pages/sponsors.html
+  coc: https://2026.pythonho.com/pages/about#coc
+  twitter: PythonHo
+  youtube: https://www.youtube.com/@PythonHo
   sub: PY
   location:
   - title: Python Ho 2026
@@ -77,7 +223,7 @@
 - conference: Swiss Python Summit
   year: 2026
   link: https://python-summit.ch/
-  cfp_link: https://www.python-summit.ch/cfp/
+  cfp_link: https://web.archive.org/web/20260507204435/https://www.python-summit.ch/cfp/
   cfp: '2026-05-31 23:59:00'
   cfp_ext: '2026-06-15 23:59:00'
   timezone: Europe/Zurich
@@ -170,6 +316,7 @@
   start: 2026-10-17
   end: 2026-10-18
   sponsor: https://tw.pycon.org/2026/en-us/sponsor
+  finaid: https://tw.pycon.org/2026/en-us/registration/financial-aid
   coc: https://tw.pycon.org/2026/en-us/about/code-of-conduct
   twitter: pycontw
   youtube: https://www.youtube.com/channel/UCHLnNgRnfGYDzPCCH8qGbQw
@@ -201,7 +348,7 @@
   alt_name: PyCon ZA
   year: 2026
   link: https://za.pycon.org/
-  cfp_link: https://za.pycon.org/pages/speaking/how_to_apply/
+  cfp_link: https://web.archive.org/web/20260826031909/https://za.pycon.org/pages/speaking/how_to_apply/
   cfp: '2026-08-14 23:59:00'
   tutorial_deadline: '2026-08-14 23:59:00'
   timezone: Africa/Johannesburg
@@ -225,6 +372,7 @@
   place: Florianópolis, Brazil
   start: 2026-10-14
   end: 2026-10-19
+  coc: https://apyb.python.org.br/pythonbrasil/cdc/
   mastodon: https://pynews.com.br/@pythonbrasil
   sub: PY
   location:
@@ -440,7 +588,7 @@
 
 - conference: PyCon Cameroon
   year: 2026
-  link: https://pycon.pythoncameroon.org/
+  link: https://web.archive.org/web/20260818012137/https://pycon.pythoncameroon.org/
   cfp_link: https://sessionize.com/pycon-camerooon-2026/
   cfp: '2026-04-20 23:59:00'
   cfp_ext: '2026-05-15 23:59:00'
@@ -505,6 +653,19 @@
   - title: PyData Amsterdam 2026
     latitude: 52.4036
     longitude: 4.8901
+
+- conference: PyHEP
+  year: 2026
+  link: https://indico.cern.ch/category/7971
+  cfp: TBA
+  place: Geneva, Switzerland
+  start: 2026-09-07
+  end: 2026-09-09
+  sub: SCIPY
+  location:
+  - title: PyHEP 2026
+    latitude: 46.2047169
+    longitude: 6.1423106290939335
 
 - conference: PyHEP.dev
   year: 2026
@@ -772,6 +933,7 @@
   alt_name: PyNE
   year: 2026
   link: https://2026.pythonnordeste.org/
+  cfp_link: https://talks.python.org.br/pyne2026/cfp
   cfp: '2026-06-19 23:59:00'
   timezone: America/Bahia
   place: Fortaleza, Brazil
@@ -1001,7 +1163,7 @@
   place: Ananindeua, Brazil
   start: 2026-07-03
   end: 2026-07-05
-  sponsor: https://2026.pythonnorte.org/patrocine
+  sponsor: https://www.canva.com/design/DAHD9rLGgec/UpRzOJYihX5t4-LJBF0mBg/view
   coc: https://pythonnorte.org/codigo-de-conduta
   sub: PY
   location:
@@ -1480,6 +1642,21 @@
   youtube: https://www.youtube.com/@PyCharmIDE
   sub: PY
 
+- conference: PyCon mini Shizuoka
+  year: 2026
+  link: https://shizuoka.pycon.jp/2026
+  cfp_link: https://shizuoka.pycon.jp/2026/cfp
+  cfp: TBA
+  place: Shizuoka, Japan
+  start: 2026-02-21
+  end: 2026-02-21
+  twitter: PyconShizu
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2026
+    latitude: 34.9751974
+    longitude: 138.3831697
+
 - conference: Python BarCamp Karlsruhe
   year: 2026
   link: https://barcamps.eu/pythonbarcamp-2026/
@@ -1569,13 +1746,13 @@
 
 - conference: SciPyData Japan
   year: 2026
-  link: https://scipydata.connpass.com/event/364718/
+  link: https://web.archive.org/web/20250802175207/https://scipydata.connpass.com/event/364718/
   cfp: None
   timezone: Asia/Tokyo
   place: Tokyo, Japan
   start: 2026-01-24
   end: 2026-01-24
-  coc: https://github.com/sf-jp-engineers/code-of-conduct/blob/195590fac4909eefb0589fa230f4ce503668163d/code_of_conduct.md
+  coc: https://web.archive.org/web/20230225150504/https://github.com/sf-jp-engineers/code-of-conduct/blob/195590fac4909eefb0589fa230f4ce503668163d/code_of_conduct.md
   sub: SCIPY,DATA
   location:
   - title: SciPyData Japan 2026
@@ -1803,7 +1980,7 @@
 
 - conference: PyCon Chile
   year: 2025
-  link: https://pycon.cl/
+  link: https://web.archive.org/web/20251116213624/https://pycon.cl/
   cfp_link: https://sessionize.com/pycon-chile-2025
   cfp: '2025-09-29 23:59:00'
   timezone: America/Santiago
@@ -1861,6 +2038,7 @@
   finaid: https://events.linuxfoundation.org/jupytercon/attend/scholarships-travel-funding/
   coc: https://events.linuxfoundation.org/jupytercon/attend/code-of-conduct/
   twitter: jupyterCon
+  youtube: https://www.youtube.com/@JupyterCon
   sub: DATA
   location:
   - title: JupyterCon 2025
@@ -1889,15 +2067,18 @@
 - conference: PyCon Sweden
   alt_name: PyCon SE
   year: 2025
-  link: https://pycon.se/
+  link: https://www.pycon.se/2025/
   cfp_link: https://pretalx.com/pycon-sweden-2025/
   cfp: '2025-08-31 23:59:00'
   timezone: Europe/Stockholm
   place: Stockholm, Sweden
   start: 2025-10-30
   end: 2025-10-31
-  sponsor: https://pycon.se/#sponsorship
+  sponsor: https://web.archive.org/web/20251109031142/https://pycon.se/#sponsorship
+  coc: https://web.archive.org/web/20250822015106/https://pycon.se/assets/docs/code_of_conduct.pdf
+  twitter: pyconse
   mastodon: https://fosstodon.org/@pyconsweden
+  youtube: https://www.youtube.com/c/PyConSweden
   sub: PY
   location:
   - title: PyCon Sweden 2025
@@ -1924,7 +2105,7 @@
 
 - conference: PyHEP
   year: 2025
-  link: https://indico.cern.ch/event/1566263/
+  link: https://web.archive.org/web/20251106130806/https://indico.cern.ch/event/1566263/
   cfp_link: https://indico.cern.ch/event/1566263/abstracts/
   cfp: '2025-10-13 23:59:00'
   timezone: Europe/Zurich
@@ -1933,7 +2114,7 @@
   - Online
   start: 2025-10-27
   end: 2025-10-30
-  coc: https://indico.cern.ch/event/1566263/page/40057-code-of-conduct
+  coc: https://web.archive.org/web/20251106130810/https://indico.cern.ch/event/1566263/page/40057-code-of-conduct
   sub: SCIPY
   note: Hybrid event
   location:
@@ -1943,7 +2124,7 @@
 
 - conference: PyCon Davao
   year: 2025
-  link: https://pycon-davao.durianpy.org/
+  link: https://web.archive.org/web/20251109192156/https://pycon-davao.durianpy.org/
   cfp: '2025-08-30 23:59:00'
   place: Davao City, Philippines
   start: 2025-10-25
@@ -1954,6 +2135,23 @@
   - title: PyCon Davao 2025
     latitude: 7.0648306
     longitude: 125.6080623
+
+- conference: Python Ho
+  year: 2025
+  link: https://2025.pythonho.com/
+  cfp: TBA
+  place: Ho, Ghana
+  start: 2025-10-24
+  end: 2025-10-25
+  sponsor: https://2025.pythonho.com/sponsors/
+  finaid: https://2025.pythonho.com/about/grants/
+  coc: https://2025.pythonho.com/about/coc/
+  twitter: PythonHo
+  sub: PY
+  location:
+  - title: Python Ho 2025
+    latitude: 6.6126598
+    longitude: 0.4688932
 
 - conference: PyTorch Conference
   year: 2025
@@ -1982,6 +2180,7 @@
   start: 2025-10-21
   end: 2025-10-27
   sponsor: https://www.canva.com/design/DAGe_yZ0SdI/myPIGUAEQAnrwKhJE_7Bag/view?utm_content=DAGe_yZ0SdI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7f3e8c2330
+  coc: https://web.archive.org/web/20250904235755/https://apyb.python.org.br/pythonbrasil/cdc/
   mastodon: https://pynews.com.br/@pythonbrasil
   sub: PY
   location:
@@ -2007,14 +2206,14 @@
 
 - conference: PyBay
   year: 2025
-  link: https://pybay.org/
-  cfp_link: https://pybay.org/speaking/
+  link: https://web.archive.org/web/20251014220010/https://pybay.org/
+  cfp_link: https://web.archive.org/web/20250910170626/https://pybay.org/speaking/
   cfp: '2025-07-31 23:59:00'
   timezone: America/Los_Angeles
   place: San Francisco, USA
   start: 2025-10-18
   end: 2025-10-18
-  sponsor: https://pybay.org/sponsors/sponsor-us/
+  sponsor: https://web.archive.org/web/20250806162030/https://pybay.org/sponsors/sponsor-us/
   twitter: py_bay
   mastodon: https://fosstodon.org/@pybay
   sub: PY
@@ -2062,7 +2261,7 @@
 
 - conference: PyCon Thailand
   year: 2025
-  link: https://th.pycon.org/
+  link: https://web.archive.org/web/20251020235603/https://th.pycon.org/
   cfp_link: https://sessionize.com/pycon-thailand-2025
   cfp: '2025-06-14 23:59:00'
   place: Bangkok, Thailand
@@ -2098,7 +2297,7 @@
 - conference: PyCon Netherlands
   alt_name: PyCon NL
   year: 2025
-  link: https://pycon-nl.org/
+  link: https://web.archive.org/web/20251014215228/https://pycon-nl.org/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSdv-shKzLId7WMwxmVNfSsWZjCd4eNuB7ExKvu_B3s4yONR-Q/viewform
   cfp: '2025-08-01 23:59:00'
   cfp_ext: '2025-08-17 23:59:00'
@@ -2114,15 +2313,15 @@
 
 - conference: Swiss Python Summit
   year: 2025
-  link: https://python-summit.ch/
-  cfp_link: https://talks.python-summit.ch/sps25/cfp
+  link: https://web.archive.org/web/20251014213704/https://python-summit.ch/
+  cfp_link: https://web.archive.org/web/20251011091454/https://talks.python-summit.ch/sps25/cfp
   cfp: '2025-05-31 23:59:00'
   cfp_ext: '2025-06-15 23:59:00'
   timezone: Europe/Zurich
   place: Rapperswil, Switzerland
   start: 2025-10-16
   end: 2025-10-17
-  sponsor: https://www.python-summit.ch/sponsoring/
+  sponsor: https://web.archive.org/web/20241212041519/https://www.python-summit.ch/sponsoring/
   twitter: pythonsummit
   sub: PY,DATA
   note: 'Day 1: General Language Topics; Day 2: Data Science Topics'
@@ -2133,7 +2332,7 @@
 
 - conference: EARL
   year: 2025
-  link: https://earl-conference.com/
+  link: https://web.archive.org/web/20251013205823/https://earl-conference.com/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSdF0OHmG6UH4OcQLPkLTGyR7aOCxoYkiw1kzlewh1pxKHmIgA/closedform
   cfp: '2025-02-28 23:59:00'
   timezone: Europe/London
@@ -2196,7 +2395,7 @@
   start: 2025-10-08
   end: 2025-10-10
   sponsor: https://wagtail.org/wagtail-space-2025/sponsors/
-  coc: https://wagtail.org/code-of-conduct/
+  coc: https://web.archive.org/web/20251013022627/https://wagtail.org/code-of-conduct/
   mastodon: https://fosstodon.org/@wagtail
   bluesky: https://bsky.app/profile/wagtail.org
   youtube: https://www.youtube.com/@wagtailcms
@@ -2204,13 +2403,13 @@
 
 - conference: PyCon Africa
   year: 2025
-  link: https://za.pycon.org/
+  link: https://web.archive.org/web/20251013204543/https://za.pycon.org/
   cfp: '2025-06-27 23:59:00'
   timezone: Africa/Johannesburg
   place: Johannesburg, South Africa
   start: 2025-10-08
   end: 2025-10-12
-  sponsor: https://za.pycon.org/sponsors/packages/
+  sponsor: https://web.archive.org/web/20250907165044/https://za.pycon.org/sponsors/packages/
   mastodon: https://mastodon.social/@pyconafrica
   sub: PY
   location:
@@ -2235,7 +2434,7 @@
 - conference: PyCon Estonia
   alt_name: PyCon EE
   year: 2025
-  link: https://pycon.ee/
+  link: https://web.archive.org/web/20251010155852/https://pycon.ee/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLScn-H2turgLHVbbm6g3t6MeOBmStlgQwEay8J1qfypfERKw0A/viewform
   cfp: '2025-01-15 23:59:00'
   timezone: Europe/Tallinn
@@ -2279,6 +2478,9 @@
   start: 2025-09-27
   end: 2025-09-27
   sponsor: https://2025.pybeach.org/prospectus.html
+  coc: https://2025.pybeach.org/conduct
+  mastodon: https://fosstodon.org/@pybeach
+  bluesky: https://bsky.app/profile/pybeach.bsky.social
   sub: PY
   location:
   - title: PyBeach 2025
@@ -2295,6 +2497,10 @@
   place: Hiroshima, Japan
   start: 2025-09-26
   end: 2025-09-27
+  sponsor: https://2025.pycon.jp/ja/sponsors
+  coc: https://2025.pycon.jp/ja/coc
+  twitter: pyconjapan
+  youtube: https://www.youtube.com/user/PyConJP
   sub: PY
   location:
   - title: PyCon Japan 2025
@@ -2303,7 +2509,7 @@
 
 - conference: PyCon Kenya
   year: 2025
-  link: https://www.pycon.ke/
+  link: https://web.archive.org/web/20251011225435/https://www.pycon.ke/
   cfp_link: https://sessionize.com/pycon-kenya-2025/
   cfp: '2025-06-22 23:59:59'
   cfp_ext: '2025-07-18 23:59:00'
@@ -2311,7 +2517,7 @@
   place: Nairobi, Kenya
   start: 2025-09-26
   end: 2025-09-27
-  sponsor: https://www.pycon.ke/sponsors
+  sponsor: https://web.archive.org/web/20251011224436/https://www.pycon.ke/sponsors
   twitter: pythonairobi
   sub: PY
   location:
@@ -2775,7 +2981,7 @@
 
 - conference: PyHEP.dev
   year: 2025
-  link: https://indico.cern.ch/event/1515852/
+  link: https://web.archive.org/web/20250708200116/https://indico.cern.ch/event/1515852/
   cfp_link: https://indico.cern.ch/event/1515852/abstracts/
   cfp: '2025-07-04 23:59:00'
   cfp_ext: '2025-07-09 04:59:00'
@@ -2945,7 +3151,8 @@
 - conference: PyDay Santiago
   alt_name: PyDay Chile Santiago
   year: 2025
-  link: https://sessionize.com/pyday-santiago-2025/
+  link: https://pyday.cl/2025/santiago/
+  cfp_link: https://sessionize.com/pyday-santiago-2025/
   cfp: '2025-05-25 23:59:00'
   timezone: America/Santiago
   place: Santiago, Chile
@@ -2999,7 +3206,7 @@
   place: Belo Horizonte, Brazil
   start: 2025-05-30
   end: 2025-06-02
-  coc: https://github.com/pythonsudeste/codigo-de-conduta
+  coc: https://web.archive.org/web/20221229220323/https://github.com/pythonsudeste/codigo-de-conduta
   sub: PY
   location:
   - title: Python Sudeste 2025
@@ -3394,6 +3601,20 @@
     latitude: 49.0068705
     longitude: 8.4034195
 
+- conference: PyCon mini Shizuoka
+  year: 2025
+  link: https://shizuoka.pycon.jp/2024-continue
+  cfp: TBA
+  place: Shizuoka, Japan
+  start: 2025-02-08
+  end: 2025-02-08
+  twitter: PyconShizu
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2025
+    latitude: 34.9751974
+    longitude: 138.3831697
+
 - conference: PyCascades
   year: 2025
   link: https://2025.pycascades.com/
@@ -3524,7 +3745,7 @@
 
 - conference: PyCon Chile
   year: 2024
-  link: https://pycon.cl/
+  link: https://web.archive.org/web/20241207023830/https://pycon.cl/
   cfp_link: https://sessionize.com/pycon-2024/
   cfp: '2024-09-06 23:59:00'
   timezone: America/Santiago
@@ -3831,7 +4052,7 @@
 
 - conference: Swiss Python Summit
   year: 2024
-  link: https://python-summit.ch/
+  link: https://web.archive.org/web/20241012162815/https://python-summit.ch/
   cfp_link: https://web.archive.org/web/20240415190539/https://www.python-summit.ch/cfp/
   cfp: '2024-06-30 23:59:00'
   timezone: Europe/Zurich
@@ -3932,7 +4153,7 @@
 - conference: PyCon Netherlands
   alt_name: PyCon NL
   year: 2024
-  link: https://pycon-nl.org/
+  link: https://web.archive.org/web/20241013191104/https://pycon-nl.org/
   cfp_link: https://web.archive.org/web/20240906183655/https://docs.google.com/forms/d/e/1FAIpQLSe6ZmARu1Vfj-th4nIHYiIqzzwLio3wY7e8nM3GQ-52d2kDrQ/closedform
   cfp: '2024-07-31 23:59:00'
   place: Utrecht, Netherlands
@@ -4001,7 +4222,7 @@
 - conference: PyCon South Africa
   alt_name: PyCon ZA
   year: 2024
-  link: https://za.pycon.org/
+  link: https://web.archive.org/web/20241016072238/https://za.pycon.org/
   cfp_link: https://web.archive.org/web/20240926154037/https://za.pycon.org/talks/how-to-submit-a-talk/
   cfp: '2024-08-18 23:59:00'
   tutorial_deadline: '2024-08-18 23:59:00'
@@ -4139,7 +4360,9 @@
   place: Durham, USA
   start: 2024-09-22
   end: 2024-09-27
+  sponsor: https://2024.djangocon.us/sponsors/
   finaid: https://2024.djangocon.us/opportunity-grants/
+  coc: https://2024.djangocon.us/conduct/
   twitter: DjangoCon
   mastodon: https://fosstodon.org/@djangocon
   sub: WEB
@@ -4150,13 +4373,13 @@
 
 - conference: PyBay
   year: 2024
-  link: https://pybay.org/
-  cfp_link: https://pybay.org/speaking/
+  link: https://web.archive.org/web/20240929131113/https://pybay.org/
+  cfp_link: https://web.archive.org/web/20240923213507/https://pybay.org/speaking/
   cfp: '2024-07-31 23:59:00'
   place: San Franciso, USA
   start: 2024-09-21
   end: 2024-09-21
-  sponsor: https://pybay.org/sponsors/sponsor-us/
+  sponsor: https://web.archive.org/web/20240920181946/https://pybay.org/sponsors/sponsor-us/
   mastodon: https://fosstodon.org/@pybay
   sub: PY
   location:
@@ -4295,7 +4518,7 @@
 - conference: PyCon Estonia
   alt_name: PyCon EE
   year: 2024
-  link: https://pycon.ee/
+  link: https://web.archive.org/web/20240919062450/https://pycon.ee/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSe-OUSgBSYweCMPCAv-1pYXscGK9T7npoP77Dk17LtvQsynwQ/closedform
   cfp: '2024-04-15 23:59:00'
   timezone: Europe/Tallinn
@@ -4311,7 +4534,7 @@
 
 - conference: EARL
   year: 2024
-  link: https://earl-conference.com/
+  link: https://web.archive.org/web/20240917144948/https://earl-conference.com/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSf7QY-VFFWB5FtKl3dENcNSDnzhvqS2GL43bv6GjKCyYIrHKw/viewform
   cfp: '2024-03-31 23:59:00'
   timezone: Europe/Zurich
@@ -4323,6 +4546,19 @@
   - title: EARL 2024
     latitude: 50.8214626
     longitude: -0.1400561
+
+- conference: PyCon mini Shizuoka
+  year: 2024
+  link: https://shizuoka.pycon.jp/2024
+  cfp: Cancelled
+  place: Shizuoka, Japan
+  start: 2024-08-31
+  end: 2024-08-31
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2024
+    latitude: 34.9751974
+    longitude: 138.3831697
 
 - conference: PyCon Poland
   alt_name: PyCon PL
@@ -4383,14 +4619,14 @@
 
 - conference: PyHEP.dev
   year: 2024
-  link: https://indico.cern.ch/event/1375573/
-  cfp_link: https://indico.cern.ch/event/1375573/abstracts/
+  link: https://web.archive.org/web/20240903110330/https://indico.cern.ch/event/1375573/
+  cfp_link: https://web.archive.org/web/20240529154707/https://indico.cern.ch/event/1375573/abstracts/
   cfp: '2024-06-25 05:59:00'
   timezone: Europe/Brussels
   place: Aachen, Germany
   start: 2024-08-26
   end: 2024-08-30
-  coc: https://indico.cern.ch/event/1375573/page/32447-code-of-conduct
+  coc: https://web.archive.org/web/20240529123557/https://indico.cern.ch/event/1375573/page/32447-code-of-conduct
   sub: SCIPY
   location:
   - title: PyHEP.dev 2024
@@ -4565,7 +4801,7 @@
 
 - conference: PyHEP
   year: 2024
-  link: https://indico.cern.ch/event/1384010/
+  link: https://web.archive.org/web/20240708051555/https://indico.cern.ch/event/1384010/
   cfp_link: https://indico.cern.ch/event/1384010/abstracts/
   cfp: '2024-06-05 21:29:00'
   place: Online
@@ -4777,6 +5013,7 @@
 - conference: PyCon KyuShu
   year: 2024
   link: https://web.archive.org/web/20240509142117/https://kyushu.pycon.jp/2024/
+  cfp_link: https://docs.google.com/forms/d/e/1FAIpQLScsOwiPFlNvqWgmNQHCv0-anEOsURnSHJZCk2e_gGqElsduNQ/viewform
   cfp: '2024-03-31 23:59:00'
   place: Kagoshima, Japan
   start: 2024-05-25
@@ -4993,7 +5230,7 @@
   link: https://pycamp.es/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSfLVbA5F-d6xzdLz08eD8_pUcngUommwqfgAMsEz1MWv-rnQw/viewform
   cfp: '2024-03-27 23:59:00'
-  place: Lleida, Spain
+  place: Guixers, Spain
   start: 2024-03-29
   end: 2024-04-01
   sub: CAMP
@@ -5188,7 +5425,7 @@
 
 - conference: PyCon Thailand
   year: 2023
-  link: https://th.pycon.org/
+  link: https://web.archive.org/web/20231215123341/https://th.pycon.org/
   cfp_link: https://web.archive.org/web/20231004203033/https://papercall.io/pyconth2023
   cfp: '2023-08-16 23:59:00'
   workshop_deadline: '2023-08-16 23:59:00'
@@ -5261,7 +5498,7 @@
 
 - conference: PyCon Chile
   year: 2023
-  link: https://pycon.cl/
+  link: https://web.archive.org/web/20231207101723/https://pycon.cl/
   cfp: '2023-09-15 23:59:59'
   timezone: America/Santiago
   place: Valparaiso, Chile
@@ -5360,14 +5597,14 @@
 - conference: PyCon Sweden
   alt_name: PyCon SE
   year: 2023
-  link: https://pycon.se/
+  link: https://web.archive.org/web/20231001041928/https://pycon.se/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSebISd6uvGN6QB9MMdfib6UpHyleNcvXOvyZf9Jfkt0YrTtuA/closedform
   cfp: '2023-09-01 23:59:00'
   timezone: Europe/Stockholm
   place: Stockholm, Sweden
   start: 2023-11-09
   end: 2023-11-10
-  sponsor: https://pycon.se/#sponsorship
+  sponsor: https://web.archive.org/web/20231001041928/https://pycon.se/#sponsorship
   twitter: pyconse
   mastodon: https://fosstodon.org/@pyconsweden
   sub: PY
@@ -5542,7 +5779,7 @@
 
 - conference: PyHEP
   year: 2023
-  link: https://indico.cern.ch/event/1252095/
+  link: https://web.archive.org/web/20230904153030/https://indico.cern.ch/event/1252095/
   cfp_link: https://indico.cern.ch/event/1252095/abstracts/
   cfp: '2023-09-06 23:59:00'
   timezone: Europe/Zurich
@@ -5607,7 +5844,7 @@
 - conference: PyCon South Africa
   alt_name: PyCon ZA
   year: 2023
-  link: https://za.pycon.org/
+  link: https://web.archive.org/web/20230924023315/https://za.pycon.org/
   cfp_link: https://web.archive.org/web/20231004163314/https://za.pycon.org/talks/how-to-submit-a-talk/
   cfp: '2023-08-18 23:59:00'
   tutorial_deadline: '2023-08-18 23:59:00'
@@ -5690,7 +5927,7 @@
 
 - conference: Swiss Python Summit
   year: 2023
-  link: https://python-summit.ch/
+  link: https://web.archive.org/web/20230925040219/https://python-summit.ch/
   cfp_link: https://web.archive.org/web/20230602211338/https://www.python-summit.ch/cfp/
   cfp: '2023-07-01 23:59:00'
   timezone: Europe/Zurich
@@ -5806,7 +6043,7 @@
 - conference: PyCon Estonia
   alt_name: PyCon EE
   year: 2023
-  link: https://pycon.ee/
+  link: https://web.archive.org/web/20230406000828/https://pycon.ee/
   cfp_link: https://pyconestonia.typeform.com/to/hBOEtTQ3
   cfp: '2023-05-09 23:59:59'
   tutorial_deadline: '2023-05-09 23:59:00'
@@ -6648,13 +6885,13 @@
 - conference: PyCon Sweden
   alt_name: PyCon SE
   year: 2022
-  link: http://pycon.se/
+  link: https://web.archive.org/web/20221018220405/http://pycon.se/
   cfp: '2022-09-11 23:59:59'
   timezone: Europe/Stockholm
   place: Stockholm, Sweden
   start: 2022-11-03
   end: 2022-11-04
-  sponsor: https://pycon.se/#sponsorship
+  sponsor: https://web.archive.org/web/20221018220405/https://pycon.se/#sponsorship
   sub: PY
   location:
   - title: PyCon Sweden 2022
@@ -6793,7 +7030,7 @@
 - conference: PyCon South Africa
   alt_name: PyCon ZA
   year: 2022
-  link: https://za.pycon.org/
+  link: https://web.archive.org/web/20221004100159/https://za.pycon.org/
   cfp: '2022-08-19 23:59:00'
   place: Durban, South Africa
   start: 2022-10-13
@@ -7291,9 +7528,9 @@
   year: 2022
   link: https://pycamp.es/
   cfp: '2022-03-15 23:59:00'
-  place: Girona, Spain
+  place: Vilablareix, Spain
   start: 2022-04-15
-  end: 2022-04-19
+  end: 2022-04-18
   sub: CAMP
   location:
   - title: PyCamp España 2022
@@ -7554,6 +7791,21 @@
   end: 2021-11-25
   sub: PY
   note: No formal CfP, but you can submit a talk proposal via the website
+
+- conference: PyCon mini Shizuoka
+  year: 2021
+  link: https://shizuoka.pycon.jp/2021
+  cfp: TBA
+  place: Fujieda, Japan
+  extra_places:
+  - Online
+  start: 2021-11-20
+  end: 2021-11-20
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2021
+    latitude: 34.8674167
+    longitude: 138.2577222
 
 - conference: PyCamp Argentina
   year: 2021
@@ -8846,6 +9098,16 @@
   - title: PyTennessee 2020
     latitude: 36.1622767
     longitude: -86.7742984
+
+- conference: PyCon mini Shizuoka
+  year: 2020
+  link: https://shizuoka.pycon.jp/2020
+  cfp: '2019-11-24 23:59:00'
+  cfp_ext: '2019-12-08 23:59:00'
+  place: Online
+  start: 2020-02-29
+  end: 2020-02-29
+  sub: PY
 
 - conference: PyBeach
   year: 2020
