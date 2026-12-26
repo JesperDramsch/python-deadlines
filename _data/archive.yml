@@ -1,5 +1,147 @@
 ---
 
+- conference: Xtreme Python
+  alt_name: XtremePython
+  year: 2026
+  link: https://xtremepython.dev/2026/
+  cfp_link: https://forms.gle/YeeyufwaDYPRMVzv5
+  cfp: '2026-07-10 23:59:00'
+  place: Online
+  start: 2026-11-17
+  end: 2026-11-17
+  sponsor: https://xtremepython.dev/2026/sponsors/
+  coc: http://www.zindell.com/documents/codeofconduct.pdf
+  twitter: xtremepython
+  youtube: https://www.youtube.com/@xtremepython
+  sub: PY
+
+- conference: PyDay Hurlingham
+  year: 2026
+  link: https://eventos.python.org.ar/events/pyday-hurlingham-2026/
+  cfp_link: https://eventos.python.org.ar/events/pyday-hurlingham-2026/activity/proposal/
+  cfp: '2026-10-18 23:59:00'
+  place: Hurlingham, Argentina
+  start: 2026-11-14
+  end: 2026-11-14
+  twitter: pydayhurlingham
+  mastodon: https://rebel.ar/@PydayHurlingham
+  sub: DAY
+  location:
+  - title: PyDay Hurlingham 2026
+    latitude: -34.5933423
+    longitude: -58.6378405
+
+- conference: PyCon Chile
+  year: 2026
+  link: https://pycon.cl/
+  cfp_link: https://sessionize.com/pycon-chile-2026/
+  cfp: '2026-10-02 23:59:00'
+  timezone: America/Santiago
+  place: Santiago, Chile
+  extra_places:
+  - Online
+  start: 2026-11-14
+  end: 2026-11-15
+  sponsor: https://pycon.cl/#sponsors
+  sub: PY
+  note: In person on 14 Nov, online on 15 Nov
+  location:
+  - title: PyCon Chile 2026
+    latitude: -33.4377756
+    longitude: -70.6504502
+
+- conference: Python Pizza Istanbul
+  alt_name: Istanbul Python Pizza
+  year: 2026
+  link: https://istanbul.python.pizza/
+  cfp_link: https://istanbul.python.pizza/cfp/
+  cfp: '2026-08-25 23:59:00'
+  cfp_ext: '2026-09-07 23:59:00'
+  place: Istanbul, Turkey
+  start: 2026-11-14
+  end: 2026-11-14
+  sponsor: https://istanbul.python.pizza/sponsors/
+  coc: https://istanbul.python.pizza/#coc
+  twitter: pythonpizzaist
+  sub: PY
+  location:
+  - title: Python Pizza Istanbul 2026
+    latitude: 41.1088
+    longitude: 29.0176
+
+- conference: PyCon Hong Kong
+  year: 2026
+  link: https://www.pycon.hk/
+  cfp_link: https://cfp.pycon.hk/pyconhk2026/cfp
+  cfp: '2026-06-20 23:59:59'
+  timezone: Asia/Hong_Kong
+  place: Hong Kong, China
+  start: 2026-11-14
+  end: 2026-11-15
+  sponsor: https://pycon.hk/2026/en/sponsorships/opportunities/
+  coc: https://pycon.hk/2026/en/code-of-conduct/
+  twitter: pyconhk
+  youtube: https://www.youtube.com/c/pyconhk
+  sub: PY
+  note: Conference dates are tentative pending official confirmation.
+  location:
+  - title: PyCon Hong Kong 2026
+    latitude: 22.2793278
+    longitude: 114.1628131
+
+- conference: PyDay La Plata
+  year: 2026
+  link: https://eventos.python.org.ar/events/pyday-laplata-2026/
+  cfp_link: https://eventos.python.org.ar/events/pyday-laplata-2026/activity/proposal/
+  cfp: '2026-10-18 23:59:00'
+  place: La Plata, Argentina
+  start: 2026-11-07
+  end: 2026-11-07
+  sub: DAY
+  location:
+  - title: PyDay La Plata 2026
+    latitude: -34.9206797
+    longitude: -57.9537638
+
+- conference: PyCon Spain
+  year: 2026
+  link: https://2026.es.pycon.org/en/
+  cfp_link: https://pretalx.com/pycones-2026/
+  cfp: '2026-05-17 23:59:00'
+  timezone: Europe/Madrid
+  place: Barcelona, Spain
+  start: 2026-11-06
+  end: 2026-11-08
+  sponsor: https://2026.es.pycon.org/en/sponsors/#about
+  finaid: https://2026.es.pycon.org/en/becas
+  coc: https://2026.es.pycon.org/en/code-of-conduct/
+  twitter: PyConES
+  bluesky: https://bsky.app/profile/es.pycon.org
+  sub: PY
+  location:
+  - title: PyCon Spain 2026
+    latitude: 41.3866666
+    longitude: 2.1636166
+
+- conference: PyCon France
+  year: 2026
+  link: https://www.pycon.fr/2026/en/
+  cfp_link: https://cfp.pycon.fr/pyconfr-2026/cfp
+  cfp: '2026-07-31 23:59:00'
+  timezone: Europe/Paris
+  place: Biarritz, France
+  start: 2026-10-29
+  end: 2026-11-01
+  sponsor: https://www.pycon.fr/2026/en/support.html
+  finaid: https://www.pycon.fr/2026/en/financial.html
+  coc: https://www.pycon.fr/2026/en/conduct.html
+  mastodon: https://mamot.fr/@AFPy
+  sub: PY
+  location:
+  - title: PyCon France 2026
+    latitude: 43.4711437
+    longitude: -1.5527266
+
 - conference: FastAPI Conference
   year: 2026
   link: https://fastapiconf.com/
