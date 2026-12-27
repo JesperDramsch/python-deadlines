@@ -5780,7 +5780,7 @@
 - conference: PyHEP
   year: 2023
   link: https://web.archive.org/web/20230904153030/https://indico.cern.ch/event/1252095/
-  cfp_link: https://indico.cern.ch/event/1252095/abstracts/
+  cfp_link: https://web.archive.org/web/20230929015059/https://indico.cern.ch/event/1252095/abstracts/
   cfp: '2023-09-06 23:59:00'
   timezone: Europe/Zurich
   place: Online
@@ -6237,7 +6237,7 @@
 
 - conference: PyHEP.dev
   year: 2023
-  link: https://indico.cern.ch/event/1234156/
+  link: https://web.archive.org/web/20230526201716/https://indico.cern.ch/event/1234156/
   cfp_link: https://indico.cern.ch/event/1234156/abstracts/
   cfp: '2023-07-23 00:59:00'
   timezone: America/New_York
@@ -7188,7 +7188,7 @@
 
 - conference: PyHEP
   year: 2022
-  link: https://indico.cern.ch/event/1150631/
+  link: https://web.archive.org/web/20220930221412/https://indico.cern.ch/event/1150631/
   cfp: '2022-08-17 23:59:00'
   place: Online
   start: 2022-09-12
@@ -8132,7 +8132,7 @@
 
 - conference: PyHEP
   year: 2021
-  link: https://indico.cern.ch/event/1019958/
+  link: https://web.archive.org/web/20210531231623/https://indico.cern.ch/event/1019958/
   cfp: '2021-06-09 23:59:00'
   place: Online
   start: 2021-07-05
@@ -8869,7 +8869,7 @@
 
 - conference: PyHEP
   year: 2020
-  link: https://indico.cern.ch/event/882824/
+  link: https://web.archive.org/web/20200720180241/https://indico.cern.ch/event/882824/
   cfp: '2020-06-22 16:59:00'
   place: Online
   start: 2020-07-13
