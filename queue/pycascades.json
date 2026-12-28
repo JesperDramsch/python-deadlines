@@ -8,25 +8,9 @@
     "c256c05afc7ab8ed667523cd16e93cedb0c6f804",
     "d5696f967bfbfd277f67d397d872d2e96dbae7ed",
     "e7882bc1e7bed06e74385a3e327830e9487b6dbe",
-    "f422189a7861b190cfaa096bef179af3d1a64bb0"
+    "f422189a7861b190cfaa096bef179af3d1a64bb0",
+    "5db6a9f59016505a18c7c7c2b98021adb7cfb010"
   ],
-  "items": [
-    {
-      "id": "5db6a9f59016505a18c7c7c2b98021adb7cfb010",
-      "kind": "redirect",
-      "payload": {
-        "conference": "PyCascades",
-        "field": "cfp_link",
-        "final_url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Dp3AIkpkad6E&q=EgQDKp2GGLvDw9kGIjCU2fAJWEkaTSNtLpertoIWzxbKBzRSVhIfCMEPjFqUXGUg420AGOjBZmCGgorMTgkyAnJSWgFDYOC04ciFjbDlXQ",
-        "status": 429,
-        "year": 2021
-      },
-      "received": "2026-12-27T10:01:20Z",
-      "source": "link-check",
-      "title": "PyCascades",
-      "url": "https://www.youtube.com/watch?v=p3AIkpkad6E",
-      "year": 2021
-    }
-  ],
+  "items": [],
   "series": "PyCascades"
 }
