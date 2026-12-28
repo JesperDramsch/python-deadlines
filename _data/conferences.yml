@@ -763,6 +763,23 @@
     latitude: 50.294113
     longitude: 18.6657306
 
+- conference: PyCon Latin America
+  alt_name: PyCon LatAm
+  year: 2027
+  link: https://www.pylatam.org/
+  cfp: TBA
+  place: Punta Cana, Dominican Republic
+  start: 2027-08-26
+  end: 2027-08-29
+  sponsor: https://www.pylatam.org/patrocinio/?lang=es
+  coc: https://www.pylatam.org/conducta/?lang=es
+  twitter: PyLatam
+  sub: PY
+  location:
+  - title: PyCon Latin America 2027
+    latitude: 18.556551
+    longitude: -68.3691611
+
 - conference: EuroSciPy
   year: 2027
   link: https://euroscipy.org/
