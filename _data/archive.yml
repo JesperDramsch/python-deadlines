@@ -1,5 +1,47 @@
 ---
 
+- conference: PyCon Ireland
+  alt_name: PyCon IE
+  year: 2026
+  link: https://2026.pycon.ie/
+  cfp_link: https://sessionize.com/pycon-ireland-2026/
+  cfp: '2026-07-31 23:59:00'
+  cfp_ext: '2026-08-30 23:59:00'
+  timezone: Europe/Dublin
+  place: Dublin, Ireland
+  start: 2026-11-21
+  end: 2026-11-21
+  coc: https://2026.pycon.ie/code-of-conduct/
+  twitter: pythonireland
+  mastodon: https://mastodon.ie/@Python_Ireland
+  bluesky: https://bsky.app/profile/python-ireland.bsky.social
+  youtube: https://www.youtube.com/@PythonIreland
+  sub: PY
+  location:
+  - title: PyCon Ireland 2026
+    latitude: 53.3498006
+    longitude: -6.2602964
+
+- conference: PyCon Wroclaw
+  year: 2026
+  link: https://www.pyconwroclaw.com/
+  cfp_link: https://cfp.pyconwroclaw.com/pycon-wroclaw-2026/cfp
+  cfp: '2026-09-30 23:59:00'
+  cfp_ext: '2026-10-15 23:59:00'
+  timezone: Europe/Warsaw
+  place: Wroclaw, Poland
+  start: 2026-11-20
+  end: 2026-11-21
+  sponsor: https://www.pyconwroclaw.com/#sponsors
+  finaid: https://forms.gle/jQVrF3sXSQKBCHcM7
+  twitter: pyconwroclaw
+  youtube: https://www.youtube.com/embed/NL9296S0mkM
+  sub: PY
+  location:
+  - title: PyCon Wroclaw 2026
+    latitude: 51.1089776
+    longitude: 17.0326689
+
 - conference: PyCon Sweden
   alt_name: PyCon SE
   year: 2026
