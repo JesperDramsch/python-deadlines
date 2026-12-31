@@ -221,7 +221,9 @@
   year: 2027
   link: https://shizuoka.pycon.jp/2027
   cfp_link: https://shizuoka.pycon.jp/2027/applications/program
-  cfp: '2026-12-27 23:59:00'
+  cfp: '2026-12-28 20:59:00'
+  cfp_ext: '2027-01-03 23:59:00'
+  timezone: Asia/Tokyo
   place: Shizuoka, Japan
   start: 2027-02-27
   end: 2027-02-27
