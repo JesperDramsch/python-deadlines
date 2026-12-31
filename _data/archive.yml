@@ -207,6 +207,7 @@
     longitude: 2.1636166
 
 - conference: PyCon France
+  alt_name: PyCon FR
   year: 2026
   link: https://www.pycon.fr/2026/en/
   cfp_link: https://cfp.pycon.fr/pyconfr-2026/cfp
@@ -2179,6 +2180,8 @@
   start: 2025-10-30
   end: 2025-11-02
   sponsor: https://www.pycon.fr/2025/en/sponsors.html
+  finaid: https://www.pycon.fr/2025/en/financial.html
+  coc: https://www.pycon.fr/2025/en/conduct.html
   mastodon: https://mamot.fr/@AFPy
   sub: PY
   location:
