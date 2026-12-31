@@ -110,6 +110,9 @@
   start: 2026-11-14
   end: 2026-11-15
   sponsor: https://pycon.cl/#sponsors
+  coc: https://pythonchile.cl/pages/codigo-de-conducta.html
+  twitter: pythonchiledev
+  youtube: https://www.youtube.com/@PythonChile
   sub: PY
   note: In person on 14 Nov, online on 15 Nov
   location:
