@@ -1,5 +1,7 @@
 {
-  "handled": [],
+  "handled": [
+    "0e65d8d487b219e3521cf57ebba151a34e7c9b41"
+  ],
   "items": [
     {
       "id": "4d26fd9b79151f2d641a3784144f17a23aef2bf5",
@@ -11,21 +13,6 @@
         "watch_uuid": "1b408f1e-73fe-4789-baf9-cbaff82e3c2c"
       },
       "received": "2026-10-22T01:35:42Z",
-      "source": "changedetection",
-      "title": "[Conference] PyCon APAC",
-      "url": "https://pycon.asia/",
-      "year": null
-    },
-    {
-      "id": "0e65d8d487b219e3521cf57ebba151a34e7c9b41",
-      "kind": "signal",
-      "next_check": "2026-12-29",
-      "payload": {
-        "diff": "12 events listed National, local, and regional events 13 events listed National, local, and regional events",
-        "trigger": "website_change",
-        "watch_uuid": "1b408f1e-73fe-4789-baf9-cbaff82e3c2c"
-      },
-      "received": "2026-12-01T17:07:57Z",
       "source": "changedetection",
       "title": "[Conference] PyCon APAC",
       "url": "https://pycon.asia/",
