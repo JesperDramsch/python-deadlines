@@ -15,6 +15,21 @@
     "85eacb59e1babd40d14595ece6592a12f576516c",
     "171f374bdf7b4e9a735079536fa1147f709c29ce"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "15b54117fdfc1f67082587462366aca51207537e",
+      "kind": "signal",
+      "payload": {
+        "diff": "* Call for Proposals Extended to 4 January ORGANIZERS · Dec 21, 2026 The Call for Proposals is open. Take the stage in Heidelberg. Built something that works, broke something instructive, or learned a lesson the hard way? Share it with the Python and AI community at PyCon DE 2027. Talks of 30 or 45 minutes and 90-minute tutorials, first-time speakers especially welcome. Submit by 20 December 2026. Call for Proposals extended to 4 January. Take the stage in Heidelberg. Built something that works, broke something instructive, or learned a lesson the hard way? Share it with the Python and AI community at PyCon DE 2027. Talks of 30 or 45 minutes and 90-minute tutorials, first-time speakers especially welcome. Submit by 4 January 2027. 4 Nov – 20 Dec 2026 Call for Proposals 4 Nov 2026 – 4 Jan 2027 Call for Proposals (extended)",
+        "trigger": "website_change",
+        "watch_uuid": "e52061e0-49cc-419e-8355-b9c7d430abc6"
+      },
+      "received": "2027-01-01T17:30:35Z",
+      "source": "changedetection",
+      "title": "PyCon Germany & PyData Conference 2026 - Main",
+      "url": "https://2027.pycon.de/",
+      "year": 2026
+    }
+  ],
   "series": "PyCon Germany & PyData Conference"
 }
