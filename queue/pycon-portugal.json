@@ -7,6 +7,21 @@
     "1e950542a15a8dcd1ba99787ee86980f251b2d75",
     "0a1b9a0e80977d6b4cc472486495d6963e8228bd"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "907e817ae7647d8a3b7bc6b42fe22904fa2dcf8c",
+      "kind": "signal",
+      "payload": {
+        "diff": "December 2026 1st · Grant applications open ✓ (done) 31st · Call for Participation deadline December 2026 1st · Grant applications open ✓ (done) 31st · Call for Participation deadline ✓ (done) Submit → CFP closed",
+        "trigger": "website_change",
+        "watch_uuid": "f3795938-9f0d-4696-ad30-939da55f4425"
+      },
+      "received": "2027-01-01T17:31:03Z",
+      "source": "changedetection",
+      "title": "[Conference] PyCon Portugal",
+      "url": "https://pycon.pt",
+      "year": null
+    }
+  ],
   "series": "PyCon Portugal"
 }
