@@ -3,6 +3,21 @@
     "d1ee48bb0d9878e0ba39550ad13119e9baaa87bb",
     "2f3feb2d77a86c94558e6a8789153c9e4f937f3d"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "40ba9c4d144c9afa1222d12ce043adf139bc9d84",
+      "kind": "signal",
+      "payload": {
+        "diff": "No events are scheduled yet. * How Python Community Expands My Perspective and Shapes My Developer Journey Online in the PyLadies Seoul Discord channel",
+        "trigger": "website_change",
+        "watch_uuid": "96c99904-caa3-4b41-8bc2-fd570641a43d"
+      },
+      "received": "2027-01-01T17:31:05Z",
+      "source": "changedetection",
+      "title": "PyLadies Asia Conference 2026 - Main",
+      "url": "https://pyladies.kr/en/",
+      "year": 2026
+    }
+  ],
   "series": "PyLadies Asia Conference"
 }
