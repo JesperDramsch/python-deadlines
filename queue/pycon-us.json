@@ -7,6 +7,21 @@
     "40d62a535050665a87e76ba51182623d1aed4391",
     "3adc5f48744bfccdbfab8cd37d7eff89e04207a4"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "c8cb8932d2f698ab591bfa9e3e10f762d59bce6d",
+      "kind": "signal",
+      "payload": {
+        "diff": "Call for Proposals - Now Open! Call for Proposals - Now Open! PyCon US 2027 is now accepting proposals for Talks, Charlas, Tutorials and Posters until December 19, 2026. PyCon US 2027 has policies regarding proposal submissions, so please be sure to read the Proposal Guidelines before you submit. There is a limit of 3 proposals per person. Proposal Guidelines Early Bird Tickets - Available Now! Registration & Hotels - Now Open! Early bird tickets and the PyCon US hotel block are now open! Early bird tickets are now available for the first 500 tickets sold or until February 15, 2027 (whichever comes first). More information can be found on the Registration Information and Hotels pages. Tickets",
+        "trigger": "website_change",
+        "watch_uuid": "8f84a34d-cae3-4b31-80db-0dd82f03683e"
+      },
+      "received": "2027-01-01T17:30:46Z",
+      "source": "changedetection",
+      "title": "[Conference] PyCon US",
+      "url": "https://us.pycon.org/2027/",
+      "year": null
+    }
+  ],
   "series": "PyCon US"
 }
