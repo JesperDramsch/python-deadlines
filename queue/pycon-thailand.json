@@ -3,6 +3,21 @@
     "3ce98b5dd6c0bcf4979bd8eb364984fa2098ee07",
     "c86a354900406fd580020b77bc984d44d0a12125"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "1201263ddac809e56167f572781c1f96062bde9c",
+      "kind": "signal",
+      "payload": {
+        "diff": "in 7 months in 6 months open, 57 days left open, 14 days left Call opens at 12:00 AM Call opens at 12:00 am Call closes at 11:59 PM Call closes at 11:59 pm",
+        "trigger": "website_change",
+        "watch_uuid": "2759ab6a-39eb-45c7-a9d1-715a4feb23f2"
+      },
+      "received": "2027-01-01T17:30:31Z",
+      "source": "changedetection",
+      "title": "PyCon Thailand 2027 - CFP",
+      "url": "https://sessionize.com/pycon-thailand-2027",
+      "year": 2027
+    }
+  ],
   "series": "PyCon Thailand"
 }
