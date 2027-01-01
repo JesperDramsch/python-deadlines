@@ -3,6 +3,21 @@
     "4d276ca39b9a3657ecf52b72a58b89095998b2b3",
     "e9088a34856fa5cdaea07c36c4aad65a74f9894b"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "b32d7feef9b204688272546d83efa5c6285b4ff0",
+      "kind": "signal",
+      "payload": {
+        "diff": "* The Helmet * Talks ← Back Save preferences Sponsors Community qgis.am juliacon.am research.am Sponsors Community qgis.am juliacon.am research.am Back Save preferences 2026 Sponsors Community qgis.am juliacon.am research.am 2026 Sponsors Community qgis.am juliacon.am research.am * Submit a proposal * Submit a talk or workshop by April 5 Since 2022 About the Conference Spend two days in Yerevan exploring Python, data science and machine learning through talks and hands-on workshops. 2 EDITIONS 70+ SPEAKERS 10+ COUNTRIES 300 VISITORS IN 2026 About the Conference PyData came to Yerevan in 2022. Four years later, 300 people joined us at the American University of Armenia for two days of Python and data science talks and workshops with PyCon. Across both editions, more than 70 speakers from at least 10 countries have shared their work, from simulating Yerevan’s traffic to tracking down GPU training failures. Explore all talks Viktoria Melkumyan Evgeny Potapov Ines Montani Philipp Guevorguian Auxten Wang Lilia Urmazova Dea Putri Maksim Afanasyev Marton Kodok Arina Kostanyan Naira Maria Barseghyan Sos Agaian Aram Butavyan Vaagn Toukharian Aleksandr Aleksandr Nikolenko Elizaveta Afanaseva Vadim Patsev Grigor Bezirganyan Gor Hayrapetyan Manvel Avetisian Alex Dainiak Gabriel Preda Lookuut Struchkov Vladimir Poghosyan Ani Baghdasaryan & Tom Auger Kevork Sulahian Ryan (Sobhan) Vazgen Tadevosyan Kiyarash Fazeli Pouya Zargar Rudolf Eremyan Anna Vissens Iaroslav 18-19 JUNE · YEREVAN, ARMENIA Mark your calendars for our next edition. Details on the speaker lineup, schedule, and sponsors are on their way - stay tuned for updates. 18-19 JUNE IN YEREVAN, ARMENIA Join us at the American University of Armenia. Submit a talk or workshop proposal by . 24–25 JULY · YEREVAN, ARMENIA 24–25 JULY IN YEREVAN, ARMENIA View 2026 Edition Speakers & recordings View 2026 Edition Talk library American University of Armenia Akian College of Science and Engineering and American University of Armenia organized PyData & PyCon Yerevan 2026. Through its commitment to excellence in research and innovation, AUA has established itself as a hub for technological advancement in Armenia. PyData PyCon Yerevan 2026 reinforced this mission by fostering collaboration between local and international software engineers and data scientists. Supporting Organizations NumFOCUS and PyData Global supported PyData & PyCon Yerevan 2026. Their support helped the conference maintain the highest standards of quality and accessibility for the Python data science community. Yerevan 2026 Volunteers Thank you to everyone who prepared badges and checked in 300 attendees at AUA. Special thanks to the volunteers who also took on video production for the talks. × Frequently asked questions What is PyData & PyCon Yerevan? A conference in Yerevan bringing together the Python and data science communities for technical talks, workshops and discussions. Who is the conference for? Python developers, data scientists, machine learning engineers, researchers, students and anyone interested in these fields. When is the next conference? The next edition is on 18–19 June 2027. See the 2027 conference page for details. When did PyData start in Yerevan? The first PyData Yerevan conference was held in 2022. The first joint PyData and PyCon conference in Armenia took place in 2026. Where can I watch talks from previous editions? Browse the talk library for recordings, speakers and transcripts from the 2026 conference. Is there a conference Code of Conduct? Yes. The Code of Conduct sets out the participation guidelines and explains how to report an incident. × × 18–19 June 2027, Yerevan Get a ticket discount Join the newsletter. We’ll email your code when ticket sales open.",
+        "trigger": "website_change",
+        "watch_uuid": "ec36211c-73f7-4fa4-8ccd-00a92de7f7c7"
+      },
+      "received": "2027-01-01T17:30:59Z",
+      "source": "changedetection",
+      "title": "PyData Yerevan 2026 - Main",
+      "url": "https://pycon.am/",
+      "year": 2026
+    }
+  ],
   "series": "PyData Yerevan"
 }
