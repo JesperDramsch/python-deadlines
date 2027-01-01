@@ -1,0 +1,20 @@
+{
+  "handled": [],
+  "items": [
+    {
+      "id": "b46e1cddfc451747f8fd649797d7d2ae9ec57e37",
+      "kind": "signal",
+      "payload": {
+        "diff": "Istanbul See you in Istanbul on 14 November 2026 ! Hamburg See you in Hamburg on 27 February 2027 ! Istanbul 2026",
+        "trigger": "website_change",
+        "watch_uuid": "5d23ba5d-f0b4-4369-bbd5-0fa3c8e46714"
+      },
+      "received": "2027-01-01T17:31:12Z",
+      "source": "changedetection",
+      "title": "[Conference] Python Pizza",
+      "url": "https://python.pizza/",
+      "year": null
+    }
+  ],
+  "series": "Python Pizza"
+}
