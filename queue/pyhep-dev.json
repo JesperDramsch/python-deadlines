@@ -9,6 +9,21 @@
     "40eee56fa1e4e6dc3b3e927af97fc38689a905d4",
     "9e321c6a5b6dd75d42cb6e4f656fef2fd072934d"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "cd54ce07a503867d9e8c8d3fe13c0fe99f58a675",
+      "kind": "signal",
+      "payload": {
+        "diff": "",
+        "trigger": "website_change",
+        "watch_uuid": "064a1c0d-65ef-4d3f-b340-f4e98a18bf71"
+      },
+      "received": "2027-01-01T17:31:21Z",
+      "source": "changedetection",
+      "title": "[Conference] PyHEP / Dev",
+      "url": "https://indico.cern.ch/category/7971/",
+      "year": null
+    }
+  ],
   "series": "PyHEP.dev"
 }
