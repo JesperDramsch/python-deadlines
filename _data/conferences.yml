@@ -805,6 +805,22 @@
     latitude: 51.3406321
     longitude: 12.3747329
 
+- conference: PythonAsia
+  alt_name: PyCon APAC
+  year: 2027
+  link: https://2027.pythonasia.org/
+  cfp: TBA
+  place: Singapore, Singapore
+  start: 2027-06-23
+  end: 2027-06-26
+  sponsor: https://2027.pythonasia.org/prospectus/
+  coc: https://2027.pythonasia.org/conduct/
+  sub: PY
+  location:
+  - title: PythonAsia 2027
+    latitude: 1.2899175
+    longitude: 103.8519072
+
 - conference: North Bay Python
   year: 2027
   link: https://northbaypython.org/
