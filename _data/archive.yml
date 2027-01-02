@@ -741,6 +741,24 @@
     latitude: 52.4036
     longitude: 4.8901
 
+- conference: PyTorch Conference China
+  year: 2026
+  link: https://www.lfopensource.cn/archive/2026/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/
+  cfp_link: https://sessionize.com/kubecon-cloudnativecon-openinfra-pytorch-2026/
+  cfp: '2026-05-03 23:59:00'
+  timezone: Asia/Shanghai
+  place: Shanghai, China
+  start: 2026-09-08
+  end: 2026-09-09
+  sponsor: https://www.lfopensource.cn/archive/2026/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/sponsor/
+  finaid: https://www.lfopensource.cn/archive/2026/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/attend/scholarships-travel-funding/
+  coc: https://www.lfopensource.cn/archive/2026/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/attend/code-of-conduct/
+  sub: DATA
+  location:
+  - title: PyTorch Conference China 2026
+    latitude: 31.2323437
+    longitude: 121.4691024
+
 - conference: PyHEP
   year: 2026
   link: https://indico.cern.ch/category/7971
