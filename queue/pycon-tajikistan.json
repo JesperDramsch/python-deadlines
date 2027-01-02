@@ -14,6 +14,20 @@
       "title": "PyCon Tajikistan 2026 - Main",
       "url": "https://pycon.tj/",
       "year": 2026
+    },
+    {
+      "id": "2e1f4737a7aa42ef68a45bf12aed1737dcbd8bb9",
+      "kind": "signal",
+      "payload": {
+        "diff": "* 126 рӯз монд * 125 рӯз монд",
+        "trigger": "website_change",
+        "watch_uuid": "16554397-f9f0-416e-9aa1-dd3ca17fdcc7"
+      },
+      "received": "2027-01-02T17:17:33Z",
+      "source": "changedetection",
+      "title": "PyCon Tajikistan 2026 - Main",
+      "url": "https://pycon.tj/",
+      "year": 2026
     }
   ],
   "series": "PyCon Tajikistan"
