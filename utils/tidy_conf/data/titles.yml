@@ -142,6 +142,9 @@ alt_name:
     - Python Tanzania Conference
   PyCon Ukraine:
     global: PyCon UA
+  PyCon US Maintainer Summit:
+    variations:
+    - PyCon US Maintainers Summit
   PyCon Web:
     variations:
     - PyCon+Web
