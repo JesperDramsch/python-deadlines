@@ -860,6 +860,22 @@
     latitude: 44.4938203
     longitude: 11.3426327
 
+- conference: PyGrunn
+  year: 2027
+  link: https://aigrunn.org/pygrunn
+  cfp_link: https://forms.gle/3FEb5jfFccxarweAA
+  cfp: TBA
+  place: Groningen, Netherlands
+  start: 2027-05-28
+  end: 2027-05-28
+  sponsor: https://aigrunn.org/sponsoring
+  coc: https://aigrunn.org/code-of-conduct
+  sub: PY
+  location:
+  - title: PyGrunn 2027
+    latitude: 53.2190652
+    longitude: 6.5680077
+
 - conference: PyCamp España
   year: 2027
   link: https://pycamp.es/2027/event
