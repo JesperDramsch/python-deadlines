@@ -21,6 +21,20 @@
       "title": "[Conference] DjangoCon Europe",
       "url": "https://djangocon.eu",
       "year": null
+    },
+    {
+      "id": "21799a52c8ac3600cd18cd4859a750b0eabce47d",
+      "kind": "signal",
+      "payload": {
+        "diff": "Are the adapters here yet? Django Tasks, one year later * Juliana Nicacio Being on the bleeding edge of Django * Mariusz Felisiak Talk – · Main Hall On now 1001 Django Apps: The Myth of a Well-Structured Django Project * Ronny Vedrilla Talk – · Main Hall On now Beyond Redis: Practical Caching Patterns for Faster, More Scalable Django Applications * Theresa Seyram Agbenyegah Make sense of Django in production with Python 3.15’s Tachyon profiler * Paris Kasidiaris * Antonis Kalipetis Build It Once: Reusable Django Apps, Supercharged with django CMS * Dr. Fabian Braun Tuning Django on a Raspberry Pi * Hugo Workshop – · Workshops On now Making a plan for Django's documentation * Daniele Procida I gave Django's Browser Tests a makeover * Varun Kasyap Pentamaraju Talk – · Main Hall On now Who's afraid of the big bad hacker? A web security primer through classic fairytales * Mar Bartolomé",
+        "trigger": "website_change",
+        "watch_uuid": "d5698a64-b677-4342-8d4a-d8d013a42364"
+      },
+      "received": "2027-01-02T17:39:14Z",
+      "source": "changedetection",
+      "title": "[Conference] DjangoCon Europe",
+      "url": "https://djangocon.eu",
+      "year": null
     }
   ],
   "series": "DjangoCon Europe"
