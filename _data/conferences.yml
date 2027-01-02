@@ -687,6 +687,20 @@
     latitude: 53.4794892
     longitude: -2.2451148
 
+- conference: PyTorch Conference India
+  year: 2027
+  link: https://events.linuxfoundation.org/open-nexus-india/
+  cfp: TBA
+  place: Bengaluru, India
+  start: 2027-09-09
+  end: 2027-09-10
+  sponsor: https://events.linuxfoundation.org/sponsor-open-nexus-india27
+  sub: DATA
+  location:
+  - title: PyTorch Conference India 2027
+    latitude: 12.9767936
+    longitude: 77.590082
+
 - conference: PyCon Cameroon
   year: 2027
   link: https://pycon.pythoncameroon.org/2027/en
