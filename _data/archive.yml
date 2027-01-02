@@ -1,5 +1,234 @@
 ---
 
+- conference: PyCon Ireland
+  alt_name: PyCon IE
+  year: 2026
+  link: https://2026.pycon.ie/
+  cfp_link: https://sessionize.com/pycon-ireland-2026/
+  cfp: '2026-07-31 23:59:00'
+  cfp_ext: '2026-08-30 23:59:00'
+  timezone: Europe/Dublin
+  place: Dublin, Ireland
+  start: 2026-11-21
+  end: 2026-11-21
+  sponsor: https://2026.pycon.ie/sponsors/
+  finaid: https://2026.pycon.ie/financial-aid/
+  coc: https://2026.pycon.ie/code-of-conduct/
+  twitter: pythonireland
+  mastodon: https://mastodon.ie/@Python_Ireland
+  bluesky: https://bsky.app/profile/python-ireland.bsky.social
+  youtube: https://www.youtube.com/@PythonIreland
+  sub: PY
+  location:
+  - title: PyCon Ireland 2026
+    latitude: 53.3498006
+    longitude: -6.2602964
+
+- conference: PyCon Wroclaw
+  year: 2026
+  link: https://www.pyconwroclaw.com/
+  cfp_link: https://cfp.pyconwroclaw.com/pycon-wroclaw-2026/cfp
+  cfp: '2026-09-30 23:59:00'
+  cfp_ext: '2026-10-15 23:59:00'
+  timezone: Europe/Warsaw
+  place: Wroclaw, Poland
+  start: 2026-11-20
+  end: 2026-11-21
+  sponsor: https://www.pyconwroclaw.com/#sponsors
+  finaid: https://forms.gle/jQVrF3sXSQKBCHcM7
+  twitter: pyconwroclaw
+  youtube: https://www.youtube.com/embed/NL9296S0mkM
+  sub: PY
+  location:
+  - title: PyCon Wroclaw 2026
+    latitude: 51.1089776
+    longitude: 17.0326689
+
+- conference: PyCon Sweden
+  alt_name: PyCon SE
+  year: 2026
+  link: https://www.pycon.se/2026/
+  cfp_link: https://pretalx.com/pycon-sweden-2026/
+  cfp: '2026-08-23 23:59:00'
+  cfp_ext: '2026-09-06 23:59:00'
+  timezone: Europe/Stockholm
+  place: Stockholm, Sweden
+  start: 2026-11-19
+  end: 2026-11-20
+  sponsor: https://www.pycon.se/2026/#sponsorship
+  coc: https://pycon.se/assets/docs/code_of_conduct.pdf
+  twitter: pyconse
+  mastodon: https://fosstodon.org/@pyconsweden
+  youtube: https://www.youtube.com/c/PyConSweden
+  sub: PY
+  location:
+  - title: PyCon Sweden 2026
+    latitude: 59.3251172
+    longitude: 18.0710935
+
+- conference: Wagtail Space
+  year: 2026
+  link: https://wagtail.org/wagtail-space-2026/
+  cfp_link: https://pretalx.com/wagtail-space-2026/cfp
+  cfp: '2026-09-11 23:59:00'
+  cfp_ext: '2026-09-18 23:59:00'
+  timezone: UTC
+  place: Online
+  start: 2026-11-18
+  end: 2026-11-20
+  sponsor: https://wagtail.org/wagtail-space-2026/sponsors/
+  coc: https://wagtail.org/code-of-conduct/
+  mastodon: https://fosstodon.org/@wagtail
+  bluesky: https://bsky.app/profile/wagtail.org
+  youtube: https://www.youtube.com/@wagtailcms
+  sub: WEB
+
+- conference: Xtreme Python
+  alt_name: XtremePython
+  year: 2026
+  link: https://xtremepython.dev/2026/
+  cfp_link: https://forms.gle/YeeyufwaDYPRMVzv5
+  cfp: '2026-07-10 23:59:00'
+  place: Online
+  start: 2026-11-17
+  end: 2026-11-17
+  sponsor: https://xtremepython.dev/2026/sponsors/
+  coc: http://www.zindell.com/documents/codeofconduct.pdf
+  twitter: xtremepython
+  youtube: https://www.youtube.com/@xtremepython
+  sub: PY
+
+- conference: PyCon Chile
+  year: 2026
+  link: https://pycon.cl/
+  cfp_link: https://sessionize.com/pycon-chile-2026/
+  cfp: '2026-10-02 23:59:00'
+  timezone: America/Santiago
+  place: Santiago, Chile
+  extra_places:
+  - Online
+  start: 2026-11-14
+  end: 2026-11-15
+  sponsor: https://pycon.cl/#sponsors
+  coc: https://pythonchile.cl/pages/codigo-de-conducta.html
+  twitter: pythonchiledev
+  youtube: https://www.youtube.com/@PythonChile
+  sub: PY
+  note: In person on 14 Nov, online on 15 Nov
+  location:
+  - title: PyCon Chile 2026
+    latitude: -33.4377756
+    longitude: -70.6504502
+
+- conference: PyCon Hong Kong
+  year: 2026
+  link: https://www.pycon.hk/
+  cfp_link: https://cfp.pycon.hk/pyconhk2026/cfp
+  cfp: '2026-06-20 23:59:59'
+  timezone: Asia/Hong_Kong
+  place: Hong Kong, China
+  start: 2026-11-14
+  end: 2026-11-15
+  sponsor: https://pycon.hk/2026/en/sponsorships/opportunities/
+  coc: https://pycon.hk/2026/en/code-of-conduct/
+  twitter: pyconhk
+  youtube: https://www.youtube.com/c/pyconhk
+  sub: PY
+  note: Conference dates are tentative pending official confirmation.
+  location:
+  - title: PyCon Hong Kong 2026
+    latitude: 22.2793278
+    longitude: 114.1628131
+
+- conference: PyDay Hurlingham
+  year: 2026
+  link: https://eventos.python.org.ar/events/pyday-hurlingham-2026/
+  cfp_link: https://eventos.python.org.ar/events/pyday-hurlingham-2026/activity/proposal/
+  cfp: '2026-10-18 23:59:00'
+  place: Hurlingham, Argentina
+  start: 2026-11-14
+  end: 2026-11-14
+  twitter: pydayhurlingham
+  mastodon: https://rebel.ar/@PydayHurlingham
+  sub: DAY
+  location:
+  - title: PyDay Hurlingham 2026
+    latitude: -34.5933423
+    longitude: -58.6378405
+
+- conference: Python Pizza Istanbul
+  alt_name: Istanbul Python Pizza
+  year: 2026
+  link: https://istanbul.python.pizza/
+  cfp_link: https://istanbul.python.pizza/cfp/
+  cfp: '2026-08-25 23:59:00'
+  cfp_ext: '2026-09-07 23:59:00'
+  place: Istanbul, Turkey
+  start: 2026-11-14
+  end: 2026-11-14
+  sponsor: https://istanbul.python.pizza/sponsors/
+  coc: https://istanbul.python.pizza/#coc
+  twitter: pythonpizzaist
+  sub: PY
+  location:
+  - title: Python Pizza Istanbul 2026
+    latitude: 41.1088
+    longitude: 29.0176
+
+- conference: PyDay La Plata
+  year: 2026
+  link: https://eventos.python.org.ar/events/pyday-laplata-2026/
+  cfp_link: https://eventos.python.org.ar/events/pyday-laplata-2026/activity/proposal/
+  cfp: '2026-10-18 23:59:00'
+  place: La Plata, Argentina
+  start: 2026-11-07
+  end: 2026-11-07
+  sub: DAY
+  location:
+  - title: PyDay La Plata 2026
+    latitude: -34.9206797
+    longitude: -57.9537638
+
+- conference: PyCon Spain
+  year: 2026
+  link: https://2026.es.pycon.org/en/
+  cfp_link: https://pretalx.com/pycones-2026/
+  cfp: '2026-05-17 23:59:00'
+  timezone: Europe/Madrid
+  place: Barcelona, Spain
+  start: 2026-11-06
+  end: 2026-11-08
+  sponsor: https://2026.es.pycon.org/en/sponsors/#about
+  finaid: https://2026.es.pycon.org/en/becas
+  coc: https://2026.es.pycon.org/en/code-of-conduct/
+  twitter: PyConES
+  bluesky: https://bsky.app/profile/es.pycon.org
+  sub: PY
+  location:
+  - title: PyCon Spain 2026
+    latitude: 41.3866666
+    longitude: 2.1636166
+
+- conference: PyCon France
+  alt_name: PyCon FR
+  year: 2026
+  link: https://www.pycon.fr/2026/en/
+  cfp_link: https://cfp.pycon.fr/pyconfr-2026/cfp
+  cfp: '2026-07-31 23:59:00'
+  timezone: Europe/Paris
+  place: Biarritz, France
+  start: 2026-10-29
+  end: 2026-11-01
+  sponsor: https://www.pycon.fr/2026/en/support.html
+  finaid: https://www.pycon.fr/2026/en/financial.html
+  coc: https://www.pycon.fr/2026/en/conduct.html
+  mastodon: https://mamot.fr/@AFPy
+  sub: PY
+  location:
+  - title: PyCon France 2026
+    latitude: 43.4711437
+    longitude: -1.5527266
+
 - conference: FastAPI Conference
   year: 2026
   link: https://fastapiconf.com/
@@ -28,6 +257,7 @@
   start: 2026-10-24
   end: 2026-10-24
   sponsor: https://2026.pybeach.org/prospectus
+  coc: https://2026.pybeach.org/conduct
   mastodon: https://fosstodon.org/@pybeach
   bluesky: https://bsky.app/profile/pybeach.bsky.social
   sub: PY
@@ -47,6 +277,9 @@
   start: 2026-10-23
   end: 2026-10-24
   sponsor: https://2026.pythonho.com/pages/sponsors.html
+  coc: https://2026.pythonho.com/pages/about#coc
+  twitter: PythonHo
+  youtube: https://www.youtube.com/@PythonHo
   sub: PY
   location:
   - title: Python Ho 2026
@@ -57,7 +290,7 @@
   year: 2026
   link: https://pycon.pa/2026/
   cfp_link: https://pycon.pa/2026/ponentes
-  cfp: '2026-09-18 23:59:00'
+  cfp: '2026-09-20 23:59:00'
   cfp_ext: '2026-09-20 23:59:00'
   timezone: America/Panama
   place: Panama City, Panamá
@@ -77,7 +310,7 @@
 - conference: Swiss Python Summit
   year: 2026
   link: https://python-summit.ch/
-  cfp_link: https://www.python-summit.ch/cfp/
+  cfp_link: https://web.archive.org/web/20260507204435/https://www.python-summit.ch/cfp/
   cfp: '2026-05-31 23:59:00'
   cfp_ext: '2026-06-15 23:59:00'
   timezone: Europe/Zurich
@@ -170,6 +403,7 @@
   start: 2026-10-17
   end: 2026-10-18
   sponsor: https://tw.pycon.org/2026/en-us/sponsor
+  finaid: https://tw.pycon.org/2026/en-us/registration/financial-aid
   coc: https://tw.pycon.org/2026/en-us/about/code-of-conduct
   twitter: pycontw
   youtube: https://www.youtube.com/channel/UCHLnNgRnfGYDzPCCH8qGbQw
@@ -201,7 +435,7 @@
   alt_name: PyCon ZA
   year: 2026
   link: https://za.pycon.org/
-  cfp_link: https://za.pycon.org/pages/speaking/how_to_apply/
+  cfp_link: https://web.archive.org/web/20260826031909/https://za.pycon.org/pages/speaking/how_to_apply/
   cfp: '2026-08-14 23:59:00'
   tutorial_deadline: '2026-08-14 23:59:00'
   timezone: Africa/Johannesburg
@@ -225,6 +459,7 @@
   place: Florianópolis, Brazil
   start: 2026-10-14
   end: 2026-10-19
+  coc: https://apyb.python.org.br/pythonbrasil/cdc/
   mastodon: https://pynews.com.br/@pythonbrasil
   sub: PY
   location:
@@ -440,7 +675,7 @@
 
 - conference: PyCon Cameroon
   year: 2026
-  link: https://pycon.pythoncameroon.org/
+  link: https://web.archive.org/web/20260818012137/https://pycon.pythoncameroon.org/
   cfp_link: https://sessionize.com/pycon-camerooon-2026/
   cfp: '2026-04-20 23:59:00'
   cfp_ext: '2026-05-15 23:59:00'
@@ -505,6 +740,37 @@
   - title: PyData Amsterdam 2026
     latitude: 52.4036
     longitude: 4.8901
+
+- conference: PyTorch Conference China
+  year: 2026
+  link: https://www.lfopensource.cn/archive/2026/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/
+  cfp_link: https://sessionize.com/kubecon-cloudnativecon-openinfra-pytorch-2026/
+  cfp: '2026-05-03 23:59:00'
+  timezone: Asia/Shanghai
+  place: Shanghai, China
+  start: 2026-09-08
+  end: 2026-09-09
+  sponsor: https://www.lfopensource.cn/archive/2026/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/sponsor/
+  finaid: https://www.lfopensource.cn/archive/2026/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/attend/scholarships-travel-funding/
+  coc: https://www.lfopensource.cn/archive/2026/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/attend/code-of-conduct/
+  sub: DATA
+  location:
+  - title: PyTorch Conference China 2026
+    latitude: 31.2323437
+    longitude: 121.4691024
+
+- conference: PyHEP
+  year: 2026
+  link: https://indico.cern.ch/category/7971
+  cfp: TBA
+  place: Geneva, Switzerland
+  start: 2026-09-07
+  end: 2026-09-09
+  sub: SCIPY
+  location:
+  - title: PyHEP 2026
+    latitude: 46.2047169
+    longitude: 6.1423106290939335
 
 - conference: PyHEP.dev
   year: 2026
@@ -772,6 +1038,7 @@
   alt_name: PyNE
   year: 2026
   link: https://2026.pythonnordeste.org/
+  cfp_link: https://talks.python.org.br/pyne2026/cfp
   cfp: '2026-06-19 23:59:00'
   timezone: America/Bahia
   place: Fortaleza, Brazil
@@ -1001,7 +1268,7 @@
   place: Ananindeua, Brazil
   start: 2026-07-03
   end: 2026-07-05
-  sponsor: https://2026.pythonnorte.org/patrocine
+  sponsor: https://www.canva.com/design/DAHD9rLGgec/UpRzOJYihX5t4-LJBF0mBg/view
   coc: https://pythonnorte.org/codigo-de-conduta
   sub: PY
   location:
@@ -1052,6 +1319,7 @@
   place: Rotterdam, Netherlands
   start: 2026-06-12
   end: 2026-06-12
+  sponsor: https://nl.wagtail.space/sponsors
   coc: https://nl.wagtail.space/code-of-conduct/
   sub: WEB
   location:
@@ -1165,6 +1433,23 @@
   - title: PyCon Italy 2026
     latitude: 44.4938203
     longitude: 11.3426327
+
+- conference: PyCon US Maintainer Summit
+  alt_name: PyCon US Maintainers Summit
+  year: 2026
+  link: https://us.pycon.org/2026/events/maintainers-summit/
+  cfp_link: https://forms.gle/A2spX8yXuB19z7hd7
+  cfp: '2026-02-20 23:59:00'
+  place: Long Beach, USA
+  start: 2026-05-16
+  end: 2026-05-16
+  coc: https://policies.python.org/us.pycon.org/code-of-conduct/
+  sub: PY
+  note: Alongside PyCon US
+  location:
+  - title: PyCon US Maintainer Summit 2026
+    latitude: 33.7690164
+    longitude: -118.191604
 
 - conference: PyCon US
   year: 2026
@@ -1401,6 +1686,7 @@
 - conference: PyCamp Argentina
   year: 2026
   link: https://pyar.discourse.group/t/pycamp-2026/1526
+  cfp_link: https://pyar.discourse.group/t/pycamp-2026-actividades-propuestas/1542
   cfp: None
   place: Villa La Angostura, Argentina
   start: 2026-03-21
@@ -1479,6 +1765,21 @@
   bluesky: https://bsky.app/profile/pycharm.dev
   youtube: https://www.youtube.com/@PyCharmIDE
   sub: PY
+
+- conference: PyCon mini Shizuoka
+  year: 2026
+  link: https://shizuoka.pycon.jp/2026
+  cfp_link: https://shizuoka.pycon.jp/2026/cfp
+  cfp: TBA
+  place: Shizuoka, Japan
+  start: 2026-02-21
+  end: 2026-02-21
+  twitter: PyconShizu
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2026
+    latitude: 34.9751974
+    longitude: 138.3831697
 
 - conference: Python BarCamp Karlsruhe
   year: 2026
@@ -1569,13 +1870,13 @@
 
 - conference: SciPyData Japan
   year: 2026
-  link: https://scipydata.connpass.com/event/364718/
+  link: https://web.archive.org/web/20250802175207/https://scipydata.connpass.com/event/364718/
   cfp: None
   timezone: Asia/Tokyo
   place: Tokyo, Japan
   start: 2026-01-24
   end: 2026-01-24
-  coc: https://github.com/sf-jp-engineers/code-of-conduct/blob/195590fac4909eefb0589fa230f4ce503668163d/code_of_conduct.md
+  coc: https://web.archive.org/web/20230225150504/https://github.com/sf-jp-engineers/code-of-conduct/blob/195590fac4909eefb0589fa230f4ce503668163d/code_of_conduct.md
   sub: SCIPY,DATA
   location:
   - title: SciPyData Japan 2026
@@ -1708,7 +2009,6 @@
   link: https://kiwipycon.nz/
   cfp_link: https://kiwipycon.nz/present/submitting-a-talk
   cfp: '2025-08-21 23:59:00'
-  timezone: Pacific/Auckland
   place: Te Whanganui-a-Tara Wellington, New Zealand
   start: 2025-11-21
   end: 2025-11-23
@@ -1803,7 +2103,7 @@
 
 - conference: PyCon Chile
   year: 2025
-  link: https://pycon.cl/
+  link: https://web.archive.org/web/20251116213624/https://pycon.cl/
   cfp_link: https://sessionize.com/pycon-chile-2025
   cfp: '2025-09-29 23:59:00'
   timezone: America/Santiago
@@ -1861,6 +2161,7 @@
   finaid: https://events.linuxfoundation.org/jupytercon/attend/scholarships-travel-funding/
   coc: https://events.linuxfoundation.org/jupytercon/attend/code-of-conduct/
   twitter: jupyterCon
+  youtube: https://www.youtube.com/@JupyterCon
   sub: DATA
   location:
   - title: JupyterCon 2025
@@ -1889,15 +2190,18 @@
 - conference: PyCon Sweden
   alt_name: PyCon SE
   year: 2025
-  link: https://pycon.se/
+  link: https://www.pycon.se/2025/
   cfp_link: https://pretalx.com/pycon-sweden-2025/
   cfp: '2025-08-31 23:59:00'
   timezone: Europe/Stockholm
   place: Stockholm, Sweden
   start: 2025-10-30
   end: 2025-10-31
-  sponsor: https://pycon.se/#sponsorship
+  sponsor: https://web.archive.org/web/20251109031142/https://pycon.se/#sponsorship
+  coc: https://web.archive.org/web/20250822015106/https://pycon.se/assets/docs/code_of_conduct.pdf
+  twitter: pyconse
   mastodon: https://fosstodon.org/@pyconsweden
+  youtube: https://www.youtube.com/c/PyConSweden
   sub: PY
   location:
   - title: PyCon Sweden 2025
@@ -1915,6 +2219,8 @@
   start: 2025-10-30
   end: 2025-11-02
   sponsor: https://www.pycon.fr/2025/en/sponsors.html
+  finaid: https://www.pycon.fr/2025/en/financial.html
+  coc: https://www.pycon.fr/2025/en/conduct.html
   mastodon: https://mamot.fr/@AFPy
   sub: PY
   location:
@@ -1924,7 +2230,7 @@
 
 - conference: PyHEP
   year: 2025
-  link: https://indico.cern.ch/event/1566263/
+  link: https://web.archive.org/web/20251106130806/https://indico.cern.ch/event/1566263/
   cfp_link: https://indico.cern.ch/event/1566263/abstracts/
   cfp: '2025-10-13 23:59:00'
   timezone: Europe/Zurich
@@ -1933,7 +2239,7 @@
   - Online
   start: 2025-10-27
   end: 2025-10-30
-  coc: https://indico.cern.ch/event/1566263/page/40057-code-of-conduct
+  coc: https://web.archive.org/web/20251106130810/https://indico.cern.ch/event/1566263/page/40057-code-of-conduct
   sub: SCIPY
   note: Hybrid event
   location:
@@ -1943,7 +2249,7 @@
 
 - conference: PyCon Davao
   year: 2025
-  link: https://pycon-davao.durianpy.org/
+  link: https://web.archive.org/web/20251109192156/https://pycon-davao.durianpy.org/
   cfp: '2025-08-30 23:59:00'
   place: Davao City, Philippines
   start: 2025-10-25
@@ -1954,6 +2260,23 @@
   - title: PyCon Davao 2025
     latitude: 7.0648306
     longitude: 125.6080623
+
+- conference: Python Ho
+  year: 2025
+  link: https://2025.pythonho.com/
+  cfp: TBA
+  place: Ho, Ghana
+  start: 2025-10-24
+  end: 2025-10-25
+  sponsor: https://2025.pythonho.com/sponsors/
+  finaid: https://2025.pythonho.com/about/grants/
+  coc: https://2025.pythonho.com/about/coc/
+  twitter: PythonHo
+  sub: PY
+  location:
+  - title: Python Ho 2025
+    latitude: 6.6126598
+    longitude: 0.4688932
 
 - conference: PyTorch Conference
   year: 2025
@@ -1982,6 +2305,7 @@
   start: 2025-10-21
   end: 2025-10-27
   sponsor: https://www.canva.com/design/DAGe_yZ0SdI/myPIGUAEQAnrwKhJE_7Bag/view?utm_content=DAGe_yZ0SdI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7f3e8c2330
+  coc: https://web.archive.org/web/20250904235755/https://apyb.python.org.br/pythonbrasil/cdc/
   mastodon: https://pynews.com.br/@pythonbrasil
   sub: PY
   location:
@@ -2007,14 +2331,14 @@
 
 - conference: PyBay
   year: 2025
-  link: https://pybay.org/
-  cfp_link: https://pybay.org/speaking/
+  link: https://web.archive.org/web/20251014220010/https://pybay.org/
+  cfp_link: https://web.archive.org/web/20250910170626/https://pybay.org/speaking/
   cfp: '2025-07-31 23:59:00'
   timezone: America/Los_Angeles
   place: San Francisco, USA
   start: 2025-10-18
   end: 2025-10-18
-  sponsor: https://pybay.org/sponsors/sponsor-us/
+  sponsor: https://web.archive.org/web/20250806162030/https://pybay.org/sponsors/sponsor-us/
   twitter: py_bay
   mastodon: https://fosstodon.org/@pybay
   sub: PY
@@ -2062,7 +2386,7 @@
 
 - conference: PyCon Thailand
   year: 2025
-  link: https://th.pycon.org/
+  link: https://web.archive.org/web/20251020235603/https://th.pycon.org/
   cfp_link: https://sessionize.com/pycon-thailand-2025
   cfp: '2025-06-14 23:59:00'
   place: Bangkok, Thailand
@@ -2098,7 +2422,7 @@
 - conference: PyCon Netherlands
   alt_name: PyCon NL
   year: 2025
-  link: https://pycon-nl.org/
+  link: https://web.archive.org/web/20251014215228/https://pycon-nl.org/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSdv-shKzLId7WMwxmVNfSsWZjCd4eNuB7ExKvu_B3s4yONR-Q/viewform
   cfp: '2025-08-01 23:59:00'
   cfp_ext: '2025-08-17 23:59:00'
@@ -2114,15 +2438,15 @@
 
 - conference: Swiss Python Summit
   year: 2025
-  link: https://python-summit.ch/
-  cfp_link: https://talks.python-summit.ch/sps25/cfp
+  link: https://web.archive.org/web/20251014213704/https://python-summit.ch/
+  cfp_link: https://web.archive.org/web/20251011091454/https://talks.python-summit.ch/sps25/cfp
   cfp: '2025-05-31 23:59:00'
   cfp_ext: '2025-06-15 23:59:00'
   timezone: Europe/Zurich
   place: Rapperswil, Switzerland
   start: 2025-10-16
   end: 2025-10-17
-  sponsor: https://www.python-summit.ch/sponsoring/
+  sponsor: https://web.archive.org/web/20241212041519/https://www.python-summit.ch/sponsoring/
   twitter: pythonsummit
   sub: PY,DATA
   note: 'Day 1: General Language Topics; Day 2: Data Science Topics'
@@ -2133,7 +2457,7 @@
 
 - conference: EARL
   year: 2025
-  link: https://earl-conference.com/
+  link: https://web.archive.org/web/20251013205823/https://earl-conference.com/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSdF0OHmG6UH4OcQLPkLTGyR7aOCxoYkiw1kzlewh1pxKHmIgA/closedform
   cfp: '2025-02-28 23:59:00'
   timezone: Europe/London
@@ -2196,7 +2520,7 @@
   start: 2025-10-08
   end: 2025-10-10
   sponsor: https://wagtail.org/wagtail-space-2025/sponsors/
-  coc: https://wagtail.org/code-of-conduct/
+  coc: https://web.archive.org/web/20251013022627/https://wagtail.org/code-of-conduct/
   mastodon: https://fosstodon.org/@wagtail
   bluesky: https://bsky.app/profile/wagtail.org
   youtube: https://www.youtube.com/@wagtailcms
@@ -2204,13 +2528,13 @@
 
 - conference: PyCon Africa
   year: 2025
-  link: https://za.pycon.org/
+  link: https://web.archive.org/web/20251013204543/https://za.pycon.org/
   cfp: '2025-06-27 23:59:00'
   timezone: Africa/Johannesburg
   place: Johannesburg, South Africa
   start: 2025-10-08
   end: 2025-10-12
-  sponsor: https://za.pycon.org/sponsors/packages/
+  sponsor: https://web.archive.org/web/20250907165044/https://za.pycon.org/sponsors/packages/
   mastodon: https://mastodon.social/@pyconafrica
   sub: PY
   location:
@@ -2235,7 +2559,7 @@
 - conference: PyCon Estonia
   alt_name: PyCon EE
   year: 2025
-  link: https://pycon.ee/
+  link: https://web.archive.org/web/20251010155852/https://pycon.ee/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLScn-H2turgLHVbbm6g3t6MeOBmStlgQwEay8J1qfypfERKw0A/viewform
   cfp: '2025-01-15 23:59:00'
   timezone: Europe/Tallinn
@@ -2279,6 +2603,9 @@
   start: 2025-09-27
   end: 2025-09-27
   sponsor: https://2025.pybeach.org/prospectus.html
+  coc: https://2025.pybeach.org/conduct
+  mastodon: https://fosstodon.org/@pybeach
+  bluesky: https://bsky.app/profile/pybeach.bsky.social
   sub: PY
   location:
   - title: PyBeach 2025
@@ -2295,6 +2622,10 @@
   place: Hiroshima, Japan
   start: 2025-09-26
   end: 2025-09-27
+  sponsor: https://2025.pycon.jp/ja/sponsors
+  coc: https://2025.pycon.jp/ja/coc
+  twitter: pyconjapan
+  youtube: https://www.youtube.com/user/PyConJP
   sub: PY
   location:
   - title: PyCon Japan 2025
@@ -2303,7 +2634,7 @@
 
 - conference: PyCon Kenya
   year: 2025
-  link: https://www.pycon.ke/
+  link: https://web.archive.org/web/20251011225435/https://www.pycon.ke/
   cfp_link: https://sessionize.com/pycon-kenya-2025/
   cfp: '2025-06-22 23:59:59'
   cfp_ext: '2025-07-18 23:59:00'
@@ -2311,7 +2642,7 @@
   place: Nairobi, Kenya
   start: 2025-09-26
   end: 2025-09-27
-  sponsor: https://www.pycon.ke/sponsors
+  sponsor: https://web.archive.org/web/20251011224436/https://www.pycon.ke/sponsors
   twitter: pythonairobi
   sub: PY
   location:
@@ -2443,7 +2774,9 @@
   sponsor: https://in.pycon.org/2025/sponsors/
   finaid: https://in.pycon.org/2025/attend/scholarships
   coc: https://in.pycon.org/2025/coc/policy
+  twitter: pyconindia
   mastodon: https://fosstodon.org/@pyconindia
+  youtube: https://www.youtube.com/channel/UCVxPTRxEcoWjEFIMXHaGgHA
   sub: PY
   location:
   - title: PyCon India 2025
@@ -2775,7 +3108,7 @@
 
 - conference: PyHEP.dev
   year: 2025
-  link: https://indico.cern.ch/event/1515852/
+  link: https://web.archive.org/web/20250708200116/https://indico.cern.ch/event/1515852/
   cfp_link: https://indico.cern.ch/event/1515852/abstracts/
   cfp: '2025-07-04 23:59:00'
   cfp_ext: '2025-07-09 04:59:00'
@@ -2945,7 +3278,8 @@
 - conference: PyDay Santiago
   alt_name: PyDay Chile Santiago
   year: 2025
-  link: https://sessionize.com/pyday-santiago-2025/
+  link: https://pyday.cl/2025/santiago/
+  cfp_link: https://sessionize.com/pyday-santiago-2025/
   cfp: '2025-05-25 23:59:00'
   timezone: America/Santiago
   place: Santiago, Chile
@@ -2999,7 +3333,7 @@
   place: Belo Horizonte, Brazil
   start: 2025-05-30
   end: 2025-06-02
-  coc: https://github.com/pythonsudeste/codigo-de-conduta
+  coc: https://web.archive.org/web/20221229220323/https://github.com/pythonsudeste/codigo-de-conduta
   sub: PY
   location:
   - title: Python Sudeste 2025
@@ -3042,6 +3376,22 @@
   - title: PyCaxias 2025
     latitude: -29.1685045
     longitude: -51.1796385
+
+- conference: PyCon US Maintainer Summit
+  alt_name: PyCon US Maintainers Summit
+  year: 2025
+  link: https://pycon-archive.python.org/2025/events/maintainers-summit/
+  cfp: TBA
+  place: Pittsburgh, USA
+  start: 2025-05-16
+  end: 2025-05-16
+  coc: https://policies.python.org/us.pycon.org/code-of-conduct/
+  sub: PY
+  note: Alongside PyCon US
+  location:
+  - title: PyCon US Maintainer Summit 2025
+    latitude: 40.4416941
+    longitude: -79.9900861
 
 - conference: Flask Con
   year: 2025
@@ -3394,6 +3744,20 @@
     latitude: 49.0068705
     longitude: 8.4034195
 
+- conference: PyCon mini Shizuoka
+  year: 2025
+  link: https://shizuoka.pycon.jp/2024-continue
+  cfp: TBA
+  place: Shizuoka, Japan
+  start: 2025-02-08
+  end: 2025-02-08
+  twitter: PyconShizu
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2025
+    latitude: 34.9751974
+    longitude: 138.3831697
+
 - conference: PyCascades
   year: 2025
   link: https://2025.pycascades.com/
@@ -3524,7 +3888,7 @@
 
 - conference: PyCon Chile
   year: 2024
-  link: https://pycon.cl/
+  link: https://web.archive.org/web/20241207023830/https://pycon.cl/
   cfp_link: https://sessionize.com/pycon-2024/
   cfp: '2024-09-06 23:59:00'
   timezone: America/Santiago
@@ -3831,7 +4195,7 @@
 
 - conference: Swiss Python Summit
   year: 2024
-  link: https://python-summit.ch/
+  link: https://web.archive.org/web/20241012162815/https://python-summit.ch/
   cfp_link: https://web.archive.org/web/20240415190539/https://www.python-summit.ch/cfp/
   cfp: '2024-06-30 23:59:00'
   timezone: Europe/Zurich
@@ -3932,7 +4296,7 @@
 - conference: PyCon Netherlands
   alt_name: PyCon NL
   year: 2024
-  link: https://pycon-nl.org/
+  link: https://web.archive.org/web/20241013191104/https://pycon-nl.org/
   cfp_link: https://web.archive.org/web/20240906183655/https://docs.google.com/forms/d/e/1FAIpQLSe6ZmARu1Vfj-th4nIHYiIqzzwLio3wY7e8nM3GQ-52d2kDrQ/closedform
   cfp: '2024-07-31 23:59:00'
   place: Utrecht, Netherlands
@@ -4001,7 +4365,7 @@
 - conference: PyCon South Africa
   alt_name: PyCon ZA
   year: 2024
-  link: https://za.pycon.org/
+  link: https://web.archive.org/web/20241016072238/https://za.pycon.org/
   cfp_link: https://web.archive.org/web/20240926154037/https://za.pycon.org/talks/how-to-submit-a-talk/
   cfp: '2024-08-18 23:59:00'
   tutorial_deadline: '2024-08-18 23:59:00'
@@ -4139,7 +4503,9 @@
   place: Durham, USA
   start: 2024-09-22
   end: 2024-09-27
+  sponsor: https://2024.djangocon.us/sponsors/
   finaid: https://2024.djangocon.us/opportunity-grants/
+  coc: https://2024.djangocon.us/conduct/
   twitter: DjangoCon
   mastodon: https://fosstodon.org/@djangocon
   sub: WEB
@@ -4150,13 +4516,13 @@
 
 - conference: PyBay
   year: 2024
-  link: https://pybay.org/
-  cfp_link: https://pybay.org/speaking/
+  link: https://web.archive.org/web/20240929131113/https://pybay.org/
+  cfp_link: https://web.archive.org/web/20240923213507/https://pybay.org/speaking/
   cfp: '2024-07-31 23:59:00'
   place: San Franciso, USA
   start: 2024-09-21
   end: 2024-09-21
-  sponsor: https://pybay.org/sponsors/sponsor-us/
+  sponsor: https://web.archive.org/web/20240920181946/https://pybay.org/sponsors/sponsor-us/
   mastodon: https://fosstodon.org/@pybay
   sub: PY
   location:
@@ -4295,7 +4661,7 @@
 - conference: PyCon Estonia
   alt_name: PyCon EE
   year: 2024
-  link: https://pycon.ee/
+  link: https://web.archive.org/web/20240919062450/https://pycon.ee/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSe-OUSgBSYweCMPCAv-1pYXscGK9T7npoP77Dk17LtvQsynwQ/closedform
   cfp: '2024-04-15 23:59:00'
   timezone: Europe/Tallinn
@@ -4311,7 +4677,7 @@
 
 - conference: EARL
   year: 2024
-  link: https://earl-conference.com/
+  link: https://web.archive.org/web/20240917144948/https://earl-conference.com/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSf7QY-VFFWB5FtKl3dENcNSDnzhvqS2GL43bv6GjKCyYIrHKw/viewform
   cfp: '2024-03-31 23:59:00'
   timezone: Europe/Zurich
@@ -4323,6 +4689,19 @@
   - title: EARL 2024
     latitude: 50.8214626
     longitude: -0.1400561
+
+- conference: PyCon mini Shizuoka
+  year: 2024
+  link: https://shizuoka.pycon.jp/2024
+  cfp: Cancelled
+  place: Shizuoka, Japan
+  start: 2024-08-31
+  end: 2024-08-31
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2024
+    latitude: 34.9751974
+    longitude: 138.3831697
 
 - conference: PyCon Poland
   alt_name: PyCon PL
@@ -4383,14 +4762,14 @@
 
 - conference: PyHEP.dev
   year: 2024
-  link: https://indico.cern.ch/event/1375573/
-  cfp_link: https://indico.cern.ch/event/1375573/abstracts/
+  link: https://web.archive.org/web/20240903110330/https://indico.cern.ch/event/1375573/
+  cfp_link: https://web.archive.org/web/20240529154707/https://indico.cern.ch/event/1375573/abstracts/
   cfp: '2024-06-25 05:59:00'
   timezone: Europe/Brussels
   place: Aachen, Germany
   start: 2024-08-26
   end: 2024-08-30
-  coc: https://indico.cern.ch/event/1375573/page/32447-code-of-conduct
+  coc: https://web.archive.org/web/20240529123557/https://indico.cern.ch/event/1375573/page/32447-code-of-conduct
   sub: SCIPY
   location:
   - title: PyHEP.dev 2024
@@ -4565,7 +4944,7 @@
 
 - conference: PyHEP
   year: 2024
-  link: https://indico.cern.ch/event/1384010/
+  link: https://web.archive.org/web/20240708051555/https://indico.cern.ch/event/1384010/
   cfp_link: https://indico.cern.ch/event/1384010/abstracts/
   cfp: '2024-06-05 21:29:00'
   place: Online
@@ -4777,6 +5156,7 @@
 - conference: PyCon KyuShu
   year: 2024
   link: https://web.archive.org/web/20240509142117/https://kyushu.pycon.jp/2024/
+  cfp_link: https://docs.google.com/forms/d/e/1FAIpQLScsOwiPFlNvqWgmNQHCv0-anEOsURnSHJZCk2e_gGqElsduNQ/viewform
   cfp: '2024-03-31 23:59:00'
   place: Kagoshima, Japan
   start: 2024-05-25
@@ -4810,6 +5190,23 @@
   - title: PyCon Italia 2024
     latitude: 40.038064
     longitude: 18.4633105
+
+- conference: PyCon US Maintainer Summit
+  alt_name: PyCon US Maintainers Summit
+  year: 2024
+  link: https://pycon-archive.python.org/2024/events/maintainers-summit/
+  cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSeAXNep0q4gQ9AnS_xNLfq2XYok-FfaZga0RddftxEWLwFfOg/viewform
+  cfp: TBA
+  place: Pittsburgh, USA
+  start: 2024-05-17
+  end: 2024-05-17
+  coc: https://policies.python.org/us.pycon.org/code-of-conduct/
+  sub: PY
+  note: Alongside PyCon US
+  location:
+  - title: PyCon US Maintainer Summit 2024
+    latitude: 40.4416941
+    longitude: -79.9900861
 
 - conference: Flask Con
   year: 2024
@@ -4993,7 +5390,7 @@
   link: https://pycamp.es/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSfLVbA5F-d6xzdLz08eD8_pUcngUommwqfgAMsEz1MWv-rnQw/viewform
   cfp: '2024-03-27 23:59:00'
-  place: Lleida, Spain
+  place: Guixers, Spain
   start: 2024-03-29
   end: 2024-04-01
   sub: CAMP
@@ -5188,7 +5585,7 @@
 
 - conference: PyCon Thailand
   year: 2023
-  link: https://th.pycon.org/
+  link: https://web.archive.org/web/20231215123341/https://th.pycon.org/
   cfp_link: https://web.archive.org/web/20231004203033/https://papercall.io/pyconth2023
   cfp: '2023-08-16 23:59:00'
   workshop_deadline: '2023-08-16 23:59:00'
@@ -5261,7 +5658,7 @@
 
 - conference: PyCon Chile
   year: 2023
-  link: https://pycon.cl/
+  link: https://web.archive.org/web/20231207101723/https://pycon.cl/
   cfp: '2023-09-15 23:59:59'
   timezone: America/Santiago
   place: Valparaiso, Chile
@@ -5360,14 +5757,14 @@
 - conference: PyCon Sweden
   alt_name: PyCon SE
   year: 2023
-  link: https://pycon.se/
+  link: https://web.archive.org/web/20231001041928/https://pycon.se/
   cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSebISd6uvGN6QB9MMdfib6UpHyleNcvXOvyZf9Jfkt0YrTtuA/closedform
   cfp: '2023-09-01 23:59:00'
   timezone: Europe/Stockholm
   place: Stockholm, Sweden
   start: 2023-11-09
   end: 2023-11-10
-  sponsor: https://pycon.se/#sponsorship
+  sponsor: https://web.archive.org/web/20231001041928/https://pycon.se/#sponsorship
   twitter: pyconse
   mastodon: https://fosstodon.org/@pyconsweden
   sub: PY
@@ -5542,8 +5939,8 @@
 
 - conference: PyHEP
   year: 2023
-  link: https://indico.cern.ch/event/1252095/
-  cfp_link: https://indico.cern.ch/event/1252095/abstracts/
+  link: https://web.archive.org/web/20230904153030/https://indico.cern.ch/event/1252095/
+  cfp_link: https://web.archive.org/web/20230929015059/https://indico.cern.ch/event/1252095/abstracts/
   cfp: '2023-09-06 23:59:00'
   timezone: Europe/Zurich
   place: Online
@@ -5607,7 +6004,7 @@
 - conference: PyCon South Africa
   alt_name: PyCon ZA
   year: 2023
-  link: https://za.pycon.org/
+  link: https://web.archive.org/web/20230924023315/https://za.pycon.org/
   cfp_link: https://web.archive.org/web/20231004163314/https://za.pycon.org/talks/how-to-submit-a-talk/
   cfp: '2023-08-18 23:59:00'
   tutorial_deadline: '2023-08-18 23:59:00'
@@ -5690,7 +6087,7 @@
 
 - conference: Swiss Python Summit
   year: 2023
-  link: https://python-summit.ch/
+  link: https://web.archive.org/web/20230925040219/https://python-summit.ch/
   cfp_link: https://web.archive.org/web/20230602211338/https://www.python-summit.ch/cfp/
   cfp: '2023-07-01 23:59:00'
   timezone: Europe/Zurich
@@ -5806,7 +6203,7 @@
 - conference: PyCon Estonia
   alt_name: PyCon EE
   year: 2023
-  link: https://pycon.ee/
+  link: https://web.archive.org/web/20230406000828/https://pycon.ee/
   cfp_link: https://pyconestonia.typeform.com/to/hBOEtTQ3
   cfp: '2023-05-09 23:59:59'
   tutorial_deadline: '2023-05-09 23:59:00'
@@ -6000,7 +6397,7 @@
 
 - conference: PyHEP.dev
   year: 2023
-  link: https://indico.cern.ch/event/1234156/
+  link: https://web.archive.org/web/20230526201716/https://indico.cern.ch/event/1234156/
   cfp_link: https://indico.cern.ch/event/1234156/abstracts/
   cfp: '2023-07-23 00:59:00'
   timezone: America/New_York
@@ -6286,6 +6683,21 @@
     latitude: 47.6038321
     longitude: -122.330062
 
+- conference: PyCon US Maintainer Summit
+  alt_name: PyCon US Maintainers Summit
+  year: 2023
+  link: https://pycon-archive.python.org/2023/events/maintainers-summit/
+  cfp: TBA
+  place: Salt Lake City, USA
+  start: 2023-04-21
+  end: 2023-04-21
+  sub: PY
+  note: Alongside PyCon US
+  location:
+  - title: PyCon US Maintainer Summit 2023
+    latitude: 40.7596198
+    longitude: -111.886797
+
 - conference: PyCon US
   year: 2023
   link: https://us.pycon.org/2023/
@@ -6520,6 +6932,7 @@
 - conference: PyData Tel Aviv
   year: 2022
   link: https://web.archive.org/web/20221203190353/http://pydata.org/telaviv2022/
+  cfp_link: https://pydata.org/telaviv2022/present/
   cfp: '2022-09-12 23:59:00'
   timezone: Asia/Jerusalem
   place: Tel Aviv, Israel
@@ -6648,13 +7061,13 @@
 - conference: PyCon Sweden
   alt_name: PyCon SE
   year: 2022
-  link: http://pycon.se/
+  link: https://web.archive.org/web/20221018220405/http://pycon.se/
   cfp: '2022-09-11 23:59:59'
   timezone: Europe/Stockholm
   place: Stockholm, Sweden
   start: 2022-11-03
   end: 2022-11-04
-  sponsor: https://pycon.se/#sponsorship
+  sponsor: https://web.archive.org/web/20221018220405/https://pycon.se/#sponsorship
   sub: PY
   location:
   - title: PyCon Sweden 2022
@@ -6793,7 +7206,7 @@
 - conference: PyCon South Africa
   alt_name: PyCon ZA
   year: 2022
-  link: https://za.pycon.org/
+  link: https://web.archive.org/web/20221004100159/https://za.pycon.org/
   cfp: '2022-08-19 23:59:00'
   place: Durban, South Africa
   start: 2022-10-13
@@ -6951,7 +7364,7 @@
 
 - conference: PyHEP
   year: 2022
-  link: https://indico.cern.ch/event/1150631/
+  link: https://web.archive.org/web/20220930221412/https://indico.cern.ch/event/1150631/
   cfp: '2022-08-17 23:59:00'
   place: Online
   start: 2022-09-12
@@ -7291,9 +7704,9 @@
   year: 2022
   link: https://pycamp.es/
   cfp: '2022-03-15 23:59:00'
-  place: Girona, Spain
+  place: Vilablareix, Spain
   start: 2022-04-15
-  end: 2022-04-19
+  end: 2022-04-18
   sub: CAMP
   location:
   - title: PyCamp España 2022
@@ -7554,6 +7967,21 @@
   end: 2021-11-25
   sub: PY
   note: No formal CfP, but you can submit a talk proposal via the website
+
+- conference: PyCon mini Shizuoka
+  year: 2021
+  link: https://shizuoka.pycon.jp/2021
+  cfp: TBA
+  place: Fujieda, Japan
+  extra_places:
+  - Online
+  start: 2021-11-20
+  end: 2021-11-20
+  sub: PY
+  location:
+  - title: PyCon mini Shizuoka 2021
+    latitude: 34.8674167
+    longitude: 138.2577222
 
 - conference: PyCamp Argentina
   year: 2021
@@ -7880,7 +8308,7 @@
 
 - conference: PyHEP
   year: 2021
-  link: https://indico.cern.ch/event/1019958/
+  link: https://web.archive.org/web/20210531231623/https://indico.cern.ch/event/1019958/
   cfp: '2021-06-09 23:59:00'
   place: Online
   start: 2021-07-05
@@ -8008,7 +8436,10 @@
   place: Online
   start: 2021-02-19
   end: 2021-02-21
-  sponsor: https://2021.pycascades.com/sponsors/become-a-sponsor/
+  sponsor: https://2021.pycascades.com/become-a-sponsor/
+  finaid: https://2021.pycascades.com/grants/
+  coc: https://2021.pycascades.com/code-of-conduct/
+  twitter: pyCascades
   sub: PY
 
 - conference: PyCon Iran
@@ -8617,7 +9048,7 @@
 
 - conference: PyHEP
   year: 2020
-  link: https://indico.cern.ch/event/882824/
+  link: https://web.archive.org/web/20200720180241/https://indico.cern.ch/event/882824/
   cfp: '2020-06-22 16:59:00'
   place: Online
   start: 2020-07-13
@@ -8847,6 +9278,16 @@
     latitude: 36.1622767
     longitude: -86.7742984
 
+- conference: PyCon mini Shizuoka
+  year: 2020
+  link: https://shizuoka.pycon.jp/2020
+  cfp: '2019-11-24 23:59:00'
+  cfp_ext: '2019-12-08 23:59:00'
+  place: Online
+  start: 2020-02-29
+  end: 2020-02-29
+  sub: PY
+
 - conference: PyBeach
   year: 2020
   link: https://web.archive.org/web/20200320222337/https://2020.pybeach.org/
@@ -8916,1461 +9357,3 @@
   - title: FOSDEM 2020
     latitude: 50.8465573
     longitude: 4.351697
-
-- conference: Python fwdays
-  year: 2019
-  link: https://fwdays.com/en/event/python-fwdays-Online-conference
-  cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSde6NvTplJa_S8AwDYbXPHqCrUDlEGvaq_78xD2VyPgV6Cz6g/viewform
-  cfp: '2019-11-28 23:59:00'
-  place: Online
-  start: 2019-12-14
-  end: 2019-12-14
-  sponsor: https://fwdays.com/en/page/partners-offer
-  coc: https://fwdays.com/en/page/code-of-conduct
-  sub: PY
-  location:
-  - title: Python fwdays 2019
-    latitude: 50.6215011
-    longitude: 30.460508167757546
-
-- conference: PyCon Tanzania
-  alt_name: Python Tanzania Conference
-  year: 2019
-  link: https://web.archive.org/web/20211206213536/https://pycon.or.tz/2019/
-  cfp_link: https://web.archive.org/web/20211206194319/https://pycon.or.tz/2019/speak/
-  cfp: '2019-11-06 23:59:00'
-  place: Dar Es Salaam, Tanzania
-  start: 2019-12-10
-  end: 2019-12-11
-  sub: PY
-  location:
-  - title: PyCon Tanzania 2019
-    latitude: -6.8160837
-    longitude: 39.2803583
-
-- conference: PyConf Hyderabad
-  year: 2019
-  link: https://pyconf.hydpy.org/2019/
-  cfp_link: https://web.archive.org/web/20200806092040/https://papercall.io/pyconf-hyderabad2019
-  cfp: '2019-11-07 18:29:00'
-  timezone: UTC
-  place: Hyderabad, India
-  start: 2019-12-07
-  end: 2019-12-08
-  sub: PY
-  location:
-  - title: PyConf Hyderabad 2019
-    latitude: 17.4454957
-    longitude: 78.34854697544472
-
-- conference: PyData Austin
-  year: 2019
-  link: https://web.archive.org/web/20191018232928/https://pydata.org/austin2019/
-  cfp: '2019-10-20 23:59:00'
-  place: Austin, USA
-  start: 2019-12-07
-  end: 2019-12-08
-  sub: DATA
-  location:
-  - title: PyData Austin 2019
-    latitude: 30.2711286
-    longitude: -97.7436995
-
-- conference: PyData Los Angeles
-  year: 2019
-  link: https://web.archive.org/web/20200116192652/https://pydata.org/la2019/
-  cfp: '2019-08-15 23:59:00'
-  place: Los Angeles, USA
-  start: 2019-12-03
-  end: 2019-12-05
-  sub: DATA
-  location:
-  - title: PyData Los Angeles 2019
-    latitude: 34.0536909
-    longitude: -118.242766
-
-- conference: SciPy India
-  year: 2019
-  link: https://web.archive.org/web/20191005212148/http://scipy.in/2019
-  cfp: '2019-10-25 23:59:00'
-  place: Mumbai, India
-  start: 2019-11-29
-  end: 2019-11-30
-  sub: SCIPY
-  location:
-  - title: SciPy India 2019
-    latitude: 18.9733536
-    longitude: 72.82810491917377
-
-- conference: PyData Eindhoven
-  year: 2019
-  link: https://web.archive.org/web/20191018232946/https://pydata.org/eindhoven2019/
-  cfp: '2019-05-13 23:59:00'
-  timezone: Europe/Amsterdam
-  place: Eindhoven, Netherlands
-  start: 2019-11-29
-  end: 2019-11-30
-  sub: DATA
-  location:
-  - title: PyData Eindhoven 2019
-    latitude: 51.4383999131
-    longitude: 5.46712979814
-
-- conference: PyCon Indonesia
-  alt_name: PyCon ID
-  year: 2019
-  link: https://web.archive.org/web/20190906181415/http://pycon.id/
-  cfp: '2019-10-31 23:10:00'
-  timezone: UTC
-  place: Surabaya, Indonesia
-  start: 2019-11-23
-  end: 2019-11-23
-  sub: PY
-  location:
-  - title: PyCon Indonesia 2019
-    latitude: -7.2459717
-    longitude: 112.7378266
-
-- conference: AfroPython Conf
-  year: 2019
-  link: https://web.archive.org/web/20191206191405/https://afropython.org/
-  cfp_link: https://forms.gle/Ew1T24SEMQcXivfb7
-  cfp: '2019-10-15 23:59:59'
-  place: Porto Alegre, Brazil
-  start: 2019-11-23
-  end: 2019-11-24
-  sub: PY
-  location:
-  - title: AfroPython Conf 2019
-    latitude: -30.0324999
-    longitude: -51.2303767
-
-- conference: PyCon Canada
-  year: 2019
-  link: https://2019.pycon.ca/
-  cfp_link: https://web.archive.org/web/20190503000520/http://cfp.pycon.ca/
-  cfp: '2019-08-31 23:59:00'
-  tutorial_deadline: '2019-08-31 23:59:00'
-  place: Toronto, Canada
-  start: 2019-11-16
-  end: 2019-11-20
-  sub: PY
-  location:
-  - title: PyCon Canada 2019
-    latitude: 43.6534817
-    longitude: -79.3839347
-
-- conference: PyData Cambridge
-  year: 2019
-  link: https://web.archive.org/web/20191001220034/https://cambridgespark.com/pydata-cambridge-2019/
-  cfp: '2019-09-29 23:59:59'
-  place: Cambridge, UK
-  start: 2019-11-15
-  end: 2019-11-17
-  sub: DATA
-  location:
-  - title: PyData Cambridge 2019
-    latitude: 52.2055314
-    longitude: 0.1186637
-
-- conference: PyData NYC
-  year: 2019
-  link: https://pydata.org/nyc2019/
-  cfp_link: https://web.archive.org/web/20190818194522/https://pydata.org/nyc2019/cfp/
-  cfp: '2019-08-15 23:59:00'
-  timezone: America/New_York
-  place: New York, USA
-  start: 2019-11-04
-  end: 2019-11-06
-  sub: DATA
-  location:
-  - title: PyData NYC 2019
-    latitude: 40.7127281
-    longitude: -74.0060152
-
-- conference: North Bay Python
-  year: 2019
-  link: https://web.archive.org/web/20190918022448/https://2019.northbaypython.org/
-  cfp: '2019-08-16 23:59:00'
-  place: Petaluma, USA
-  start: 2019-11-02
-  end: 2019-11-03
-  sub: PY
-  location:
-  - title: North Bay Python 2019
-    latitude: 38.2325829
-    longitude: -122.636465
-
-- conference: Piter Py
-  alt_name: PiterPy
-  year: 2019
-  link: https://web.archive.org/web/20190628045535/https://piterpy.com/en/
-  cfp: '2019-06-30 23:59:00'
-  place: Saint Petersburg, Russia
-  start: 2019-11-01
-  end: 2019-11-01
-  sub: PY
-  location:
-  - title: Piter Py 2019
-    latitude: 59.9606739
-    longitude: 30.1586551
-
-- conference: PyCon France
-  alt_name: PyCon FR
-  year: 2019
-  link: https://web.archive.org/web/20191106161538/https://www.pycon.fr/2019/
-  cfp_link: https://web.archive.org/web/20190925024501/https://cfp-2019.pycon.fr/
-  cfp: '2019-09-30 23:59:00'
-  place: Bordeaux, France
-  start: 2019-10-31
-  end: 2019-11-03
-  sub: PY
-  location:
-  - title: PyCon France 2019
-    latitude: 44.841225
-    longitude: -0.5800364
-
-- conference: DjangoCong
-  alt_name: Rencontres django
-  year: 2019
-  link: https://web.archive.org/web/20190917132734/http://rencontres.django-fr.org/2018/
-  cfp: '2019-09-30 23:59:00'
-  place: Lille, France
-  start: 2019-10-31
-  end: 2019-11-03
-  sub: WEB
-  location:
-  - title: DjangoCong 2019
-    latitude: 50.6365654
-    longitude: 3.0635282
-
-- conference: PyCon Sweden
-  alt_name: PyCon SE
-  year: 2019
-  link: https://web.archive.org/web/20191112163923/https://www.pycon.se/
-  cfp_link: https://forms.gle/hZWhUePsHB34xtUM9
-  cfp: '2019-09-13 23:59:00'
-  tutorial_deadline: '2019-09-13 23:59:00'
-  place: Stockholm, Sweden
-  start: 2019-10-31
-  end: 2019-11-02
-  sponsor: https://web.archive.org/web/20191025124100/http://www.pycon.se/sponsorship.html
-  sub: PY
-  location:
-  - title: PyCon Sweden 2019
-    latitude: 59.3251172
-    longitude: 18.0710935
-
-- conference: Python Brasil
-  alt_name: PythonBrasil[15]
-  year: 2019
-  link: https://web.archive.org/web/20190615021525/https://2019.pythonbrasil.org.br/
-  cfp: '2019-08-05 23:59:00'
-  place: Ribeirão Preto, Brazil
-  start: 2019-10-23
-  end: 2019-10-28
-  sponsor: https://2019.pythonbrasil.org.br/assets/pdfs/sponsorship_plan.pdf
-  sub: PY
-  location:
-  - title: Python Brasil 2019
-    latitude: -21.1776315
-    longitude: -47.8100983
-
-- conference: Plone Conference
-  year: 2019
-  link: https://2019.ploneconf.org/
-  cfp: '2019-10-15 23:59:00'
-  place: Ferrara, Italy
-  start: 2019-10-21
-  end: 2019-10-27
-  sub: WEB
-  location:
-  - title: Plone Conference 2019
-    latitude: 44.766764249999994
-    longitude: 11.827938995640167
-
-- conference: PyDay Barcelona
-  year: 2019
-  link: https://web.archive.org/web/20200513113600/http://pybcn.org/pyday-bcn-2019/
-  cfp_link: https://web.archive.org/web/20200513113819/https://pybcn.org/call-for-proposals/
-  cfp: None
-  place: Barcelona, Spain
-  start: 2019-10-19
-  end: 2019-10-19
-  sub: DAY
-  location:
-  - title: PyDay Barcelona 2019
-    latitude: 41.3828939
-    longitude: 2.1774322
-
-- conference: PyDay Mexico
-  year: 2019
-  link: https://web.archive.org/web/20190505175944/http://pythonday.mx/
-  cfp_link: https://papercall.io/pythondaymx2019
-  cfp: '2019-09-27 23:59:00'
-  tutorial_deadline: '2019-09-27 23:59:00'
-  place: Mexico City, Mexico
-  start: 2019-10-18
-  end: 2019-10-19
-  sub: DAY
-  location:
-  - title: PyDay Mexico 2019
-    latitude: 19.4326296
-    longitude: -99.1331785
-
-- conference: PyHEP
-  year: 2019
-  link: https://web.archive.org/web/20191014132827/https://indico.cern.ch/event/833895/
-  cfp: None
-  place: Abingdon, UK
-  start: 2019-10-16
-  end: 2019-10-18
-  sub: SCIPY
-  location:
-  - title: PyHEP 2019
-    latitude: 51.6714842
-    longitude: -1.2779715
-
-- conference: PyCode Conference
-  year: 2019
-  link: https://web.archive.org/web/20190801205817/https://pycode-conference.org/
-  cfp_link: https://web.archive.org/web/20190706074128/https://pycode-conference.org/#section-C4P
-  cfp: '2019-06-26 23:59:00'
-  place: Gdansk, Poland
-  start: 2019-10-14
-  end: 2019-10-16
-  sub: PY
-  location:
-  - title: PyCode Conference 2019
-    latitude: 54.3706858
-    longitude: 18.61298210330077
-
-- conference: PyCon mini Hiroshima
-  year: 2019
-  link: https://hiroshima.pycon.jp/2019/
-  cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSdIebD2ijyIFFKAtlR-iYiYWs8kPbP8ZMXNSaw0iiXeC57szA/viewform
-  cfp: '2019-09-01 23:59:00'
-  place: Hiroshima, Japan
-  start: 2019-10-12
-  end: 2019-10-12
-  sub: PY
-  location:
-  - title: PyCon mini Hiroshima 2019
-    latitude: 34.3917241
-    longitude: 132.4517589
-
-- conference: PyCon Ireland
-  alt_name: PyCon IE
-  year: 2019
-  link: https://web.archive.org/web/20191029092941/http://python.ie/pycon-2019/
-  cfp_link: https://web.archive.org/web/20191029123236/http://python.ie/pycon-2019/call-proposals/
-  cfp: '2019-08-11 23:59:59'
-  timezone: Europe/Dublin
-  place: Dublin, Ireland
-  start: 2019-10-12
-  end: 2019-10-13
-  sub: PY
-  location:
-  - title: PyCon Ireland 2019
-    latitude: 53.3498006
-    longitude: -6.2602964
-
-- conference: PyCon Pakistan
-  year: 2019
-  link: https://web.archive.org/web/20191016171256/http://pycon.pk/
-  cfp: '2019-08-01 23:59:00'
-  place: Karachi, Pakistan
-  start: 2019-10-12
-  end: 2019-10-12
-  twitter: PyConPK
-  sub: PY
-  location:
-  - title: PyCon Pakistan 2019
-    latitude: 24.8546842
-    longitude: 67.0207055
-
-- conference: PyCon India
-  year: 2019
-  link: https://in.pycon.org/2019/
-  cfp: '2019-07-01 23:59:00'
-  timezone: Asia/Kolkata
-  place: Chennai, India
-  start: 2019-10-12
-  end: 2019-10-16
-  sub: PY
-  location:
-  - title: PyCon India 2019
-    latitude: 13.0836939
-    longitude: 80.270186
-
-- conference: PyCon Singapore
-  year: 2019
-  link: https://web.archive.org/web/20190406120434/https://pycon.sg/
-  cfp: '2019-09-01 23:59:00'
-  place: Singapore, Singapore
-  start: 2019-10-10
-  end: 2019-10-12
-  sub: PY
-  location:
-  - title: PyCon Singapore 2019
-    latitude: 1.2899175
-    longitude: 103.8519072
-
-- conference: PyCon South Africa
-  alt_name: PyCon ZA
-  year: 2019
-  link: https://web.archive.org/web/20191008045812/https://za.pycon.org/
-  cfp_link: https://2019.za.pycon.org/archived/submit-talk/
-  cfp: '2019-08-30 23:59:00'
-  place: Johannesburg, South Africa
-  start: 2019-10-09
-  end: 2019-10-13
-  sub: PY
-  location:
-  - title: PyCon South Africa 2019
-    latitude: -26.205
-    longitude: 28.049722
-
-- conference: PyCon Germany & PyData Berlin
-  alt_name: PyCon DE & PyData Berlin
-  year: 2019
-  link: https://2019.pycon.de/
-  cfp_link: https://2019.pycon.de/call-for-proposals/
-  cfp: '2019-06-09 23:59:59'
-  timezone: UTC
-  place: Berlin, Germany
-  start: 2019-10-09
-  end: 2019-10-13
-  sponsor: https://web.archive.org/web/20191018014230/https://de.pycon.org/sponsors
-  finaid: https://2019.pycon.de/financial-aid/
-  coc: https://2019.pycon.de/code-of-conduct/
-  twitter: PyConDE
-  sub: PY,DATA
-  location:
-  - title: PyCon Germany & PyData Berlin 2019
-    latitude: 52.5170365
-    longitude: 13.3888599
-
-- conference: SciPy Latin America
-  year: 2019
-  link: https://web.archive.org/web/20200112191236/http://conf.scipyla.org/en/
-  cfp_link: https://docs.google.com/forms/d/e/1FAIpQLSd9HVivE4bJKMqfi1jAD8SPBn-ra8kECMNpngBo1mziXtV-Nw/viewform
-  cfp: '2019-08-30 23:59:00'
-  place: Bogota, Colombia
-  start: 2019-10-08
-  end: 2019-10-10
-  sub: SCIPY
-  location:
-  - title: SciPy Latin America 2019
-    latitude: 4.6529539
-    longitude: -74.0835643
-
-- conference: PyGotham TV
-  year: 2019
-  link: https://web.archive.org/web/20190927181741/https://2019.pygotham.org/
-  cfp_link: https://web.archive.org/web/20190716203150/https://cfp.pygotham.org/
-  cfp: '2019-05-12 23:59:00'
-  place: New York, USA
-  start: 2019-10-04
-  end: 2019-10-05
-  sponsor: https://web.archive.org/web/20191117081327/https://2019.pygotham.org/sponsors/prospectus/
-  coc: https://2019.pygotham.org/about/code-of-conduct/
-  sub: PY
-  location:
-  - title: PyGotham TV 2019
-    latitude: 40.7127281
-    longitude: -74.0060152
-
-- conference: PyCon Spain
-  alt_name: PyCon ES
-  year: 2019
-  link: https://web.archive.org/web/20200213214517/https://2019.es.pycon.org/
-  cfp_link: https://web.archive.org/web/20221225060854/https://easychair.org/cfp/pycones2019
-  cfp: '2019-05-10 23:59:00'
-  place: Alicante, Spain
-  start: 2019-10-04
-  end: 2019-10-06
-  sub: PY
-  location:
-  - title: PyCon Spain 2019
-    latitude: 38.3436365
-    longitude: -0.4881708
-
-- conference: PyCon Balkan
-  year: 2019
-  link: https://web.archive.org/web/20200124104208/https://conference.pyconbalkan.com/
-  cfp_link: https://web.archive.org/web/20201021110639/https://sessionize.com/pycon-balkan-2019/
-  cfp: '2019-07-15 23:59:00'
-  tutorial_deadline: '2019-07-15 23:59:00'
-  place: Belgrade, Serbia
-  start: 2019-10-03
-  end: 2019-10-05
-  sponsor: https://web.archive.org/web/20191011102949/https://www.pyconbalkan.com/faq
-  coc: https://web.archive.org/web/20191011102932/https://pyconbalkan.com/coc
-  twitter: pyconblkn
-  sub: PY
-  location:
-  - title: PyCon Balkan 2019
-    latitude: 44.8178131
-    longitude: 20.4568974
-
-- conference: PyCon Estonia
-  alt_name: PyCon EE
-  year: 2019
-  link: https://web.archive.org/web/20190724094325/https://pycon.ee/
-  cfp: '2019-04-01 23:59:00'
-  place: Tallinn, Estonia
-  start: 2019-10-03
-  end: 2019-10-03
-  sub: PY
-  location:
-  - title: PyCon Estonia 2019
-    latitude: 59.4372155
-    longitude: 24.7453688
-
-- conference: PyData Cordoba
-  year: 2019
-  link: https://web.archive.org/web/20191103174430/https://pydata.org/cordoba2019/
-  cfp: '2019-06-30 23:59:59'
-  place: Cordoba, Argentina
-  start: 2019-09-27
-  end: 2019-09-30
-  sub: DATA
-  location:
-  - title: PyData Cordoba 2019
-    latitude: -31.4166867
-    longitude: -64.1834193
-
-- conference: DjangoCon US
-  year: 2019
-  link: https://web.archive.org/web/20191006102647/https://2019.djangocon.us/
-  cfp: '2019-05-20 23:59:00'
-  place: San Diego, USA
-  start: 2019-09-22
-  end: 2019-09-27
-  sub: WEB
-  location:
-  - title: DjangoCon US 2019
-    latitude: 32.7174202
-    longitude: -117.1627728
-
-- conference: PyCon China
-  year: 2019
-  link: https://cn.pycon.org/2019/en/
-  cfp: '2019-08-10 23:59:00'
-  place: Shanghai, China
-  extra_places:
-  - Beijing, China
-  - Hangzhou, China
-  - Shenzhen, China
-  - Chengou, China
-  - Nanning, China
-  start: 2019-09-21
-  end: 2019-09-22
-  sub: PY
-  location:
-  - title: PyCon China 2019
-    latitude: 31.2323437
-    longitude: 121.4691024
-  - title: PyCon China 2019
-    latitude: 40.190632
-    longitude: 116.412144
-  - title: PyCon China 2019
-    latitude: 30.2489634
-    longitude: 120.2052342
-  - title: PyCon China 2019
-    latitude: 22.5445741
-    longitude: 114.0545429
-  - title: PyCon China 2019
-    latitude: 34.127
-    longitude: 105.422
-  - title: PyCon China 2019
-    latitude: 22.8193063
-    longitude: 108.3627211
-
-- conference: PyCon Taiwan
-  alt_name: PyCon TW
-  year: 2019
-  link: https://tw.pycon.org/2019/en-us/
-  cfp_link: https://web.archive.org/web/20200814150723/https://tw.pycon.org/2019/en-us/events/talks/
-  cfp: '2019-04-14 23:59:00'
-  place: Taipei, Taiwan
-  start: 2019-09-20
-  end: 2019-09-22
-  sponsor: https://web.archive.org/web/20200814143440/https://tw.pycon.org/2019/en-us/sponsor/sponsor/
-  sub: PY
-  location:
-  - title: PyCon Taiwan 2019
-    latitude: 25.0375198
-    longitude: 121.5636796
-
-- conference: PyCon Japan
-  alt_name: PyCon JP
-  year: 2019
-  link: https://pycon.jp/2019/
-  cfp_link: https://papercall.io/pyconjp2019
-  cfp: '2019-06-02 23:59:00'
-  place: Tokyo, Japan
-  start: 2019-09-16
-  end: 2019-09-17
-  sponsor: https://web.archive.org/web/20191107125024/https://docs.google.com/forms/d/e/1FAIpQLScTCSXE3VsdjHZbxt3QOJbRLNEFjXBDKZxjX6Z2uwWqoT3rYg/closedform
-  sub: PY
-  location:
-  - title: PyCon Japan 2019
-    latitude: 35.718741949999995
-    longitude: 139.73118058112317
-
-- conference: PyCon UK
-  year: 2019
-  link: https://web.archive.org/web/20190905015126/http://2019.pyconuk.org/
-  cfp_link: https://web.archive.org/web/20190517080333/https://2019.pyconuk.org/call-proposals/
-  cfp: '2019-06-07 17:00:00'
-  timezone: Europe/London
-  place: Cardiff, UK
-  start: 2019-09-13
-  end: 2019-09-17
-  sub: PY
-  location:
-  - title: PyCon UK 2019
-    latitude: 51.4816546
-    longitude: -3.1791934
-
-- conference: PyColorado
-  year: 2019
-  link: https://web.archive.org/web/20190408160659/https://pycolorado.org/
-  cfp_link: https://web.archive.org/web/20200809143958/https://www.papercall.io/pycolorado
-  cfp: '2019-05-17 12:05:00'
-  timezone: UTC
-  place: Denver, USA
-  start: 2019-09-07
-  end: 2019-09-08
-  sub: PY
-  location:
-  - title: PyColorado 2019
-    latitude: 39.7392364
-    longitude: -104.984862
-
-- conference: Flask Conf Brasil
-  year: 2019
-  link: https://web.archive.org/web/20191207191746/https://2019.flask.python.org.br/
-  cfp_link: https://web.archive.org/web/20190630125719/https://speakerfight.com/events/flaskconf-2019/
-  cfp: '2019-07-31 23:55:00'
-  place: Florianópolis, Brazil
-  start: 2019-09-06
-  end: 2019-09-08
-  sub: WEB
-  location:
-  - title: Flask Conf Brasil 2019
-    latitude: -27.5973002
-    longitude: -48.5496098
-
-- conference: EuroSciPy
-  year: 2019
-  link: https://web.archive.org/web/20191105204223/https://www.euroscipy.org/2019/
-  cfp_link: https://web.archive.org/web/20190401033830/https://pretalx.com/euroscipy-2019/
-  cfp: '2019-04-28 23:59:59'
-  tutorial_deadline: '2019-05-12 23:59:00'
-  timezone: Europe/Madrid
-  place: Bilbao, Spain
-  start: 2019-09-02
-  end: 2019-09-07
-  sponsor: https://web.archive.org/web/20191112144705/https://www.euroscipy.org/2019/sponsors.html
-  sub: SCIPY
-  location:
-  - title: EuroSciPy 2019
-    latitude: 43.2630018
-    longitude: -2.9350039
-
-- conference: PyCon Latin America
-  alt_name: PyCon LatAm
-  year: 2019
-  link: https://web.archive.org/web/20190829043747/https://www.pylatam.org/
-  cfp_link: https://web.archive.org/web/20201027035946/https://www.papercall.io/pyconlatam
-  cfp: '2019-05-31 23:59:00'
-  place: Puerto Vallarta, Mexico
-  start: 2019-08-29
-  end: 2019-08-31
-  sub: PY
-  location:
-  - title: PyCon Latin America 2019
-    latitude: 20.6407176
-    longitude: -105.220306
-
-- conference: Python Web Conference
-  year: 2019
-  link: https://web.archive.org/web/20191220043242/https://2019.indypy.org/webconf/
-  cfp_link: https://web.archive.org/web/20210922133652/https://www.papercall.io/indypy-web-conf-2019
-  cfp: '2019-07-19 05:07:00'
-  timezone: UTC
-  place: Online
-  start: 2019-08-23
-  end: 2019-08-23
-  sub: WEB
-
-- conference: Kiwi PyCon
-  alt_name: Kiwi PyCon X
-  year: 2019
-  link: https://web.archive.org/web/20190616093942/https://python.nz/
-  cfp: '2019-06-23 23:59:00'
-  place: Wellington, New Zealand
-  start: 2019-08-23
-  end: 2019-08-25
-  sub: PY
-  location:
-  - title: Kiwi PyCon 2019
-    latitude: -41.2887953
-    longitude: 174.7772114
-
-- conference: PyBay
-  year: 2019
-  link: https://web.archive.org/web/20190815015012/http://pybay.com/
-  cfp_link: https://pybay2019cfp.hubb.me/
-  cfp: '2019-05-12 23:59:00'
-  tutorial_deadline: '2019-05-12 23:59:00'
-  place: San Francisco, USA
-  start: 2019-08-15
-  end: 2019-08-19
-  sub: PY
-  location:
-  - title: PyBay 2019
-    latitude: 37.7681571
-    longitude: -122.392929
-
-- conference: PyCon South Korea
-  alt_name: PyCon Korea
-  year: 2019
-  link: http://web.archive.org/web/20190403222443/https://www.pycon.kr/2019/
-  cfp: '2019-04-19 23:59:00'
-  cfp_ext: '2019-04-26 23:59:00'
-  place: Seoul, South Korea
-  start: 2019-08-15
-  end: 2019-08-18
-  sub: PY
-  location:
-  - title: PyCon South Korea 2019
-    latitude: 37.5534363
-    longitude: 126.9697994
-
-- conference: PyCon Africa
-  year: 2019
-  link: https://web.archive.org/web/20190905014317/https://africa.pycon.org/
-  cfp_link: https://web.archive.org/web/20190528155625/https://africa.pycon.org/speaking/
-  cfp: '2019-06-01 23:59:00'
-  tutorial_deadline: '2019-06-01 23:59:00'
-  place: Accra, Ghana
-  start: 2019-08-06
-  end: 2019-08-10
-  sponsor: https://web.archive.org/web/20200408054059/https://africa.pycon.org/sponsor/
-  sub: PY
-  location:
-  - title: PyCon Africa 2019
-    latitude: 5.5571096
-    longitude: -0.2012376
-
-- conference: PyCon Amazônia
-  year: 2019
-  link: https://web.archive.org/web/20200116144142/https://amazonia.python.org.br/
-  cfp_link: https://web.archive.org/web/20220902154029/https://speakerfight.com/events/3a-pycon-amazonia-2019-porto-velhoro/
-  cfp: '2019-07-31 23:55:00'
-  place: Porto Velho, Brazil
-  start: 2019-08-03
-  end: 2019-08-04
-  sub: PY
-  location:
-  - title: PyCon Amazônia 2019
-    latitude: -8.7494525
-    longitude: -63.8735438
-
-- conference: PyData Delhi
-  alt_name: Pydata New Delhi
-  year: 2019
-  link: https://web.archive.org/web/20190818153520/http://pydata.org/delhi2019/
-  cfp: '2019-06-30 23:59:00'
-  place: New Delhi, India
-  start: 2019-08-03
-  end: 2019-08-04
-  sub: DATA
-  location:
-  - title: PyData Delhi 2019
-    latitude: 28.6138954
-    longitude: 77.2090057
-
-- conference: PyCon Australia
-  alt_name: PyCon AU
-  year: 2019
-  link: https://web.archive.org/web/20190808014405/https://2019.pycon-au.org/
-  cfp: '2019-05-05 23:59:00'
-  place: Sydney, Australia
-  start: 2019-08-02
-  end: 2019-08-06
-  sponsor: https://web.archive.org/web/20190426053748/https://2019.pycon-au.org/sponsor/
-  sub: PY
-  location:
-  - title: PyCon Australia 2019
-    latitude: -33.8751704
-    longitude: 151.19974848099355
-
-- conference: DjangoCon Australia
-  alt_name: DjangoCon AU
-  year: 2019
-  link: https://web.archive.org/web/20190801103059/https://2019.djangocon.com.au/
-  cfp: '2019-05-05 23:59:00'
-  place: Sydney, Australia
-  start: 2019-08-02
-  end: 2019-08-02
-  sub: WEB
-  note: Specialist track at PyCon Australia
-  location:
-  - title: DjangoCon Australia 2019
-    latitude: -33.8751704
-    longitude: 151.19974848099355
-
-- conference: Python in Astronomy
-  year: 2019
-  link: https://openastronomy.org/pyastro/2019/
-  cfp: '2019-01-31 23:59:00'
-  place: Baltimore, USA
-  start: 2019-07-29
-  end: 2019-08-02
-  sub: DATA
-  location:
-  - title: Python in Astronomy 2019
-    latitude: 39.2908816
-    longitude: -76.610759
-
-- conference: PyOhio
-  year: 2019
-  link: https://web.archive.org/web/20190725015606/https://www.pyohio.org/2019/
-  cfp_link: https://pyohio.org/cfp
-  cfp: '2019-05-12 23:59:00'
-  tutorial_deadline: '2019-05-12 23:59:00'
-  place: Columbus, USA
-  start: 2019-07-27
-  end: 2019-07-28
-  sponsor: https://pyohio.org/2019/sponsorship
-  coc: https://www.pyohio.org/2019/about/code-of-conduct
-  sub: PY
-  location:
-  - title: PyOhio 2019
-    latitude: 39.9622601
-    longitude: -83.0007065
-
-- conference: Wagtail Space US
-  year: 2019
-  link: https://web.archive.org/web/20190617195844/https://us.wagtail.space/
-  cfp: None
-  place: Philadelphia, USA
-  start: 2019-07-25
-  end: 2019-07-26
-  mastodon: https://fosstodon.org/@wagtail
-  sub: WEB
-  location:
-  - title: Wagtail Space US 2019
-    latitude: 39.9533
-    longitude: -75.198
-
-- conference: Python Nordeste
-  year: 2019
-  link: https://web.archive.org/web/20210414205846/https://2019.pythonnordeste.org/
-  cfp: '2019-05-07 23:00:00'
-  timezone: America/Recife
-  place: Recife, Brazil
-  start: 2019-07-19
-  end: 2019-07-21
-  twitter: pythonnordeste
-  sub: PY
-  location:
-  - title: Python Nordeste 2019
-    latitude: -8.05389
-    longitude: -34.88111
-
-- conference: PyData London
-  year: 2019
-  link: https://web.archive.org/web/20190405192005/http://pydata.org/london2019/
-  cfp: '2019-04-19 23:59:00'
-  place: London, UK
-  start: 2019-07-12
-  end: 2019-07-15
-  sub: DATA
-  location:
-  - title: PyData London 2019
-    latitude: 51.5074456
-    longitude: -0.1277653
-
-- conference: EuroPython
-  year: 2019
-  link: https://web.archive.org/web/20190711015008/https://ep2019.europython.eu/
-  cfp: '2019-05-12 23:59:59'
-  timezone: Europe/Zurich
-  place: Basel, Switzerland
-  start: 2019-07-08
-  end: 2019-07-14
-  sub: PY
-  location:
-  - title: EuroPython 2019
-    latitude: 47.3615882
-    longitude: 7.354445
-
-- conference: SciPy US
-  alt_name: SciPy
-  year: 2019
-  link: https://web.archive.org/web/20190710161403/https://www.scipy2019.scipy.org/
-  cfp: '2019-02-15 23:59:00'
-  timezone: America/Chicago
-  place: Austin, US
-  start: 2019-07-08
-  end: 2019-07-14
-  sub: SCIPY
-  location:
-  - title: SciPy US 2019
-    latitude: 30.2711286
-    longitude: -97.7436995
-
-- conference: Caipyra
-  year: 2019
-  link: https://web.archive.org/web/20190717090447/http://caipyra.python.org.br/
-  cfp: Cancelled
-  place: São Carlos, Brazil
-  start: 2019-07-07
-  end: 2019-07-11
-  sub: PY
-  note: Cancelled due to COVID-19
-  location:
-  - title: Caipyra 2019
-    latitude: -22.0180395
-    longitude: -47.891154
-
-- conference: PyDay Pereira
-  year: 2019
-  link: https://web.archive.org/web/20200923073841/https://pereira.pyday.co/
-  cfp: None
-  place: Pereira, Colombia
-  start: 2019-06-29
-  end: 2019-06-29
-  sub: DAY
-  location:
-  - title: PyDay Pereira 2019
-    latitude: 4.8143159
-    longitude: -75.6946778
-
-- conference: PyDay NEA
-  year: 2019
-  link: https://web.archive.org/web/20200924174130/https://eventos.python.org.ar/events/pydaynea2019/
-  cfp: None
-  place: Resistencia, Argentina
-  start: 2019-06-29
-  end: 2019-06-29
-  sub: DAY
-  location:
-  - title: PyDay NEA 2019
-    latitude: -27.4511235
-    longitude: -58.9865196
-
-- conference: PyCon Russia
-  year: 2019
-  link: https://web.archive.org/web/20230715073901/https://pycon.ru/
-  cfp: '2019-05-01 23:59:00'
-  place: Tarusa, Russia
-  start: 2019-06-24
-  end: 2019-06-25
-  sub: PY
-  location:
-  - title: PyCon Russia 2019
-    latitude: 54.7293536
-    longitude: 37.1815538
-
-- conference: GeoPython
-  year: 2019
-  link: https://web.archive.org/web/20190111155256/https://2019.geopython.net/
-  cfp: '2019-02-28 23:59:00'
-  place: Basel, Switzerland
-  start: 2019-06-24
-  end: 2019-06-26
-  sponsor: https://web.archive.org/web/20240812061744/http://2019.geopython.net/GeoPython_Sponsoring_2019_lowres.pdf
-  sub: GEO
-  location:
-  - title: GeoPython 2019
-    latitude: 47.3615882
-    longitude: 7.354445
-
-- conference: PyCon Thailand
-  year: 2019
-  link: https://web.archive.org/web/20190602072052/http://th.pycon.org/en/
-  cfp: '2019-05-31 23:59:00'
-  place: Bangkok, Thailand
-  start: 2019-06-16
-  end: 2019-06-17
-  sub: PY
-  location:
-  - title: PyCon Thailand 2019
-    latitude: 13.7524938
-    longitude: 100.4935089
-
-- conference: PyLondinium
-  year: 2019
-  link: https://web.archive.org/web/20190613014403/https://pylondinium.org/
-  cfp: '2019-04-11 23:59:00'
-  place: London, UK
-  start: 2019-06-14
-  end: 2019-06-16
-  sub: PY
-  location:
-  - title: PyLondinium 2019
-    latitude: 51.5074456
-    longitude: -0.1277653
-
-- conference: PyCon Czechia
-  alt_name: PyCon CZ
-  year: 2019
-  link: https://web.archive.org/web/20190130011628/https://cz.pycon.org/2019/
-  cfp_link: https://web.archive.org/web/20210518170623/https://cz.pycon.org/2019/proposals/
-  cfp: '2019-02-17 23:59:00'
-  cfp_ext: '2019-03-07 23:59:00'
-  place: Ostrava, Czechia
-  start: 2019-06-14
-  end: 2019-06-16
-  sponsor: https://cz.pycon.org/2019/static/pyconcz-2019-sponsorship-prospectus.pdf
-  sub: PY
-  location:
-  - title: PyCon Czechia 2019
-    latitude: 49.8349139
-    longitude: 18.2820084
-
-- conference: PyCon Israel
-  year: 2019
-  link: https://web.archive.org/web/20190120010757/https://il.pycon.org/2019/
-  cfp_link: https://cfp.pycon.org.il/conference/cfp
-  cfp: '2019-04-01 23:59:00'
-  place: Ramat Gan, Israel
-  start: 2019-06-02
-  end: 2019-06-05
-  coc: https://pycon.org.il/2019/blog/code-of-conduct/
-  twitter: PyConIL
-  youtube: https://www.youtube.com/channel/UC-SbPEAZ4Ik2cowdR_Wyfag
-  sub: PY
-  location:
-  - title: PyCon Israel 2019
-    latitude: 32.0686867
-    longitude: 34.8246812
-
-- conference: Python Serbia
-  year: 2019
-  link: https://web.archive.org/web/20190326165724/https://pyser.org
-  cfp_link: https://web.archive.org/web/20211027143649/https://pyser.org/cfp
-  cfp: '2019-05-05 23:59:00'
-  place: Novi Sad, Serbia
-  start: 2019-06-01
-  end: 2019-06-01
-  sub: PY
-  location:
-  - title: Python Serbia 2019
-    latitude: 45.2551338
-    longitude: 19.8451756
-
-- conference: PyCon Web
-  year: 2019
-  link: https://web.archive.org/web/20190814160022/https://pyconweb.com/
-  cfp: '2019-03-15 00:00:00'
-  place: Munich, Germany
-  start: 2019-05-25
-  end: 2019-05-26
-  sub: WEB
-  location:
-  - title: PyCon Web 2019
-    latitude: 48.1371079
-    longitude: 11.5753822
-
-- conference: PyCon KyuShu
-  year: 2019
-  link: https://web.archive.org/web/20190417080624/https://kyushu.pycon.jp/2019/
-  cfp_link: https://web.archive.org/web/20190331214336/https://docs.google.com/forms/d/e/1FAIpQLSe05S0tA6yupwqeCVafm06RgYA42EbG9W6x2t5zFgKe4L4_hA/viewform
-  cfp: '2019-03-31 23:59:00'
-  place: Okinawa, Japan
-  start: 2019-05-18
-  end: 2019-05-18
-  sub: PY
-  location:
-  - title: PyCon KyuShu 2019
-    latitude: 26.4748948
-    longitude: 127.91146866408414
-
-- conference: PyCon mini Sapporo
-  year: 2019
-  link: https://web.archive.org/web/20190518044754/https://sapporo.pycon.jp/2019/
-  cfp: '2019-03-31 23:59:00'
-  place: Sapporo, Japan
-  start: 2019-05-11
-  end: 2019-05-11
-  sub: PY
-  location:
-  - title: PyCon mini Sapporo 2019
-    latitude: 43.061936
-    longitude: 141.3542924
-
-- conference: PyData Amsterdam
-  year: 2019
-  link: https://web.archive.org/web/20210724114427/http://pydata.org/amsterdam2019/
-  cfp: '2019-03-03 23:59:00'
-  place: Amsterdam, Netherlands
-  start: 2019-05-10
-  end: 2019-05-12
-  sub: DATA
-  location:
-  - title: PyData Amsterdam 2019
-    latitude: 52.4111289
-    longitude: 4.877231604293446
-
-- conference: PyGrunn
-  year: 2019
-  link: https://web.archive.org/web/20190608055024/http://www.pygrunn.org/
-  cfp: '2019-02-01 23:59:00'
-  place: Groningen, Netherlands
-  start: 2019-05-10
-  end: 2019-05-10
-  sub: PY
-  location:
-  - title: PyGrunn 2019
-    latitude: 53.2190652
-    longitude: 6.5680077
-
-- conference: PyDays Vienna
-  year: 2019
-  link: https://web.archive.org/web/20190706080705/https://www.pydays.at/
-  cfp_link: https://web.archive.org/web/20201108001255/https://www.pydays.at/cfp/
-  cfp: '2019-03-25 23:59:00'
-  place: Vienna, Austria
-  start: 2019-05-03
-  end: 2019-05-04
-  sub: DAY,PY
-  location:
-  - title: PyDays Vienna 2019
-    latitude: 48.1857192
-    longitude: 16.4221587
-
-- conference: PyCamp Argentina
-  year: 2019
-  link: https://wiki.python.org.ar/PyCamp/2019/
-  cfp: None
-  place: San Rafael, Argentina
-  start: 2019-05-02
-  end: 2019-05-05
-  sub: CAMP
-  location:
-  - title: PyCamp Argentina 2019
-    latitude: -34.6126025
-    longitude: -68.330514
-
-- conference: PyCon Italy
-  alt_name: PyCon Italia
-  year: 2019
-  link: https://web.archive.org/web/20190415234356/https://www.pycon.it/en/
-  cfp_link: https://web.archive.org/web/20190603095459/https://www.pycon.it/en/call-for-proposals/
-  cfp: '2019-01-06 23:59:00'
-  place: Florence, Italy
-  start: 2019-05-02
-  end: 2019-05-05
-  sponsor: https://web.archive.org/web/20220126093606/https://pycon.it/en/sponsor
-  sub: PY
-  location:
-  - title: PyCon Italia 2019
-    latitude: 40.038064
-    longitude: 18.4633105
-
-- conference: PyCon US
-  year: 2019
-  link: https://web.archive.org/web/20190503063302/https://us.pycon.org/2019/
-  cfp_link: https://web.archive.org/web/20190331042834/https://us.pycon.org/2019/speaking/
-  cfp: '2019-01-03 23:59:00'
-  tutorial_deadline: '2018-11-26 23:59:00'
-  place: Cleveland, USA
-  start: 2019-05-01
-  end: 2019-05-10
-  sponsor: https://web.archive.org/web/20190330221944/https://us.pycon.org/2019/sponsors/prospectus/
-  sub: PY
-  location:
-  - title: PyCon US 2019
-    latitude: 41.4996574
-    longitude: -81.6936772
-
-- conference: Python Sudeste
-  year: 2019
-  link: https://web.archive.org/web/20190428171204/https://2019.pythonsudeste.org/
-  cfp_link: https://web.archive.org/web/20211202024731/https://speakerfight.com/events/python-sudeste-2019-palestras/
-  cfp: '2019-03-15 00:00:00'
-  place: Vitória, Brasil
-  start: 2019-04-26
-  end: 2019-04-28
-  sub: PY
-  location:
-  - title: Python Sudeste 2019
-    latitude: -20.3200917
-    longitude: -40.3376682
-
-- conference: SciPy Japan
-  year: 2019
-  link: https://web.archive.org/web/20190427005257/http://www.scipyjapan2019.scipy.org/
-  cfp_link: https://easychair.org/cfp/SciPyJapan2019
-  cfp: '2019-02-22 23:59:00'
-  place: Tokyo, Japan
-  start: 2019-04-23
-  end: 2019-04-24
-  sub: SCIPY
-  location:
-  - title: SciPy Japan 2019
-    latitude: 35.718741949999995
-    longitude: 139.73118058112317
-
-- conference: PyTexas
-  year: 2019
-  link: https://web.archive.org/web/20190417145918/https://www.pytexas.org/2019/
-  cfp: '2019-02-03 23:59:00'
-  place: Austin, USA
-  start: 2019-04-13
-  end: 2019-04-14
-  sub: PY
-  location:
-  - title: PyTexas 2019
-    latitude: 30.2711286
-    longitude: -97.7436995
-
-- conference: DjangoCon Europe
-  year: 2019
-  link: https://web.archive.org/web/20190405121021/https://2019.djangocon.eu/
-  cfp: '2019-01-20 23:59:00'
-  place: Copenhagen, Denmark
-  start: 2019-04-10
-  end: 2019-04-14
-  sub: WEB
-  location:
-  - title: DjangoCon Europe 2019
-    latitude: 55.6867243
-    longitude: 12.5700724
-
-- conference: Moscow Python Conf++
-  alt_name: MoscowPythonConf++
-  year: 2019
-  link: https://web.archive.org/web/20190404034605/http://mpc2019.tilda.ws/
-  cfp: '2019-02-04 23:59:00'
-  place: Moscow, Russia
-  start: 2019-04-05
-  end: 2019-04-05
-  sub: PY
-  location:
-  - title: Moscow Python Conf++ 2019
-    latitude: 55.625578
-    longitude: 37.6063916
-
-- conference: IndyPy Automate Conf
-  year: 2019
-  link: https://web.archive.org/web/20210227152420/https://2019.indypy.org/automate/
-  cfp: None
-  place: Indiana, USA
-  start: 2019-03-22
-  end: 2019-03-22
-  sub: PY
-  location:
-  - title: IndyPy Automate Conf 2019
-    latitude: 40.3270127
-    longitude: -86.1746933
-
-- conference: PyCon Slovakia
-  alt_name: PyCon SK
-  year: 2019
-  link: https://web.archive.org/web/20200807013346/https://2019.pycon.sk/
-  cfp: '2019-02-14 23:59:00'
-  place: Bratislava, Slovakia
-  start: 2019-03-22
-  end: 2019-03-24
-  sub: PY
-  location:
-  - title: PyCon Slovakia 2019
-    latitude: 48.1516988
-    longitude: 17.1093063
-
-- conference: PyCon Odessa
-  year: 2019
-  link: https://web.archive.org/web/20220815150941/https://pyconodessa.com/en/2019/
-  cfp: '2019-01-01 23:59:00'
-  place: Odessa, Ukraine
-  start: 2019-03-16
-  end: 2019-03-16
-  sub: PY
-  location:
-  - title: PyCon Odessa 2019
-    latitude: 46.4843023
-    longitude: 30.7322878
-
-- conference: Wagtail Space Netherlands
-  year: 2019
-  link: https://web.archive.org/web/20180830234810/https://www.wagtail.space/
-  cfp: None
-  place: Arnhem, Netherlands
-  start: 2019-03-13
-  end: 2019-03-15
-  mastodon: https://fosstodon.org/@wagtail
-  sub: WEB
-  location:
-  - title: Wagtail Space Netherlands 2019
-    latitude: 51.984257
-    longitude: 5.9108573
-
-- conference: Python Pizza Berlin
-  alt_name: Berlin Python Pizza
-  year: 2019
-  link: https://web.archive.org/web/20190228024911/https://berlin.python.pizza/
-  cfp: '2019-01-23 23:59:00'
-  place: Berlin, Germany
-  start: 2019-02-23
-  end: 2019-02-23
-  sub: PY
-  location:
-  - title: Python Pizza Berlin 2019
-    latitude: 52.5170365
-    longitude: 13.3888599
-
-- conference: PyCon Asia Pacific
-  alt_name: PyCon Philippines
-  year: 2019
-  link: https://web.archive.org/web/20190424124008/https://pycon.python.ph/
-  cfp_link: https://web.archive.org/web/20240514194127/https://docs.google.com/forms/d/e/1FAIpQLSebxOMYx9ohAJFVMjBzKhcrzUfKSJxdnRrQbePcYLYNWg1EPg/closedform
-  cfp: '2018-12-23 23:59:00'
-  place: Manila, Philippines
-  start: 2019-02-23
-  end: 2019-02-24
-  sponsor: https://web.archive.org/web/20240329155454/https://docs.google.com/forms/d/e/1FAIpQLSfZ7g2QxEpA13QvvHUXvLHcQ0KAiJBEidDMY5UpRRPs_bb4gA/viewform
-  sub: PY
-  location:
-  - title: PyCon Asia Pacific 2019
-    latitude: 14.63989835
-    longitude: 121.07819518938447
-
-- conference: PyCon Philippines
-  alt_name: PyCon PH
-  year: 2019
-  link: https://web.archive.org/web/20190219060618/https://pycon.python.ph/
-  cfp_link: https://web.archive.org/web/20240514194127/https://docs.google.com/forms/d/e/1FAIpQLSebxOMYx9ohAJFVMjBzKhcrzUfKSJxdnRrQbePcYLYNWg1EPg/closedform
-  cfp: '2018-12-23 23:59:00'
-  place: Manila, Philippines
-  start: 2019-02-23
-  end: 2019-02-24
-  sub: PY
-  location:
-  - title: PyCon Philippines 2019
-    latitude: 14.63989835
-    longitude: 121.07819518938447
-
-- conference: PyCascades
-  year: 2019
-  link: https://web.archive.org/web/20190221030506/https://2019.pycascades.com/
-  cfp_link: https://web.archive.org/web/20180822003701/https://www.papercall.io/pycascades-2019
-  cfp: '2018-10-21 23:59:00'
-  place: Seattle, USA
-  start: 2019-02-23
-  end: 2019-02-25
-  sponsor: https://web.archive.org/web/20210622113958/https://2019.pycascades.com/become-a-sponsor/
-  sub: PY
-  location:
-  - title: PyCascades 2019
-    latitude: 47.6038321
-    longitude: -122.330062
-
-- conference: PyCon Namibia
-  alt_name: PyCon NA
-  year: 2019
-  link: https://web.archive.org/web/20181121113217/https://na.pycon.org/
-  cfp: '2018-12-28 23:59:00'
-  place: Windhoek, Namibia
-  start: 2019-02-19
-  end: 2019-02-21
-  sub: PY
-  location:
-  - title: PyCon Namibia 2019
-    latitude: -22.611456150000002
-    longitude: 17.05860104184979
-
-- conference: PyCaribbean
-  year: 2019
-  link: https://web.archive.org/web/20190211053513/http://pycaribbean.com/
-  cfp_link: https://web.archive.org/web/20210125195809/https://www.papercall.io/pycaribbean-2019
-  cfp: '2018-11-15 23:59:00'
-  place: Santo Domingo, Dominican Republic
-  start: 2019-02-16
-  end: 2019-02-17
-  sub: PY
-  location:
-  - title: PyCaribbean 2019
-    latitude: 18.4801972
-    longitude: -69.942111
-
-- conference: PyCon Belarus
-  year: 2019
-  link: https://web.archive.org/web/20190223084649/https://by.pycon.org/
-  cfp_link: https://papercall.io/pyconby
-  cfp: '2018-12-24 23:59:00'
-  place: Minsk, Belarus
-  start: 2019-02-15
-  end: 2019-02-17
-  sponsor: https://drive.google.com/file/d/1DEY7aYs7byXUwZLozHhoHs8uuLHq_la1/view
-  sub: PY
-  location:
-  - title: PyCon Belarus 2019
-    latitude: 53.9024716
-    longitude: 27.5618225
-
-- conference: PyTennessee
-  year: 2019
-  link: https://web.archive.org/web/20190301154334/http://www.pytennessee.org/
-  cfp_link: https://web.archive.org/web/20190302101156/https://www.papercall.io/pytn2019
-  cfp: '2018-11-01 23:59:00'
-  tutorial_deadline: '2018-11-01 23:59:00'
-  place: Nashville, USA
-  start: 2019-02-09
-  end: 2019-02-10
-  sponsor: https://web.archive.org/web/20191121093517/https://2019.pytennessee.org/prospectus
-  sub: PY
-  location:
-  - title: PyTennessee 2019
-    latitude: 36.1622767
-    longitude: -86.7742984
-
-- conference: PyCon Colombia
-  year: 2019
-  link: https://web.archive.org/web/20190208183622/https://www.pycon.co/
-  cfp_link: https://papercall.io/pycon-colombia-2019-talks
-  cfp: '2018-09-01 23:59:00'
-  tutorial_deadline: '2018-09-01 23:59:00'
-  place: Medellin, Colombia
-  start: 2019-02-08
-  end: 2019-02-10
-  sub: PY
-  location:
-  - title: PyCon Colombia 2019
-    latitude: 6.2697018
-    longitude: -75.60252574475943
-
-- conference: FOSDEM
-  alt_name: Python Devroom @ FOSDEM
-  year: 2019
-  link: https://fosdem.org/2019/schedule/track/python/
-  cfp: '2018-12-01 23:59:00'
-  place: Brussels, Belgium
-  start: 2019-02-03
-  end: 2019-02-03
-  sub: PY
-  location:
-  - title: FOSDEM 2019
-    latitude: 50.8465573
-    longitude: 4.351697
-
-- conference: PyData Miami
-  year: 2019
-  link: https://web.archive.org/web/20190519073219/https://pydata.org/miami2019/
-  cfp: '2018-07-31 23:59:00'
-  place: Miami, USA
-  start: 2019-01-09
-  end: 2019-01-11
-  sub: DATA
-  location:
-  - title: PyData Miami 2019
-    latitude: 25.7741728
-    longitude: -80.19362

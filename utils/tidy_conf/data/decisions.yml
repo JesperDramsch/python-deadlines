@@ -20,6 +20,11 @@
 # Anything else here is the maintainer's to change. utils/sort_yaml.py fails
 # when this file does not load or an entry breaks the rules above.
 
+AfroPython Conf:
+- kind: retired
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: The series has ended; treat it as legacy. No edition after 2025, and afropythonconf.org now serves unrelated content.
 Black Python Devs Leadership Summit:
 - kind: answer
   date: 2026-11-02
@@ -70,6 +75,18 @@ International Data Intelligence Summit:
   source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
   note: The renamed EARL. Not listed until it has dates and a clear Python part.
   revisit: 2027-03-01
+Kiwi PyCon:
+- kind: answer
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: The 2025 CfP deadline is in Anywhere on Earth (AoE), so the 2025 edition has no timezone.
+  year: 2025
+  field: timezone
+Piter Py:
+- kind: retired
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: The series has ended; treat it as legacy. Its site says the conference is closed.
 PyCascades:
 - kind: answer
   date: 2026-10-28
@@ -117,6 +134,12 @@ PyCon Kenya:
   note: The 2026-09-02 close is an extension, so it is cfp_ext.
   year: 2026
   field: cfp_ext
+PyCon Latin America:
+- kind: answer
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: PyCon Latam is an alternative name of PyCon Latin America, not a different series; the rejections.yml entry that separates them is wrong (the maintainer keeps that file).
+  field: alt_name
 PyCon MEA:
 - kind: retired
   date: 2026-10-21
@@ -139,6 +162,13 @@ PyCon Panamá:
   source: https://github.com/JesperDramsch/python-deadlines/pull/522#issuecomment-6576849121
   note: Record 2025 (16-17 Oct 2025, Panama City) as historic data.
   year: 2025
+- kind: answer
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: The 2026 data (cfp equal to cfp_ext, 2026-09-20 23:59) is fine for now; do not ask again about clearing cfp_ext.
+  year: 2026
+  field: cfp_ext
+  revisit: 2027-04-02
 PyCon Tajikistan:
 - kind: answer
   date: 2026-12-07
@@ -152,6 +182,11 @@ PyCon Tanzania:
   source: https://github.com/JesperDramsch/python-deadlines/pull/489#issuecomment-6193646545
   note: Leave dates and link (pycon.or.tz) as they are; the maintainer emailed the organisers.
   year: 2026
+PyCon US Maintainer Summit:
+- kind: in-scope
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: List the one-day summit during PyCon US as its own series (earlier editions ran as "Maintainers Summit").
 PyData Paris:
 - kind: retired
   date: 2026-10-21
@@ -171,12 +206,36 @@ PyDay Valparaiso:
   note: The Sessionize date (14 Jun 2024) stands over pyday.cl/previous ("28 de Junio").
   year: 2024
   field: start
+PyGrunn:
+- kind: in-scope
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: pyGrunn as a stream within aiGrunn (from 2027) stays listed as long as the Python track persists.
+PyHEP:
+- kind: answer
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: PyHEP 2026 and PyHEP.dev 2026 are separate conferences.
+  year: 2026
 PyHEP.dev:
 - kind: answer
   date: 2026-12-07
   source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
   note: A different series from PyHEP. Never give PyHEP.dev the alt_name PyHEP or match one to the other (rejections.yml).
   field: alt_name
+PyLadies Asia Conference:
+- kind: answer
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: Clear the 2026 youtube value, a sponsor's channel and not the conference's own.
+  year: 2026
+  field: youtube
+PyTennessee:
+- kind: answer
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: PyTennessee is the canonical name (more googleable) and PyTN the alt_name, as the data already holds; this replaces the name order in the PyTN note.
+  field: conference
 Python Developer Day:
 - kind: in-scope
   date: 2026-11-02
@@ -199,6 +258,12 @@ PythonAsia:
   date: 2026-11-12
   source: https://github.com/JesperDramsch/python-deadlines/pull/525#issuecomment-6822361022
   note: PyCon APAC (Asia Pacific) was renamed PythonAsia, a rotating event run by a local PyCon each year.
+- kind: answer
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: The 2027 edition starts 2027-06-23 (the whole programme, with the Education Summit and workshops).
+  year: 2027
+  field: start
 PyTN:
 - kind: in-scope
   date: 2026-10-15
@@ -209,6 +274,16 @@ PyTorch Conference China:
   date: 2026-12-07
   source: https://github.com/JesperDramsch/python-deadlines/pull/538#issuecomment-7477991146
   note: List the 2027 edition (Open Nexus China, Shanghai, with a named PyTorch Conference track in the shared Sessionize call).
+- kind: answer
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: Record the past first edition, 2026, as well.
+  year: 2026
+PyTorch Conference India:
+- kind: in-scope
+  date: 2027-01-02
+  source: https://github.com/JesperDramsch/python-deadlines/pull/549#issuecomment-8316475069
+  note: List it like PyTorch Conference China, as the PyTorch Conference within Open Nexus India.
 Web Summer Camp:
 - kind: out-of-scope
   date: 2026-11-02
